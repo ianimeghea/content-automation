@@ -29,7 +29,7 @@ jobs:
           set -eo pipefail; exec > >(tee -a /tmp/log.txt) 2>&1; umask 077; printf '%s' "$YT_TOKEN" > secrets/token.json; trap 'rm -f secrets/token.json' EXIT
           for f in publish/*.json; do e=$(basename $f .json); [ -f published/$e.json ] && continue
           python src/publish.py $e; git add published/$e.json; git commit -qm "Published $e"; done
-          git push -q origin HEAD:main
+          for i in 1 2 3 4; do git fetch -q origin main; git merge -q --no-edit origin/main; git push -q origin HEAD:main && break; sleep 5; [ $i -lt 4 ]; done
           # latest numbers only, on a branch with no history
           python src/yt.py stats > /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
       - name: report failure to the branch
