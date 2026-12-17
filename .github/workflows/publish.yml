@@ -1,0 +1,38 @@
+name: publish
+# Renders, checks and uploads every episode listed in publish/ that is not in published/, then merges the branch into main.
+on: {push: {paths: ['publish/*.json']}}
+permissions: {contents: write}
+concurrency: {group: publish}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg >/dev/null; npm ci --silent
+          pip -q install numpy scipy soundfile faster-whisper google-api-python-client google-auth-oauthlib
+          mkdir -p out secrets
+          git config user.name publish-bot; git config user.email actions@users.noreply.github.com; git fetch -q origin main; git merge -q --no-edit origin/main
+      - name: render and check
+        run: |
+          set -eo pipefail; { for f in publish/*.json; do e=$(basename $f .json); [ -f published/$e.json ] && continue
+          node src/$e.js; python src/mix.py $e; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
+      - name: upload
+        env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}'}
+        run: |
+          set -eo pipefail; exec > >(tee -a /tmp/log.txt) 2>&1; umask 077; printf '%s' "$YT_TOKEN" > secrets/token.json; trap 'rm -f secrets/token.json' EXIT
+          for f in publish/*.json; do e=$(basename $f .json); [ -f published/$e.json ] && continue
+          python src/publish.py $e; git add published/$e.json; git commit -qm "Published $e"; done
+          git push -q origin HEAD:main
+          # latest numbers only, on a branch with no history
+          python src/yt.py stats > /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
+      - name: report failure to the branch
+        if: failure() && github.ref != 'refs/heads/main'
+        run: |
+          git checkout -qf ${{ github.ref_name }}; tail -c 4000 /tmp/log.txt > FAILED.txt; git add -f FAILED.txt; git commit -qm "Publishing failed"; git push -q origin HEAD:${{ github.ref_name }}

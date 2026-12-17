@@ -1,0 +1,28 @@
+name: voice
+# Records the voices for any episode script that has none yet, then commits timings and audio to the same branch.
+on: {push: {paths: ['episodes/*.json']}}
+permissions: {contents: write}
+concurrency: {group: 'voice-${{ github.ref }}'}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - id: new
+        run: |
+          L=""; for f in episodes/*.json; do e=$(basename $f .json); case $e in *.meta) ;; *) [ -f voice/$e.json ] || L="$L $e";; esac; done; echo "eps=$L" | tee -a $GITHUB_OUTPUT
+      - if: steps.new.outputs.eps != ''
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - if: steps.new.outputs.eps != ''
+        uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: qwen-tts-v1}
+      - if: steps.new.outputs.eps != ''
+        run: |
+          sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg sox >/dev/null
+          pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip -q install qwen-tts faster-whisper soundfile scipy
+          for e in ${{ steps.new.outputs.eps }}; do python src/voices_cloud.py $e; python src/voice.py $e | tee voice/$e.heard.txt; done
+          git config user.name voice-bot; git config user.email actions@users.noreply.github.com
+          for e in ${{ steps.new.outputs.eps }}; do git add -f voice/$e.json voice/$e.wav voice/$e.heard.txt; done
+          git commit -qm "Voices:${{ steps.new.outputs.eps }}"; git pull -q --rebase; git push

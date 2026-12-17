@@ -38,6 +38,7 @@ def upload(path,meta,at=None,public=False):
         p,x=r.next_chunk()
         if p: print(int(p.progress()*100),'%',flush=True)
     print('UPLOADED https://youtube.com/shorts/'+x['id'],x['status'])
+    return x['id'],x['status']
 def stats():
     y,ch=client();print(ch['snippet']['title'],ch['statistics']);up=y.channels().list(part='contentDetails',id=CHANNEL).execute()['items'][0]['contentDetails']['relatedPlaylists']['uploads']
     try: ids=[i['contentDetails']['videoId'] for i in y.playlistItems().list(part='contentDetails',playlistId=up,maxResults=50).execute()['items']]
