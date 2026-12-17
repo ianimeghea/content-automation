@@ -116,12 +116,12 @@
  ],
  "cast": {
   "guy": {
-   "voice": "A confused, awkward young man, deadpan and slightly worried, comic timing, British accent.",
+   "ref": "deadpan",
    "tempo": 1.05
   },
   "doc": {
-   "voice": "A wildly overconfident eccentric old doctor, shouting a ridiculous idea with total triumph and joy.",
-   "tempo": 1.0
+   "ref": "doctor",
+   "tempo": 1.05
   }
  }
 }

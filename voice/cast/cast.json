@@ -1,0 +1,58 @@
+{
+ "rage": {
+  "voice": "A furious, booming, theatrical middle-aged man with a deep voice, shouting in rage in outrage, unhinged.",
+  "text": "How dare you! In my own house! Get out, all of you, before I throw you out myself!"
+ },
+ "nervous": {
+  "voice": "A terrified, nervous young man with a higher shaky voice, stammering and hesitating, clearly making it up on the spot, awkward comic timing.",
+  "text": "Um... well, you see... it was, uh, like that when I got here? I swear."
+ },
+ "smug": {
+  "voice": "A cheerful, overconfident young man, posh British accent, smug and breezy, naive optimism, comedic timing.",
+  "text": "Relax, everyone. I've thought of everything. Honestly, what could possibly go wrong?"
+ },
+ "pompous": {
+  "voice": "A pompous old man with a gravelly posh British voice, offended and petty, theatrical.",
+  "text": "This is an outrage! Do you have any idea who I am? I have never been so insulted."
+ },
+ "gruff": {
+  "voice": "A gruff middle-aged man, quiet and worried, hesitant, slowly realising something is wrong, comic timing.",
+  "text": "Hang on. Is it supposed to be making that noise? I don't think it's supposed to do that."
+ },
+ "officer": {
+  "voice": "A supremely confident old-fashioned army officer, clipped, smug and relaxed, middle-aged man, British accent.",
+  "text": "Nothing to worry about, men. We'll be finished by teatime. Carry on."
+ },
+ "politician": {
+  "voice": "A pompous middle-aged politician, sceptical and slow at first, then suddenly delighted and enthusiastic, comic timing.",
+  "text": "Absolutely not. Out of the question. Wait, how much money? Wonderful! Let's do it!"
+ },
+ "doctor": {
+  "voice": "A wildly overconfident eccentric old doctor announcing a ridiculous idea with total triumph and joy.",
+  "text": "Yes! I have it! The perfect cure! It has never worked before, but I feel good about this one!"
+ },
+ "deadpan": {
+  "voice": "A bored, deadpan young man, flat and dry, unimpressed, British accent, comic timing.",
+  "text": "Right. So we're all just going to die, then. Lovely. Great plan."
+ },
+ "queen": {
+  "voice": "A haughty, imperious middle-aged woman, elegant British accent, icy and sarcastic, powerful.",
+  "text": "You may leave now. No, not through the door. Through the window, if you would."
+ },
+ "lady": {
+  "voice": "A quick-witted, exasperated young woman, warm British accent, fed up with the fools around her, comic timing.",
+  "text": "I told you. I told all of you. Did anyone listen to me? No. And now it's on fire."
+ },
+ "granny": {
+  "voice": "A tiny, cackling, mischievous old woman, creaky voice, delighted by chaos.",
+  "text": "Oh, I wouldn't drink that if I were you, dear. Well. Too late now, isn't it?"
+ },
+ "eager": {
+  "voice": "An eager, proud, people-pleasing courtier, excited to show off, light French accent, middle-aged man.",
+  "text": "Your Majesty! Come, come and see! I made it myself! Is it not magnificent?"
+ },
+ "panic": {
+  "voice": "A high-strung man in total panic, shouting in terror, undignified and comic.",
+  "text": "Run! Run! It's right behind me! Why is nobody helping me?!"
+ }
+}

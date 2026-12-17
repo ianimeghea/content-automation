@@ -8,8 +8,9 @@ voice/*
 !voice/cast/
 !voice/*.json
 voice/*.ev.json
-!voice/erfurt.wav
+!voice/*.wav
 voice/lines/
 .DS_Store
 *.log
 __pycache__/
+voice/local/

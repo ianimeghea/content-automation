@@ -17,7 +17,7 @@ jobs:
         with: {python-version: '3.12'}
       - if: steps.new.outputs.eps != ''
         uses: actions/cache@v4
-        with: {path: ~/.cache/huggingface, key: qwen-tts-v1}
+        with: {path: ~/.cache/huggingface, key: qwen-tts-06b}
       - if: steps.new.outputs.eps != ''
         run: |
           sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg sox >/dev/null

@@ -110,12 +110,12 @@
  ],
  "cast": {
   "ber": {
-   "voice": "An eager, proud, people-pleasing French courtier with a light French accent, excited to show off his gift, middle-aged man.",
+   "ref": "eager",
    "tempo": 1.05
   },
   "nap": {
-   "voice": "A panicking, furious French general with a French accent, shouting in terror and outrage, undignified and high-strung, comic.",
-   "tempo": 1.0
+   "ref": "panic",
+   "tempo": 1.05
   }
  }
 }
