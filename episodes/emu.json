@@ -1,0 +1,126 @@
+{
+ "music": {
+  "bpm": 124,
+  "chords": [
+   [
+    52,
+    55,
+    59
+   ],
+   [
+    50,
+    54,
+    57
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    50,
+    54,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {nineteen thirty two|1932}, Australia went to war against birds. The birds won.",
+   0.25
+  ],
+  [
+   "why",
+   "About {twenty thousand|20,000} emus were wrecking the farmers' crops.",
+   0.12
+  ],
+  [
+   "ask",
+   "The farmers were ex-soldiers. So they asked the army for machine guns.",
+   0.15
+  ],
+  [
+   "min",
+   "Machine guns. For birds. Approved!",
+   0.3,
+   "min"
+  ],
+  [
+   "army",
+   "The army sent Major Meredith, with two machine guns and {ten thousand|10,000} bullets.",
+   0.15
+  ],
+  [
+   "easy",
+   "Should be done by lunch.",
+   0.35,
+   "maj"
+  ],
+  [
+   "day",
+   "Day one. The emus scattered, out of range.",
+   0.2
+  ],
+  [
+   "amb",
+   "So they set an ambush. A thousand emus walked right up.",
+   0.4
+  ],
+  [
+   "jam",
+   "The gun jammed, after twelve birds.",
+   0.35
+  ],
+  [
+   "truck",
+   "So they put the gun on a truck.",
+   0.15
+  ],
+  [
+   "fast",
+   "The emus were faster. And the ride was so bumpy, nobody could shoot.",
+   0.3
+  ],
+  [
+   "tank",
+   "The major compared them to tanks.",
+   0.25
+  ],
+  [
+   "quit",
+   "After six days, the army went home.",
+   0.2
+  ],
+  [
+   "again",
+   "Then it came back, and still couldn't stop them.",
+   0.2
+  ],
+  [
+   "count",
+   "By the major's own count, it took ten bullets per bird.",
+   0.3
+  ],
+  [
+   "end",
+   "The farmers asked for the army three more times. The government said no.",
+   0.6
+  ]
+ ],
+ "cast": {
+  "min": {
+   "voice": "A pompous Australian politician, middle-aged man, sceptical and slow at first, then suddenly delighted and enthusiastic, comic timing.",
+   "tempo": 1.05
+  },
+  "maj": {
+   "voice": "A supremely confident old-fashioned Australian army officer, clipped, smug and relaxed, middle-aged man.",
+   "tempo": 1.05
+  }
+ }
+}

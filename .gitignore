@@ -1,0 +1,15 @@
+secrets/
+audit/
+out/
+node_modules/
+.venv*/
+.netlify/
+voice/*
+!voice/cast/
+!voice/*.json
+voice/*.ev.json
+!voice/erfurt.wav
+voice/lines/
+.DS_Store
+*.log
+__pycache__/

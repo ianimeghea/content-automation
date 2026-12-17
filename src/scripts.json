@@ -1,0 +1,165 @@
+{
+ "coin": {
+  "voice": "am_michael",
+  "speed": 1.16,
+  "lines": [
+   [
+    "hook",
+    "This bet makes money on average. So why did almost everyone go broke?",
+    0.15
+   ],
+   [
+    "rules",
+    "Flip a coin. Heads, your money goes up {fifty percent|50%}. Tails, it drops {forty percent|40%}.",
+    0.1
+   ],
+   [
+    "ev",
+    "On average, that's plus {five percent|5%} a flip.",
+    0.15
+   ],
+   [
+    "start",
+    "So I gave {one thousand|1,000} simulated players {one hundred dollars|$100} each. {One hundred|100} flips.",
+    0.1
+   ],
+   [
+    "drop",
+    "Watch the crowd.",
+    2.6
+   ],
+   [
+    "avg",
+    "The average player finished with over {four thousand dollars|$4,000}.",
+    0.1
+   ],
+   [
+    "med",
+    "But the typical player? {Fifty two cents|52 cents}.",
+    0.35
+   ],
+   [
+    "lost",
+    "{Eighty six|86} out of {one hundred|100} lost money.",
+    0.2
+   ],
+   [
+    "why",
+    "Here's the trap. Win {fifty percent|50%}, then lose {forty percent|40%}, and you're not up {ten|10}. You're down {ten|10}.",
+    0.2
+   ],
+   [
+    "leader",
+    "The average only looks good because one lucky player is holding {three million dollars|$3 million}.",
+    0.25
+   ],
+   [
+    "end",
+    "So, would you still flip?",
+    0.5
+   ]
+  ]
+ },
+ "pend": {
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lines": [
+   [
+    "hook",
+    "There are {one thousand|1,000} pendulums on screen right now.",
+    0.15
+   ],
+   [
+    "one",
+    "You only see one, because they all started within {one thousandth|1/1000th} of a degree of each other.",
+    0.2
+   ],
+   [
+    "same",
+    "Same gravity. Zero randomness.",
+    0.2
+   ],
+   [
+    "keep",
+    "Keep watching.",
+    0.5
+   ],
+   [
+    "there",
+    "There.",
+    0.9
+   ],
+   [
+    "grow",
+    "That tiny gap was always growing. You just couldn't see it.",
+    0.5
+   ],
+   [
+    "chaos",
+    "Now every single one is on its own path. This is chaos.",
+    0.5
+   ],
+   [
+    "weather",
+    "It's why weather forecasts fall apart after about two weeks. Nobody can measure today perfectly.",
+    0.3
+   ],
+   [
+    "ten",
+    "And if I made that gap ten times smaller? You'd buy about two extra seconds.",
+    0.4
+   ],
+   [
+    "end",
+    "Now, watch it rewind.",
+    1.7
+   ]
+  ]
+ },
+ "plane": {
+  "voice": "am_michael",
+  "speed": 1.17,
+  "lines": [
+   [
+    "hook",
+    "The most logical way to board a plane is also one of the slowest.",
+    0.12
+   ],
+   [
+    "go",
+    "Left, back rows first. Middle, completely random. Right, a physicist's trick.",
+    0.2
+   ],
+   [
+    "jam",
+    "Back rows first jams instantly. Everyone needs the same few rows, so one person with a bag blocks the whole line.",
+    0.2
+   ],
+   [
+    "done",
+    "And the right one? Already finished.",
+    0.2
+   ],
+   [
+    "trick",
+    "Window seats first, every other row. So everybody has room to load their bag at the same time.",
+    0.25
+   ],
+   [
+    "random",
+    "Now random is done too. Pure chaos just beat the sensible plan.",
+    0.2
+   ],
+   [
+    "stats",
+    "I ran this {five hundred|500} times. Random was {thirty two percent|32%} faster. The trick was almost four times faster.",
+    0.2
+   ],
+   [
+    "end",
+    "The catch? You'd have to get {one hundred eighty|180} strangers to line up in perfect order. Good luck.",
+    0.6
+   ]
+  ]
+ }
+}

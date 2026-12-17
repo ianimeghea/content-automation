@@ -1,0 +1,121 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "Napoleon conquered half of Europe. Then, he got attacked by rabbits.",
+   0.25
+  ],
+  [
+   "src",
+   "At least, that's how one of his own generals told it.",
+   0.15
+  ],
+  [
+   "when",
+   "It's {eighteen oh seven|1807}. Napoleon has just won a war, so his chief of staff throws him a rabbit hunt.",
+   0.2
+  ],
+  [
+   "gift",
+   "I got you hundreds of rabbits, sire!",
+   0.3,
+   "ber"
+  ],
+  [
+   "cage",
+   "They lined up the cages, and opened the doors.",
+   0.35
+  ],
+  [
+   "run",
+   "But the rabbits didn't run away.",
+   0.3
+  ],
+  [
+   "at",
+   "They ran at Napoleon.",
+   0.3
+  ],
+  [
+   "laugh",
+   "At first, everyone laughed.",
+   0.2
+  ],
+  [
+   "legs",
+   "Then they started climbing up his legs.",
+   0.2
+  ],
+  [
+   "help",
+   "Do something! They're in my coat!",
+   0.3,
+   "nap"
+  ],
+  [
+   "flank",
+   "The rabbits split into two groups, and came around the sides.",
+   0.2
+  ],
+  [
+   "flee",
+   "The most feared man in Europe, ran for his carriage.",
+   0.35
+  ],
+  [
+   "why",
+   "The mistake? They'd bought tame farm rabbits, instead of wild ones.",
+   0.2
+  ],
+  [
+   "food",
+   "The rabbits thought Napoleon was bringing them lunch.",
+   0.3
+  ],
+  [
+   "end",
+   "Eight years later, he lost at Waterloo. No rabbits were involved.",
+   0.6
+  ]
+ ],
+ "cast": {
+  "ber": {
+   "voice": "An eager, proud, people-pleasing French courtier with a light French accent, excited to show off his gift, middle-aged man.",
+   "tempo": 1.05
+  },
+  "nap": {
+   "voice": "A panicking, furious French general with a French accent, shouting in terror and outrage, undignified and high-strung, comic.",
+   "tempo": 1.0
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "music": {
+  "bpm": 104,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    43,
+    46,
+    50
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In the year {eight ninety seven|897}, the pope put a dead man on trial.",
+   0.12
+  ],
+  [
+   "who",
+   "The defendant? A former pope, dead for about {nine months|9 months}.",
+   0.15
+  ],
+  [
+   "dig",
+   "Pope Stephen hated him so much, he had the body dug up, dressed in papal robes, and propped on a throne.",
+   0.2
+  ],
+  [
+   "shout",
+   "Why did you steal the papacy?!",
+   0.95,
+   "am_onyx",
+   1.08
+  ],
+  [
+   "silent",
+   "The corpse did not respond.",
+   0.3
+  ],
+  [
+   "deacon",
+   "So a terrified deacon had to answer for him.",
+   0.15
+  ],
+  [
+   "sorry",
+   "Um... he says he's sorry?",
+   0.35,
+   "am_puck",
+   1.05
+  ],
+  [
+   "guilty",
+   "Guilty, obviously.",
+   0.35
+  ],
+  [
+   "cut",
+   "They cut off his three blessing fingers,",
+   0.12
+  ],
+  [
+   "river",
+   "and threw him in the river Tiber.",
+   0.5
+  ],
+  [
+   "worse",
+   "Then, it got worse.",
+   0.3
+  ],
+  [
+   "wash",
+   "The body washed up, and people swore it was working miracles.",
+   0.15
+  ],
+  [
+   "quake",
+   "Around the same time, an earthquake wrecked the pope's own cathedral.",
+   0.2
+  ],
+  [
+   "side",
+   "Rome decided God had picked a side.",
+   0.15
+  ],
+  [
+   "jail",
+   "Within months, Stephen was thrown in prison, and strangled.",
+   0.3
+  ],
+  [
+   "rule",
+   "Later popes cleared the dead man's name, and banned putting corpses on trial.",
+   0.25
+  ],
+  [
+   "end",
+   "Which, you'd think, was already a rule.",
+   0.5
+  ]
+ ],
+ "cast": {
+  "am_onyx": {
+   "voice": "A furious, booming, theatrical middle-aged man with a deep voice, shouting in rage in a huge echoing hall, outraged and unhinged.",
+   "tempo": 1.0
+  },
+  "am_puck": {
+   "voice": "A terrified, nervous young man with a higher shaky voice, stammering, hesitating and clearly making it up on the spot, awkward comic timing.",
+   "tempo": 1.0
+  }
+ },
+ "tempo": 1.14
+}

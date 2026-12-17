@@ -1,0 +1,3 @@
+const{step}=require('./sims');const D=Math.PI/180;
+function vis(a,b,sp){let P=[];for(let i=0;i<12;i++)P.push([(a+sp*i/11)*D,b*D,0,0]);let v=0,c=0;for(let t=0;t<26;t+=1/240){P=P.map(s=>step(s,1/240,9.8));let m=0;for(const p of P)m=Math.max(m,Math.hypot(Math.sin(p[0])+Math.sin(p[1])-Math.sin(P[0][0])-Math.sin(P[0][1]),Math.cos(p[0])+Math.cos(p[1])-Math.cos(P[0][0])-Math.cos(P[0][1])));if(!v&&m>.15)v=t;if(v&&!c&&m>1.5){c=t;break}}return[v.toFixed(1),c.toFixed(1)]}
+for(const a of[100,110,120,130,140])for(const b of[90,120,150,180])console.log(a,b,'.001deg',vis(a,b,.001).join('/'),'.0001deg',vis(a,b,.0001).join('/'));

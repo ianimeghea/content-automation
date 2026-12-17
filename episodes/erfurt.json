@@ -1,0 +1,136 @@
+{
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {eleven eighty four|1184}, a royal meeting ended with about {sixty|60} people dead. In a toilet.",
+   0.25
+  ],
+  [
+   "feud",
+   "A German archbishop and a nobleman named Louis were fighting over land.",
+   0.12
+  ],
+  [
+   "mine",
+   "That land is mine, you thieving goat!",
+   0.25,
+   "arch"
+  ],
+  [
+   "king",
+   "So King Henry, age {eighteen|18}, sat everyone down to make peace.",
+   0.15
+  ],
+  [
+   "calm",
+   "Gentlemen, please. What's the worst that could happen?",
+   0.35,
+   "henry"
+  ],
+  [
+   "room",
+   "Every important man around squeezed into one upstairs room.",
+   0.15
+  ],
+  [
+   "floor",
+   "The floor was old. The beams were rotten.",
+   0.25
+  ],
+  [
+   "below",
+   "And at the very bottom of the building, was the cesspit.",
+   1.0
+  ],
+  [
+   "hear",
+   "Um... did anyone else hear that?",
+   0.45,
+   "louis"
+  ],
+  [
+   "fall",
+   "The floor gave way, smashed through the floor below, and dropped the crowd into the sewage.",
+   0.3
+  ],
+  [
+   "dead",
+   "Some were crushed. Many drowned. In exactly what you think.",
+   0.35
+  ],
+  [
+   "both",
+   "And the two men who started it?",
+   0.2
+  ],
+  [
+   "safe",
+   "The archbishop was sitting in a stone window, next to the king. They didn't fall.",
+   0.15
+  ],
+  [
+   "ladder",
+   "They had to be rescued with ladders.",
+   0.25
+  ],
+  [
+   "louis",
+   "Louis did fall in. He survived.",
+   0.3
+  ],
+  [
+   "left",
+   "The king left town immediately.",
+   0.2
+  ],
+  [
+   "end",
+   "And the argument? Still not settled.",
+   0.6
+  ]
+ ],
+ "tempo": 1.14,
+ "cast": {
+  "arch": {
+   "voice": "A pompous, furious old man with a gravelly posh British voice, shouting insults in outrage, theatrical and petty.",
+   "tempo": 1.05
+  },
+  "henry": {
+   "voice": "A cheerful, overconfident young man, eighteen, posh British accent, smug and breezy, naive optimism, comedic timing.",
+   "tempo": 1.08
+  },
+  "louis": {
+   "voice": "A gruff middle-aged man suddenly nervous, quiet and worried, hesitant, slowly realising something is wrong, comic timing.",
+   "tempo": 1.05
+  }
+ }
+}

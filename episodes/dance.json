@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 126,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {fifteen eighteen|1518}, a woman started dancing in the street, and couldn't stop.",
+   0.25
+  ],
+  [
+   "days",
+   "She danced for days. And then, it spread.",
+   0.2
+  ],
+  [
+   "week",
+   "Soon, about thirty people were dancing.",
+   0.15
+  ],
+  [
+   "huh",
+   "Is this... a party?",
+   0.35,
+   "guy"
+  ],
+  [
+   "month",
+   "By August, it may have been four hundred.",
+   0.15
+  ],
+  [
+   "fell",
+   "They danced until they collapsed.",
+   0.3
+  ],
+  [
+   "asked",
+   "So the city of Strasbourg asked its doctors for a cure.",
+   0.25
+  ],
+  [
+   "doc",
+   "More dancing!",
+   0.4,
+   "doc"
+  ],
+  [
+   "yes",
+   "Yes. The cure for dancing, was more dancing.",
+   0.2
+  ],
+  [
+   "hire",
+   "So the city reportedly opened up its halls, hired a band, and paid strong men to hold the dancers up.",
+   0.25
+  ],
+  [
+   "worse",
+   "It got worse.",
+   0.35
+  ],
+  [
+   "ban",
+   "So the council panicked, and banned dancing.",
+   0.2
+  ],
+  [
+   "shoes",
+   "Then it sent the dancers to a shrine, in holy red shoes.",
+   0.2
+  ],
+  [
+   "stop",
+   "By September, it finally stopped.",
+   0.25
+  ],
+  [
+   "why",
+   "Five hundred years later, nobody knows for sure what caused it.",
+   0.3
+  ],
+  [
+   "end",
+   "Whatever you do, don't play any music.",
+   0.7,
+   "guy"
+  ]
+ ],
+ "cast": {
+  "guy": {
+   "voice": "A confused, awkward young man, deadpan and slightly worried, comic timing, British accent.",
+   "tempo": 1.05
+  },
+  "doc": {
+   "voice": "A wildly overconfident eccentric old doctor, shouting a ridiculous idea with total triumph and joy.",
+   "tempo": 1.0
+  }
+ }
+}
