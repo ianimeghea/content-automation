@@ -1,0 +1,17 @@
+dance hook 0.12 3.97 |  In 15-18, a woman started dancing in the street and couldn't stop.
+dance days 4.34 2.65 |  She danced for days, and then it spread.
+dance week 7.19 2.14 |  Soon, about 30 people were dancing.
+dance huh 9.47 0.94 |  Is this a party?
+dance month 10.76 1.93 |  By August, it may have been 400.
+dance fell 12.84 1.7 |  They danced until they collapsed.
+dance asked 14.83 2.97 |  So the city of Strasbourg asked its doctors for a cure.
+dance doc 18.06 0.95 |  More dancing.
+dance yes 19.41 2.92 |  Yes. The cure for dancing was more dancing.
+dance hire 22.53 4.67 |  So the city reportedly opened up its halls, hired a band, and paid strong men to hold the dancers up.
+dance worse 27.45 0.83 |  It got worse.
+dance ban 28.64 2.02 |  So the council panicked and banned dancing.
+dance shoes 30.86 2.89 |  Then it sent the dancers to a shrine in holy red shoes.
+dance stop 33.95 2.11 |  By September, it finally stopped.
+dance why 36.31 3.11 |  500 years later, nobody knows for sure what caused it.
+dance end 39.71 2.09 |  Whatever you do, don't play any music.
+== dance 42.5
