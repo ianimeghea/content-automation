@@ -1,0 +1,18 @@
+pig hook 0.12 4.65 |  In 1859, America and Britain almost went to war over a pig.
+pig island 5.02 2.18 |  Both countries claimed the same small island.
+pig pig 7.35 3.12 |  Then, a British pig wandered into an American farmer's garden.
+pig ate 10.57 1.16 |  and ate his potatoes.
+pig shot 12.02 0.96 |  So the farmer shot it.
+pig offer 13.28 2.58 |  Fine. I'll pay you ten dollars for it.
+pig demand 16.17 3.44 |  $10, it's $100 or you're under arrest.
+pig army 19.91 1.75 |  So the Americans sent in the Army.
+pig ships 21.81 1.38 |  The British sent warships.
+pig face 23.39 3.23 |  Soon, hundreds of soldiers faced each other over one pig.
+pig admiral 26.92 2.19 |  I will not start a war over a pig.
+pig noshot 29.41 1.6 |  So nobody fired a single shot.
+pig camp 31.21 3.28 |  Instead, both armies camped on the island for 12 years.
+pig kaiser 34.78 2.78 |  Finally, they asked the German Kaiser to decide who owned it.
+pig won 37.77 1.05 |  He gave it to America.
+pig dead 39.12 1.76 |  Total casualties, one pig.
+pig end 41.23 1.96 |  And nobody knows if anyone ever paid for it.
+== pig 43.88
