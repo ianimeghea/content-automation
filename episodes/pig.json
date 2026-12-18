@@ -1,0 +1,136 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    50,
+    54,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {eighteen fifty nine|1859}, America and Britain almost went to war. Over a pig.",
+   0.25
+  ],
+  [
+   "island",
+   "Both countries claimed the same small island.",
+   0.15
+  ],
+  [
+   "pig",
+   "Then a British pig wandered into an American farmer's garden,",
+   0.1
+  ],
+  [
+   "ate",
+   "and ate his potatoes.",
+   0.3
+  ],
+  [
+   "shot",
+   "So the farmer shot it.",
+   0.3
+  ],
+  [
+   "offer",
+   "Fine. I'll pay you ten dollars for it.",
+   0.3,
+   "farmer"
+  ],
+  [
+   "demand",
+   "Ten dollars? It's a hundred, or you're under arrest!",
+   0.3,
+   "brit"
+  ],
+  [
+   "army",
+   "So the Americans sent in the army.",
+   0.15
+  ],
+  [
+   "ships",
+   "The British sent warships.",
+   0.2
+  ],
+  [
+   "face",
+   "Soon, hundreds of soldiers faced each other. Over one pig.",
+   0.3
+  ],
+  [
+   "admiral",
+   "I will not start a war over a pig.",
+   0.3,
+   "adm"
+  ],
+  [
+   "noshot",
+   "So nobody fired a single shot.",
+   0.2
+  ],
+  [
+   "camp",
+   "Instead, both armies camped on the island. For twelve years.",
+   0.3
+  ],
+  [
+   "kaiser",
+   "Finally, they asked the German Kaiser to decide who owned it.",
+   0.2
+  ],
+  [
+   "won",
+   "He gave it to America.",
+   0.3
+  ],
+  [
+   "dead",
+   "Total casualties: one pig.",
+   0.35
+  ],
+  [
+   "end",
+   "And nobody knows if anyone ever paid for it.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "farmer": {
+   "ref": "gruff",
+   "tempo": 1.05
+  },
+  "brit": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "adm": {
+   "ref": "officer",
+   "tempo": 1.05
+  }
+ }
+}
