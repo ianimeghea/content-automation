@@ -52,6 +52,7 @@ function char(g,x,y,s,o,t){const seed=o.seed||0,br=S(t*2.4+seed)*.008,walk=o.wal
   if(o.pall){P(g,'#fffaf0',()=>{g.moveTo(-20,-250);g.lineTo(20,-250);g.lineTo(24,-70);g.lineTo(-24,-70)},7);P(g,'#fffaf0',()=>{g.moveTo(-84,-332);g.quadraticCurveTo(0,-200,84,-332);g.lineTo(58,-346);g.quadraticCurveTo(0,-262,-58,-346)},7);g.fillStyle='#c22a44';for(const yy of[-205,-120]){g.fillRect(-4,yy-14,8,30);g.fillRect(-13,yy-5,26,8)}}}
  else{// rib cage
   g.strokeStyle=INK;g.lineWidth=30;g.beginPath();g.moveTo(0,-340);g.lineTo(0,-150);g.stroke();g.strokeStyle='#f0e8cb';g.lineWidth=16;g.stroke();for(let i=0;i<4;i++){const yy=-318+i*38,w=74-i*7;for(const[c,l]of[[INK,26],['#f0e8cb',12]]){g.strokeStyle=c;g.lineWidth=l;g.beginPath();g.moveTo(-w,yy+14);g.quadraticCurveTo(0,yy-18,w,yy+14);g.stroke()}}P(g,'#f0e8cb',()=>g.roundRect(-56,-162,112,44,20));for(const k of[-1,1])for(const[c,l]of[[INK,32],['#f0e8cb',16]]){g.strokeStyle=c;g.lineWidth=l;g.beginPath();g.moveTo(k*34,-128);g.lineTo(k*44,-6);g.lineTo(k*66,-6);g.stroke()}}
+ if(o.vest&&!o.bare)o.vest(g);
  g.restore();const sy=-300*hgt,hs=o.skull?'#f0e8cb':(o.skin||'#f2b98b'),sc=o.bare?'#f0e8cb':(o.sleeve||R),w=o.bare?32:62,cf=o.bare?'#f0e8cb':T;
  const hl=o.hl||[-118,-130*hgt],hr=o.hr2||[118,-130*hgt];
  const hd=()=>at(g,(o.hdx||0),-425*hgt-(hgt<1?22:0)-talk+(o.hdy||0),o.hs||1.08,(o.tilt||0)+S(t*1.7+seed)*.02,()=>head(g,o,t));
