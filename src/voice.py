@@ -10,7 +10,7 @@ for name in (sys.argv[1:] or S):
     c=S[name];t=0.12;buf=[np.zeros(int(.12*24000),np.float32)];cues={};words=[]
     spk={}
     for id,text,gap,*o in c['lines']:
-        vo=o[0] if o else c['voice'];spk[id]=vo
+        vo=o[0] if o else c.get('voice','narrator');spk[id]=vo
         toks=[]
         for m in re.finditer(r"\{([^|]+)\|([^}]+)\}([.,?!]*)|(\S+)",text):
             toks.append((m[1].split(),m[2]+m[3]) if m[1] else ([m[4]],m[4]))
@@ -41,5 +41,5 @@ for name in (sys.argv[1:] or S):
         g=np.zeros(int(gap*sr),np.float32);buf+=[a,g];t+=d+len(g)/sr
     full=np.concatenate(buf);sf.write(f'voice/{name}.wav',full,24000)
     amp=[round(float(np.sqrt(np.mean(full[i:i+800]**2))),4) for i in range(0,len(full)-400,400)]
-    json.dump(dict(dur=round(t,3),cues=cues,words=words,amp=amp,spk=spk,main=c['voice'],music=c.get('music')),open(f'voice/{name}.json','w'))
+    json.dump(dict(dur=round(t,3),cues=cues,words=words,amp=amp,spk=spk,main=c.get('voice','narrator'),music=c.get('music')),open(f'voice/{name}.json','w'))
     print('==',name,round(t,2))

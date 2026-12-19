@@ -1,6 +1,11 @@
-# History Got Worse: make and publish one Short
+# Two Shorts channels: make and publish one Short
 
-YouTube Shorts channel @HistoryGotWorse. "True stories. Terrible decisions." Funny animated true history, 40 to 55 seconds, 1080x1920. Everything is drawn in code (node canvas). You make ONE new episode per run, start to finish, with nobody watching. Quality beats quantity: if you can't make it good and accurate, stop without publishing and say why.
+This repo runs two YouTube Shorts channels. Your task says which one; its key (`hgw` or `rr`) is used below as `<ch>`. Everything is drawn in code (node canvas), 1080x1920. You make ONE new episode per run, start to finish, with nobody watching. Quality beats quantity: if you can't make it good and accurate, stop without publishing and say why.
+
+- **History Got Worse** (`hgw`, @HistoryGotWorse): "True stories. Terrible decisions." Funny animated true history, 40 to 55 seconds. Follow the steps below as written.
+- **History Rerolled** (`rr`): "What if history went the other way?" Real history up to a turning point, then a reroll into a funny, plausible alternate timeline. 40 to 60 seconds. Follow the steps below plus the **History Rerolled** section at the end, which overrides them where they differ.
+
+Each episode belongs to one channel: `"channel": "<ch>"` in `episodes/<ep>.json` (missing means `hgw`). Only look at your own channel's episodes when avoiding repeats and reading stats.
 
 ## Steps
 1. `npm ci`. Read `episodes/*.md` and `published/` so you never repeat a story, and `git show origin/stats:stats.txt` (views and likes per video, if the branch exists) to lean towards what works.
@@ -17,9 +22,23 @@ YouTube Shorts channel @HistoryGotWorse. "True stories. Terrible decisions." Fun
    - World is 1080x1920, `cam` centres on y=845. Captions sit at y=1500: keep faces and key action between y=350 and y=1350. Title cards at the top.
    - Sound effects are the `k` names in `src/mix.py`. Third value is volume. Never put a loud one on top of an important word.
 7. Review like a strict animator. `STILLS=0.5,2,3.5 node src/<ep>.js` writes `out/<ep>_sheet.png`; look at it with Read. Check at least two moments of every shot, including the start and end of each movement. Fix empty frames, cut-off heads, unreadable text, overlaps and anything confusing. Repeat until every frame would be worth a screenshot.
-8. Publish: commit `src/<ep>.js` and `publish/<ep>.json` containing `{"publish_at": "<UTC time>"}`, where the time is the output of `git fetch -q && git merge -q origin/main && python3 src/slot.py`, and push. The `publish` workflow renders, checks, uploads and merges to main. Poll `git fetch` every 2 minutes, for at most 60 minutes, until `published/<ep>.json` is on `origin/main`. If `FAILED.txt` appears on your branch, read it, fix the cause, delete the file and push a change to `publish/<ep>.json`. Try at most twice.
+8. Publish: commit `src/<ep>.js` and `publish/<ep>.json` containing `{"publish_at": "<UTC time>"}`, where the time is the output of `git fetch -q && git merge -q origin/main && python3 src/slot.py <ch>`, and push. The `publish` workflow renders, checks, uploads and merges to main. Poll `git fetch` every 2 minutes, for at most 60 minutes, until `published/<ep>.json` (uploaded) or `held/<ep>` (checked, waiting until the channel's login exists; that also counts as done) is on `origin/main`. If `FAILED.txt` appears on your branch, read it, fix the cause, delete the file and push a change to `publish/<ep>.json`. Try at most twice.
 9. Finish with one short message: title, link, publish time, sources used.
 
 ## Hard rules
-- Only this channel, at most one upload per run. Never edit `.github/`, `src/yt.py`, `src/publish.py`, `src/check.py` or the login secret, and never weaken a check to get past it.
+- Only the channel your task names, at most one upload per run. Never edit `.github/`, `src/yt.py`, `src/publish.py`, `src/check.py` or the login secret, and never weaken a check to get past it.
 - Free tools only. No downloaded footage, images or music, no real people's voices.
+
+## History Rerolled (`rr`)
+- **Idea:** one real turning point, then "what if it went the other way?" Pick ones with a big, visual payoff and a funny modern twist: ignored inventions, near misses, lucky weather, failed plans, tiny accidents, odd choices by rulers and explorers. There are thousands: vary era, continent and kind of what-if across the last 5 rr episodes.
+- **Skip:** living people, events in the last 70 years, what-ifs where genocide, slavery or an atrocity "succeeds" or is undone as a joke, what-ifs about Hitler or the Nazis winning, religious founders, current politics.
+- **Script:** `"channel": "rr"` and the narrator is the channel's own voice (set automatically). Shape:
+  1. Hook in under 4 seconds: the real, surprising fact as a question or teaser.
+  2. Three to five true lines that set up the turning point. Check these on two independent pages, exactly as in step 3.
+  3. The line "So let's reroll." (its own line with id `reroll`).
+  4. Six to eight lines of escalating consequences, each one a picture, with a year when it helps. Keep them plausible-sounding and grounded in the real situation. The alt-timeline label and the description mark it as speculation; never present it as what really happened.
+  5. One character line (cast voice) somewhere in the alt timeline for comedy.
+  6. A last line that snaps back to our real timeline with a dry punchline.
+- **Title:** a "What if" question or "X happened. What if...?", under 60 characters, one emoji. **Description:** the true part with what's uncertain, then: "Everything after \"let's reroll\" is speculation, for fun. It is one possible alternate timeline, not a prediction. Dialogue is dramatized." and "Narration and animation made with the help of AI." Hashtags `#history #whatif #alternatehistory #shorts`.
+- **Look:** `const R=require('./rr')(K)` right after kit. Real-timeline shots are warm and natural. The reroll line is `[s('reroll'),(g,lt)=>R.reroll(g,lt)]` with events `[s('reroll')-1.1,'riser',.6],[s('reroll'),'dice',1]`. Every alt-timeline shot ends with `R.glitch(g,lt,n)` (n = a different number per shot) and `R.chip(g,t)` so viewers always know it's the alternate timeline; use `R.year(g,'1000 AD',p)` for dates and alt skies like `altBg` in `src/steam.js`. The last shot uses `R.chip(g,t,false)`. Title card colour is `R.CY` (4th item of `head`).
+- **Quality bar:** `src/steam.js` (Rome's steam engine). Study it, then draw your own sets, props and jokes for the new story.
