@@ -1,0 +1,120 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    40,
+    47,
+    52
+   ],
+   [
+    36,
+    43,
+    48
+   ],
+   [
+    38,
+    45,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "The Dutch once gave up New York, for an island full of nutmeg.",
+   0.3
+  ],
+  [
+   "ships",
+   "In {sixteen sixty-four|1664}, English warships reached New Amsterdam, the Dutch town on Manhattan.",
+   0.15
+  ],
+  [
+   "surrender",
+   "The governor gave up without a fight. It became New York.",
+   0.3
+  ],
+  [
+   "run",
+   "But the Dutch wanted Run, a tiny Indonesian island covered in nutmeg.",
+   0.15
+  ],
+  [
+   "fortune",
+   "Nutmeg was worth a fortune.",
+   0.25
+  ],
+  [
+   "breda",
+   "In the {sixteen sixty-seven|1667} peace treaty, England kept Manhattan. The Dutch kept the nutmeg.",
+   0.25
+  ],
+  [
+   "again",
+   "The Dutch even retook New York in {sixteen seventy-three|1673}. Then gave it back.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "keep",
+   "This time, the Dutch keep Manhattan.",
+   0.2
+  ],
+  [
+   "canals",
+   "By {seventeen hundred|1700}, Broadway is a canal.",
+   0.15
+  ],
+  [
+   "skinny",
+   "By {nineteen hundred|1900}, the skyscrapers are tall, skinny, and slightly leaning.",
+   0.2
+  ],
+  [
+   "bikes",
+   "No yellow taxis. Just yellow bicycles. Millions of them.",
+   0.15
+  ],
+  [
+   "cycling",
+   "Hey! I'm cycling here!",
+   0.3,
+   "cyclist"
+  ],
+  [
+   "statue",
+   "The statue in the harbor holds up a wheel of cheese.",
+   0.2
+  ],
+  [
+   "slice",
+   "And the famous New York slice? A stroopwafel.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, the Dutch got the nutmeg. It's now a few dollars a jar.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "cyclist": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ }
+}
