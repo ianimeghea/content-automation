@@ -1,0 +1,17 @@
+manhattan hook 0.12 3.45 |  The Dutch once gave up New York for an island full of nutmeg.
+manhattan ships 3.87 5.34 |  In 1664, English warships reach New Amsterdam, the Dutch town on Manhattan.
+manhattan surrender 9.36 2.79 |  The governor gave up without a fight, it became New York.
+manhattan run 12.45 4.17 |  But the Dutch wanted run, a tiny Indonesian island covered in nutmeg.
+manhattan fortune 16.77 1.59 |  Newt Meg was worth a fortune.
+manhattan breda 18.61 5.23 |  In the 1667 peace treaty, England kept Manhattan. The Dutch kept the nutmeg.
+manhattan again 24.09 4.47 |  The Dutch even retook New York in 1673. Then gave it back.
+manhattan reroll 28.91 1.09 |  So let's re-roll.
+manhattan keep 30.5 2.17 |  This time, the Dutch keep Manhattan.
+manhattan canals 32.87 2.83 |  By 1700, Broadway is a canal.
+manhattan skinny 35.85 4.64 |  By 1900, the skyscrapers are tall, skinny, and slightly leaning.
+manhattan bikes 40.69 4.16 |  No yellow taxis, just yellow bicycles, millions of them.
+manhattan cycling 45.0 1.78 |  Hey, I'm cycling here!
+manhattan statue 47.09 2.74 |  The statue in the harbor holds up a wheel of cheese.
+manhattan slice 50.03 2.64 |  and the famous New York Slice, a Stroop Wafel.
+manhattan end 53.02 4.14 |  Back in our timeline, the Dutch got the nutmeg. It's now a few dollars a jar.
+== manhattan 57.86
