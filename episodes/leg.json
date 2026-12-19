@@ -1,0 +1,131 @@
+{
+ "music": {
+  "bpm": 132,
+  "chords": [
+   [
+    50,
+    54,
+    57
+   ],
+   [
+    45,
+    49,
+    52
+   ],
+   [
+    47,
+    50,
+    54
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {eighteen forty two|1842}, Mexico held a state funeral, for a leg.",
+   0.25
+  ],
+  [
+   "whose",
+   "It was General Santa Anna's.",
+   0.2
+  ],
+  [
+   "lost",
+   "He lost it in {eighteen thirty eight|1838}, to a French cannon.",
+   0.15
+  ],
+  [
+   "pastry",
+   "In a war that started with a pastry chef's complaint.",
+   0.3
+  ],
+  [
+   "bury",
+   "Bury it. With full military honours!",
+   0.3,
+   "sa"
+  ],
+  [
+   "ranch",
+   "So it was buried on his estate.",
+   0.2
+  ],
+  [
+   "dig",
+   "Four years later, he ran Mexico again. So he dug it up.",
+   0.25
+  ],
+  [
+   "parade",
+   "The leg was paraded into Mexico City.",
+   0.15
+  ],
+  [
+   "poems",
+   "Cannons fired. Poems were read. It got a monument.",
+   0.3
+  ],
+  [
+   "mob",
+   "Then he was overthrown, and a mob reportedly dragged the leg through the streets.",
+   0.35
+  ],
+  [
+   "camp",
+   "In {eighteen forty seven|1847}, soldiers from Illinois surprised his camp.",
+   0.15
+  ],
+  [
+   "cork",
+   "He escaped. His cork leg did not.",
+   0.25
+  ],
+  [
+   "boys",
+   "Boys! He forgot his leg!",
+   0.3,
+   "boy"
+  ],
+  [
+   "ask",
+   "Mexico has asked for it back.",
+   0.2
+  ],
+  [
+   "nope",
+   "Nope. It's ours now.",
+   0.35,
+   "ill"
+  ],
+  [
+   "end",
+   "So one leg got a funeral, and one got a museum. Most legs just get socks.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "sa": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "boy": {
+   "ref": "eager",
+   "tempo": 1.05
+  },
+  "ill": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
