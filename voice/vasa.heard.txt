@@ -1,0 +1,17 @@
+vasa hook 0.12 4.98 |  In 1628, Sweden built the mightiest warship on Earth. It sank in about 20 minutes.
+vasa king 5.35 2.54 |  The King wanted 64 cannons on two decks.
+vasa test 8.05 3.03 |  First, a test. 30 sailors ran across the deck.
+vasa rock 11.22 3.88 |  After three runs it rocked so badly, the admiral stopped the test.
+vasa adm 15.3 2.72 |  Very wobbly. Anyway, the king's waiting.
+vasa sail 18.37 2.4 |  So they sailed it anyway, crowds came to watch.
+vasa ports 20.93 2.39 |  The gunports were open, ready to fire a salute.
+vasa wave 23.47 1.64 |  Wave to the crowd, lads.
+vasa gust 25.41 1.14 |  Then, a gust of wind.
+vasa lean 26.8 3.08 |  The ship leaned, water poured in through the gun ports.
+vasa sank 30.08 2.25 |  and the pride of Sweden's sink less than a mile out.
+vasa inq 32.67 1.56 |  The inquiry punished nobody.
+vasa verdict 34.43 2.14 |  Verdict, it was the water's fault.
+vasa raise 36.92 2.81 |  333 years later, they pulled it back up.
+vasa museum 39.93 2.96 |  Today, it's the most visited museum in Scandinavia.
+vasa end 43.15 2.06 |  Finally, a job it's good at, staying still.
+== vasa 45.9
