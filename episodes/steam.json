@@ -1,0 +1,125 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 124,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    43,
+    50,
+    59
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "Two thousand years ago, the Romans had a steam engine. And they used it as a toy.",
+   0.3
+  ],
+  [
+   "hero",
+   "An engineer in Roman Egypt, Hero of Alexandria, built a metal ball that spun on steam.",
+   0.15
+  ],
+  [
+   "spin",
+   "Behold! It spins!",
+   0.3,
+   "hero"
+  ],
+  [
+   "water",
+   "He also built a machine that sold holy water for a coin.",
+   0.25
+  ],
+  [
+   "clap",
+   "And everyone just clapped, and went home.",
+   0.3
+  ],
+  [
+   "wait",
+   "Nobody built a working steam engine for another sixteen hundred years.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "bigger",
+   "This time, someone asks: what if we made it bigger?",
+   0.2
+  ],
+  [
+   "mines",
+   "By the year {one hundred|100}, steam pumps drain Rome's flooded mines.",
+   0.15
+  ],
+  [
+   "ships",
+   "Steam ships cross the Mediterranean in days, not weeks.",
+   0.15
+  ],
+  [
+   "roads",
+   "Steam chariots clog every road to Rome.",
+   0.2
+  ],
+  [
+   "traffic",
+   "Traffic! In my Forum!",
+   0.3,
+   "senator"
+  ],
+  [
+   "early",
+   "Factories, railways, newspapers. All fifteen hundred years early.",
+   0.2
+  ],
+  [
+   "moon",
+   "By the year {one thousand|1000}, a Roman rocket lands on the Moon.",
+   0.2
+  ],
+  [
+   "latin",
+   "And the first words on the Moon? In Latin.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, it's still in a museum. Spinning.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "hero": {
+   "ref": "eager",
+   "tempo": 1.05
+  },
+  "senator": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}

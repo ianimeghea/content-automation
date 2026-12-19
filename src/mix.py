@@ -25,6 +25,11 @@ def sfx(k):
     if k=='choir':t=T(2);return .07*sum(np.sin(2*np.pi*f*t+.4*np.sin(2*np.pi*5*t)) for f in(392,494,587,784))*np.sin(np.pi*t/2)
     if k=='riser':t=T(1.2);return .3*filt(rs.randn(len(t)),[900,7000],'band')*(t/1.2)**3+.08*np.sin(2*np.pi*(200*t+250*t*t))*(t/1.2)**2
     if k=='rewind':t=T(1.5);return .13*np.sin(2*np.pi*(300*t+420*t*t))*np.sin(np.pi*t/1.5)+.2*filt(rs.randn(len(t)),[800,5000],'band')*np.sin(np.pi*t/1.5)*(.6+.4*np.sin(2*np.pi*16*t))
+    if k=='dice':
+        o=np.zeros(int(.9*SR))
+        for i,q in enumerate([0,.09,.2,.27,.4,.5,.58,.7]):
+            u=T(.06);j=int(q*SR);o[j:j+len(u)]+=(.5-.04*i)*filt(rs.randn(len(u)),[1500,6000],'band')*np.exp(-u*90)+.2*np.sin(2*np.pi*(900+80*i)*u)*np.exp(-u*60)
+        return o
 def music(n,bpm,chords,drums,drop):
     out=np.zeros((n+SR*3,2));b=60/bpm;m=lambda x:440*2**((x-69)/12)
     def add(x,at,pan=0):

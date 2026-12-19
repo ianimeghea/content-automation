@@ -20,18 +20,21 @@ jobs:
           mkdir -p out secrets
           git config user.name publish-bot; git config user.email actions@users.noreply.github.com; git fetch -q origin main; git merge -q --no-edit origin/main
       - name: render and check
+        env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}'}
         run: |
-          set -eo pipefail; { for f in publish/*.json; do e=$(basename $f .json); [ -f published/$e.json ] && continue
+          set -eo pipefail; { for e in $(python src/pending.py render); do
           node src/$e.js; python src/mix.py $e; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
       - name: upload
-        env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}'}
+        env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}'}
         run: |
-          set -eo pipefail; exec > >(tee -a /tmp/log.txt) 2>&1; umask 077; printf '%s' "$YT_TOKEN" > secrets/token.json; trap 'rm -f secrets/token.json' EXIT
-          for f in publish/*.json; do e=$(basename $f .json); [ -f published/$e.json ] && continue
-          python src/publish.py $e; git add published/$e.json; git commit -qm "Published $e"; done
+          set -eo pipefail; exec > >(tee -a /tmp/log.txt) 2>&1; umask 077; trap 'rm -f secrets/token*.json' EXIT
+          [ -n "$YT_TOKEN" ] && printf '%s' "$YT_TOKEN" > secrets/token.json; [ -n "$YT_TOKEN_RR" ] && printf '%s' "$YT_TOKEN_RR" > secrets/token_rr.json
+          UP=" $(python src/pending.py upload) "
+          for e in $(python src/pending.py render); do case "$UP" in *" $e "*) python src/publish.py $e; git add published/$e.json; git commit -qm "Published $e";;
+            *) mkdir -p held; touch held/$e; git add held/$e; git commit -qm "Checked $e, waiting for its channel's login";; esac; done
           for i in 1 2 3 4; do git fetch -q origin main; git merge -q --no-edit origin/main; git push -q origin HEAD:main && break; sleep 5; [ $i -lt 4 ]; done
           # latest numbers only, on a branch with no history
-          python src/yt.py stats > /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
+          python src/yt.py stats > /tmp/stats.txt; [ -n "$YT_TOKEN_RR" ] && CH=rr python src/yt.py stats >> /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
       - name: report failure to the branch
         if: failure() && github.ref != 'refs/heads/main'
         run: |

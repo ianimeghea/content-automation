@@ -54,5 +54,9 @@
  "panic": {
   "voice": "A high-strung man in total panic, shouting in terror, undignified and comic.",
   "text": "Run! Run! It's right behind me! Why is nobody helping me?!"
+ },
+ "narrator_rr": {
+  "voice": "A charismatic young American woman telling a wild story to friends, fast and playful, bright and expressive, dramatic pauses, slightly mischievous, clear diction.",
+  "text": "What if history went the other way? One tiny choice, one lucky break. So let's reroll it, and watch everything change."
  }
 }

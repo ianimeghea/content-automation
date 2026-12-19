@@ -1,0 +1,4 @@
+{
+ "hgw": {"name": "History Got Worse", "id": "UC5XjYKKyGZjgZO3EXWbIMyA", "token": "token.json", "secret": "YT_TOKEN", "hours": [13, 19], "narrator": "narrator"},
+ "rr": {"name": "History Rerolled", "id": "", "token": "token_rr.json", "secret": "YT_TOKEN_RR", "hours": [16, 22], "narrator": "narrator_rr"}
+}
