@@ -1,0 +1,17 @@
+steam hook 0.12 4.38 |  Two thousand years ago, the Romans had a steam engine, and they used it as a toy.
+steam hero 4.8 5.11 |  An engineer in Roman Egypt, hero of Alexandria, built a metal ball that spun on steam.
+steam spin 10.06 1.62 |  Behold, it spins!
+steam water 11.98 3.01 |  He also built a machine that sold holy water for a coin.
+steam clap 15.24 2.57 |  and everyone just clapped and went home.
+steam wait 18.11 3.86 |  Nobody built a working steam engine for another 1,600 years.
+steam reroll 22.31 1.02 |  So let's re-roll.
+steam bigger 23.83 3.05 |  This time someone asks, what if we made it bigger?
+steam mines 27.09 3.74 |  By the year 100, steam pump strain roams flooded mines.
+steam ships 30.98 3.04 |  Steam ships cross the Mediterranean in days, not weeks.
+steam roads 34.17 2.57 |  Steam Chariots clog every road to Rome.
+steam traffic 36.94 2.02 |  traffic in my forum.
+steam early 39.26 4.27 |  factories, railways, newspapers, all 1,500 years early.
+steam moon 43.73 3.52 |  By the year 1000, a Roman rocket lands on the moon.
+steam latin 47.45 2.28 |  and the first words on the moon in Latin.
+steam end 50.08 2.89 |  Back in our timeline, it's still in a museum, spinning.
+== steam 53.67
