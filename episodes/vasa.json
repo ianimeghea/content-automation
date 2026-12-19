@@ -1,0 +1,131 @@
+{
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    43,
+    46,
+    50
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {sixteen twenty eight|1628}, Sweden built the mightiest warship on Earth. It sank in about twenty minutes.",
+   0.25
+  ],
+  [
+   "king",
+   "The king wanted {sixty four|64} cannons, on two decks.",
+   0.15
+  ],
+  [
+   "test",
+   "First, a test. Thirty sailors ran across the deck.",
+   0.15
+  ],
+  [
+   "rock",
+   "After three runs, it rocked so badly, the admiral stopped the test.",
+   0.2
+  ],
+  [
+   "adm",
+   "Very wobbly. Anyway, the king's waiting.",
+   0.35,
+   "adm"
+  ],
+  [
+   "sail",
+   "So they sailed it anyway. Crowds came to watch.",
+   0.15
+  ],
+  [
+   "ports",
+   "The gunports were open, ready to fire a salute.",
+   0.15
+  ],
+  [
+   "wave",
+   "Wave to the crowd, lads!",
+   0.3,
+   "cap"
+  ],
+  [
+   "gust",
+   "Then, a gust of wind.",
+   0.25
+  ],
+  [
+   "lean",
+   "The ship leaned. Water poured in through the gunports.",
+   0.2
+  ],
+  [
+   "sank",
+   "And the pride of Sweden sank, less than a mile out.",
+   0.35
+  ],
+  [
+   "inq",
+   "The inquiry punished nobody.",
+   0.2
+  ],
+  [
+   "verdict",
+   "Verdict: it was the water's fault.",
+   0.35,
+   "judge"
+  ],
+  [
+   "raise",
+   "{Three hundred thirty three|333} years later, they pulled it back up.",
+   0.2
+  ],
+  [
+   "museum",
+   "Today, it's the most visited museum in Scandinavia.",
+   0.25
+  ],
+  [
+   "end",
+   "Finally, a job it's good at. Staying still.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "adm": {
+   "ref": "gruff",
+   "tempo": 1.05
+  },
+  "cap": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "judge": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
