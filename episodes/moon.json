@@ -1,0 +1,136 @@
+{
+ "music": {
+  "bpm": 124,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {eighteen thirty-five|1835}, a New York newspaper announced bat-people on the Moon.",
+   0.25
+  ],
+  [
+   "who",
+   "It said astronomer John Herschel had seen them, through a giant telescope.",
+   0.2
+  ],
+  [
+   "real",
+   "Herschel was real, and really was in South Africa.",
+   0.15
+  ],
+  [
+   "clue",
+   "He had no idea he was in the news.",
+   0.3
+  ],
+  [
+   "daily",
+   "Each day, the story got wilder.",
+   0.15
+  ],
+  [
+   "zoo",
+   "Bison. Unicorns. Beavers walking on two legs.",
+   0.25
+  ],
+  [
+   "bats",
+   "And then: winged people. Man-bats.",
+   0.3
+  ],
+  [
+   "fan",
+   "I knew it! I always knew it!",
+   0.35,
+   "fan"
+  ],
+  [
+   "sales",
+   "Readers loved it. So did some scientists.",
+   0.2
+  ],
+  [
+   "yale",
+   "Two from Yale reportedly came to New York, to see the original journal.",
+   0.2
+  ],
+  [
+   "clerk",
+   "It's, uh... at the printers.",
+   0.35,
+   "clerk"
+  ],
+  [
+   "gone",
+   "Small problem. That journal had shut down years before.",
+   0.25
+  ],
+  [
+   "locke",
+   "It was all made up, most likely by a reporter named Richard Adams Locke.",
+   0.25
+  ],
+  [
+   "later",
+   "The real Herschel later complained he was pestered about it,",
+   0.1
+  ],
+  [
+   "langs",
+   "in English, French, Italian and German.",
+   0.3
+  ],
+  [
+   "deny",
+   "There are no bat-people!",
+   0.35,
+   "hers"
+  ],
+  [
+   "end",
+   "Which is exactly what a bat-person would say.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "fan": {
+   "ref": "eager",
+   "tempo": 1.05
+  },
+  "clerk": {
+   "ref": "nervous",
+   "tempo": 1.05
+  },
+  "hers": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
