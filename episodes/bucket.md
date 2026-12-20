@@ -1,4 +1,4 @@
-TITLE: Italy Fought a War and Won a Bucket 🪣
+TITLE: An Italian City Won a War. The Prize? A Bucket 🪣
 
 DESCRIPTION:
 In November 1325, Bologna and Modena, rival city-states in northern Italy, fought the Battle of Zappolino. Bologna's army was several times larger, and Modena won. The Modenese chased the Bolognese back to their city and took a wooden bucket from a well outside the gates as a trophy. It's known as the War of the Bucket, and it really happened.
