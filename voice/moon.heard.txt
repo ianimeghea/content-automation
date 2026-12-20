@@ -1,0 +1,18 @@
+moon hook 0.12 3.71 |  In 1835, a New York newspaper announced bat people on the moon.
+moon who 4.08 3.48 |  It said astronomer John Herschel had seen them through a giant telescope.
+moon real 7.76 2.42 |  Herschel was real, and really was in South Africa.
+moon clue 10.33 1.7 |  He had no idea he was in the news.
+moon daily 12.34 1.73 |  Each day the story got wilder.
+moon zoo 14.22 3.11 |  bison, unicorns, beavers walking on two legs.
+moon bats 17.58 2.54 |  And then, winged people, man bats...
+moon fan 20.42 2.17 |  I knew it. I always knew it.
+moon sales 22.94 2.31 |  readers loved it, so did some scientists.
+moon yale 25.45 3.42 |  Two from Yale reportedly came to New York to see the original journal.
+moon clerk 29.07 1.56 |  It's at the printers.
+moon gone 30.98 2.98 |  Small problem, that journal had shut down years before.
+moon locke 34.21 3.85 |  It was all made up, most likely by a reporter named Richard Adams Lock.
+moon later 38.31 2.36 |  The real Herschel later complained he was pestered about it.
+moon langs 40.77 2.74 |  in English, French, Italian, and German.
+moon deny 43.81 2.04 |  There are no man-bats!
+moon end 46.2 1.93 |  which is exactly what a man bat would say.
+== moon 48.83
