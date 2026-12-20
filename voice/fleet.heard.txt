@@ -1,0 +1,15 @@
+fleet hook 0.12 4.59 |  600 years ago, China had the biggest fleet on Earth. Then it quit.
+fleet fleet 5.01 4.32 |  From 1405, Admiral Jung he led seven giant voyages.
+fleet africa 9.48 2.43 |  Hundreds of ships all the way to East Africa.
+fleet giraffe 12.1 4.14 |  A giraffe reached the emperor. The court called it a lucky magic beast.
+fleet rot 16.49 4.58 |  After 1433, the voyages stopped. The ships were left to rot.
+fleet reroll 21.43 1.02 |  So let's re-roll.
+fleet keep 22.95 2.45 |  This time, the emperor says, keep sailing.
+fleet cape 25.6 3.06 |  By 1440, Chinese ships sail around Africa.
+fleet lisbon 28.82 3.51 |  Lisbon wakes up to 100 junks selling silk and tea.
+fleet columbus 32.52 5.12 |  In 1492, Columbus goes looking for China. China finds him first.
+fleet three 37.79 2.25 |  Only three ships, how adorable.
+fleet money 40.34 2.73 |  European kings pay their bills in Chinese paper money.
+fleet pets 43.22 2.07 |  and every royal court wants a giraffe.
+fleet end 45.59 3.55 |  Back in our timeline, the fleet rotted. The giraffe got a portrait.
+== fleet 49.84
