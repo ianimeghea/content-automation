@@ -1,0 +1,17 @@
+bucket hook 0.12 4.55 |  In 1325, an Italian city won a war. The prize? A bucket. A bucket.
+bucket rivals 4.97 2.95 |  Modena and Bologna were neighbors. They hated each other.
+bucket march 8.12 2.69 |  So Baloney marched out with about 32,000 men.
+bucket boast 11.01 2.91 |  32,000, they won't even show up.
+bucket few 14.22 2.26 |  Moderna showed up with about 7,000.
+bucket ran 16.73 3.11 |  At Zapolino, Bologna's giant army broke and ran.
+bucket gates 20.04 2.52 |  Modena chased them all the way to Bologna's gates.
+bucket party 22.77 3.53 |  The story goes, they partied outside the walls just to rub it in.
+bucket taunt 26.5 2.14 |  Lovely walls, shame about the army.
+bucket trophy 28.94 3.04 |  Then they grabbed a trophy, gold, the city keys,
+bucket well 32.23 1.98 |  No, a wooden bucket from a well.
+bucket ours 34.45 1.51 |  Hey, that's our bucket.
+bucket tower 36.26 2.52 |  They hung it in their bell tower, like a crown jewel.
+bucket legend 38.98 3.62 |  Legend later said the war started over the bucket. It didn't. That's worse.
+bucket today 42.85 3.19 |  700 years on, it's still in Modena's Town Hall.
+bucket end 46.29 1.25 |  Bologna never got it back.
+== bucket 48.34
