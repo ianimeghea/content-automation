@@ -23,7 +23,7 @@ Each episode belongs to one channel: `"channel": "<ch>"` in `episodes/<ep>.json`
    - Sound effects are the `k` names in `src/mix.py`. Third value is volume. Never put a loud one on top of an important word.
 7. Review like a strict animator. `STILLS=0.5,2,3.5 node src/<ep>.js` writes `out/<ep>_sheet.png`; look at it with Read. Check at least two moments of every shot, including the start and end of each movement. Fix empty frames, cut-off heads, unreadable text, overlaps and anything confusing. Repeat until every frame would be worth a screenshot.
 8. Publish: commit `src/<ep>.js` and `publish/<ep>.json` containing `{"publish_at": "<UTC time>"}`, where the time is the output of `git fetch -q && git merge -q origin/main && python3 src/slot.py <ch>`, and push. The `publish` workflow renders, checks, uploads and merges to main. Poll `git fetch` every 2 minutes, for at most 60 minutes, until `published/<ep>.json` (uploaded) or `held/<ep>` (checked, waiting until the channel's login exists; that also counts as done) is on `origin/main`. If `FAILED.txt` appears on your branch, read it, fix the cause, delete the file and push a change to `publish/<ep>.json`. Try at most twice.
-9. **`hgw` only: Spanish dub.** Follow the **Spanish dub** section below for this episode, then for at most one older `hgw` episode in `published/` that has no `episodes/<ep>_es.json` yet.
+9. **`hgw` only: Spanish dub.** Follow the **Spanish dub** section below for this episode only (one dub per run keeps all channels under YouTube's daily upload quota).
 10. Finish with one short message: title, link, publish time, sources used, and which dubs you queued.
 
 ## Hard rules
