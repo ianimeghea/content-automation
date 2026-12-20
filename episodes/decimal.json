@@ -1,0 +1,110 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    48,
+    55,
+    60
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "In {seventeen ninety-three|1793}, France made the day ten hours long. What if it had stuck?",
+   0.3
+  ],
+  [
+   "minutes",
+   "Each hour had a hundred minutes. Each minute, a hundred seconds.",
+   0.2
+  ],
+  [
+   "week",
+   "Even the week got ten days. With one day off.",
+   0.25
+  ],
+  [
+   "clocks",
+   "Clockmakers built clocks with two faces, just in case.",
+   0.25
+  ],
+  [
+   "dropped",
+   "People hated it. By {seventeen ninety-five|1795}, the ten-hour day was dropped.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "keeps",
+   "This time, the ten-hour day and the ten-day week both stick.",
+   0.2
+  ],
+  [
+   "europe",
+   "Napoleon carries it across Europe, along with the metre.",
+   0.2
+  ],
+  [
+   "britain",
+   "Britain keeps twenty-four hours. Out of spite.",
+   0.3
+  ],
+  [
+   "paris",
+   "In {eighteen eighty-four|1884}, the world sets its clocks to Paris, not London.",
+   0.2
+  ],
+  [
+   "noon",
+   "Noon is now five o'clock. Midnight is ten.",
+   0.25
+  ],
+  [
+   "rant",
+   "Nine days of work for one day off?!",
+   0.3,
+   "worker"
+  ],
+  [
+   "today",
+   "Today, the work day lasts four hours. About as long as yours.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, France kept the metre. And gave time back.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "worker": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ }
+}
