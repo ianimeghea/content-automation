@@ -1,6 +1,6 @@
 // Shared helpers for episodes: timing, title cards, recurring props and extras.
 const L=require('./lib'),T=require('./toon');const{clamp,prog,back,text}=L,{INK,TAU,S,P,E,box,at,rng}=T;
-module.exports=name=>{const d=L.load(name),amp=t=>{const i=Math.floor(t*60);return clamp(((d.amp[i]||0)+(d.amp[i+2]||0))*4.2)};
+module.exports=name=>{const base=name;if(process.env.DUB)name+='_'+process.env.DUB;const d=L.load(name,base),amp=t=>{const i=Math.floor(t*60);return clamp(((d.amp[i]||0)+(d.amp[i+2]||0))*4.2)};
 const K={d,s:d.s,e:d.e,w:d.word,talk:(id,t)=>t>d.s(id)&&t<d.e(id)?amp(t):0,
 poster(g,l1,l2,c,p,y=250,z=104){if(p>0)at(g,540,y,back(p),-.025,()=>{text(g,l1,0,0,z,{st:28});if(l2)text(g,l2,0,z+2,z,{c,st:28})})},
 rays(g,c,x,y,t,n=28){g.fillStyle=c;for(let i=0;i<n;i+=2){const a=i/n*TAU+t*.25,b=(i+1)/n*TAU+t*.25;g.beginPath();g.moveTo(x,y);g.lineTo(x+2200*Math.cos(a),y+2200*S(a));g.lineTo(x+2200*Math.cos(b),y+2200*S(b));g.fill()}},

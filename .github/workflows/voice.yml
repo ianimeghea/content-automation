@@ -1,7 +1,7 @@
 name: voice
 # Records the voices for any episode script that has none yet, then commits timings and audio to the same branch.
 on: {workflow_dispatch: {}, push: {paths: ['episodes/*.json']}}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 concurrency: {group: 'voice-${{ github.ref }}'}
 jobs:
   voice:
@@ -19,10 +19,14 @@ jobs:
         uses: actions/cache@v4
         with: {path: ~/.cache/huggingface, key: qwen-tts-06b}
       - if: steps.new.outputs.eps != ''
+        env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg sox >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip -q install qwen-tts soundfile; python -m venv /tmp/w; /tmp/w/bin/pip -q install -r requirements.txt
           set -eo pipefail; for e in ${{ steps.new.outputs.eps }}; do python src/voices_cloud.py $e; /tmp/w/bin/python src/voice.py $e | tee voice/$e.heard.txt; done
           git config user.name voice-bot; git config user.email actions@users.noreply.github.com
           for e in ${{ steps.new.outputs.eps }}; do git add -f voice/$e.json voice/$e.wav voice/$e.heard.txt; done
+          # dubs need no review: queue them straight for publishing
+          P=""; for e in ${{ steps.new.outputs.eps }}; do if grep -q '"dub"' episodes/$e.json && [ ! -f publish/$e.json ]; then mkdir -p publish; echo '{}' > publish/$e.json; git add publish/$e.json; P=1; fi; done
           git commit -qm "Voices:${{ steps.new.outputs.eps }}"; git pull -q --rebase; git push
+          [ -z "$P" ] || gh workflow run publish.yml --ref "${{ github.ref_name }}"

@@ -4,10 +4,13 @@ import os
 S=json.load(open('src/scripts.json'))
 for n in sys.argv[1:]:
     if os.path.exists(f'episodes/{n}.json'): S[n]=json.load(open(f'episodes/{n}.json'))
-k=None;W=WhisperModel('base.en',compute_type='int8')
-norm=lambda w:re.sub(r"[^a-z0-9]","",w.lower())
+k=None;WM={}
+def W(lang):
+    if lang not in WM: WM[lang]=WhisperModel('base.en' if lang=='en' else 'small',compute_type='int8')
+    return WM[lang]
+norm=lambda w:re.sub(r"[\W_]","",w.lower())
 for name in (sys.argv[1:] or S):
-    c=S[name];t=0.12;buf=[np.zeros(int(.12*24000),np.float32)];cues={};words=[]
+    c=S[name];lang=c.get('lang','en');t=0.12;buf=[np.zeros(int(.12*24000),np.float32)];cues={};words=[]
     spk={}
     for id,text,gap,*o in c['lines']:
         vo=o[0] if o else c.get('voice','narrator');spk[id]=vo
@@ -24,7 +27,7 @@ for name in (sys.argv[1:] or S):
             a,sr=k.create(plain,voice=vo,speed=o[1] if len(o)>1 else c['speed'],lang='en-gb' if vo[0]=='b' else 'en-us')
         nz=np.where(np.abs(a)>.01)[0];a=a[max(0,nz[0]-400):nz[-1]+1200].astype(np.float32);d=len(a)/sr
         sf.write('voice/_s.wav',a,sr)
-        ws=[w for s in W.transcribe('voice/_s.wav',word_timestamps=True)[0] for w in s.words]
+        ws=[w for s in W(lang).transcribe('voice/_s.wav',word_timestamps=True,language=lang)[0] for w in s.words]
         print(name,id,round(t,2),round(d,2),'|',''.join(w.word for w in ws))
         spoken=[norm(x) for tk in toks for x in tk[0]];heard=[norm(w.word) for w in ws]
         L=[len(x)+1.5 for x in spoken];cum=np.concatenate([[0],np.cumsum(L)])/sum(L)

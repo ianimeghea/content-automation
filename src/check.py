@@ -12,9 +12,10 @@ e=sh('ffmpeg','-hide_banner','-i',f,'-af','ebur128=peak=true','-f','null','-').s
 if not -15.5<=I<=-12.5 or P>-.5: bad.append(f'loudness {I} peak {P}')
 b=sh('ffmpeg','-hide_banner','-i',f,'-vf','blackdetect=d=0.4:pix_th=0.06','-an','-f','null','-').stderr
 if 'black_start' in b: bad.append('black frames')
-n=lambda t:re.findall(r"[a-z]+",t.lower().replace("'",''))
-script=n(' '.join(re.sub(r"\{([^|]+)\|[^}]+\}",'',l[1]) for l in json.load(open(f'episodes/{ep}.json'))['lines']))
-heard=n(' '.join(s.text for s in WhisperModel('base.en',compute_type='int8').transcribe(f)[0]))
+n=lambda t:re.findall(r"[^\W\d_]+",t.lower().replace("'",''))
+E=json.load(open(f'episodes/{ep}.json'));lang=E.get('lang','en')
+script=n(' '.join(re.sub(r"\{([^|]+)\|[^}]+\}",'',l[1]) for l in E['lines']))
+heard=n(' '.join(s.text for s in WhisperModel('base.en' if lang=='en' else 'small',compute_type='int8').transcribe(f,language=lang)[0]))
 hit=sum(m.size for m in difflib.SequenceMatcher(None,script,heard,autojunk=False).get_matching_blocks())/len(script)
 print(f'{ep}: {dv:.1f}s, {I} LUFS, peak {P}, words understood {hit:.0%}')
 if hit<.85: bad.append('words hard to understand. Heard: '+' '.join(heard))

@@ -1,0 +1,62 @@
+{
+ "narrator": {
+  "voice": "A charismatic man in his forties with a warm, rich, deep voice, native Latin American Spanish speaker. Dry wit and deadpan comic timing, like a storyteller who cannot believe how absurd this true story is. Lively, confident, quick pace, very natural and human, clear studio recording.",
+  "text": "En el año ochocientos noventa y siete, el papa llevó a juicio a un hombre muerto. ¿El acusado? Un antiguo papa, muerto desde hacía nueve meses. Y luego... todo empeoró."
+ },
+ "rage": {
+  "voice": "A furious, booming, theatrical middle-aged man with a deep voice, shouting in rage in outrage, unhinged. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Cómo se atreven! ¡En mi propia casa! ¡Fuera de aquí, todos, antes de que los eche yo mismo!"
+ },
+ "nervous": {
+  "voice": "A terrified, nervous young man with a higher shaky voice, stammering and hesitating, clearly making it up on the spot, awkward comic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Eh... bueno, verá... ya estaba así cuando llegué. ¿Sí? Se lo juro."
+ },
+ "smug": {
+  "voice": "A cheerful, overconfident young man, smug and breezy, naive optimism, comedic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Tranquilos, todos. Lo tengo todo pensado. En serio, ¿qué podría salir mal?"
+ },
+ "pompous": {
+  "voice": "A pompous old man with a gravelly posh voice, offended and petty, theatrical. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Esto es un ultraje! ¿Tiene usted idea de quién soy yo? Jamás me habían insultado así."
+ },
+ "gruff": {
+  "voice": "A gruff middle-aged man, quiet and worried, hesitant, slowly realising something is wrong, comic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Un momento. ¿Se supone que tiene que hacer ese ruido? No creo que deba hacer eso."
+ },
+ "officer": {
+  "voice": "A supremely confident old-fashioned army officer, clipped, smug and relaxed, middle-aged man. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Nada de qué preocuparse, muchachos. Terminamos antes de la merienda. Sigan."
+ },
+ "politician": {
+  "voice": "A pompous middle-aged politician, sceptical and slow at first, then suddenly delighted and enthusiastic, comic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Mmm... no sé, no sé... ¡Un momento! ¡Pero si es una idea brillante! ¡Aprobado!"
+ },
+ "doctor": {
+  "voice": "A wildly overconfident eccentric old doctor announcing a ridiculous idea with total triumph and joy. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Señores, lo he descubierto! ¡La cura para todo! ¡Y es absolutamente ridícula!"
+ },
+ "deadpan": {
+  "voice": "A bored, deadpan young man, flat and dry, unimpressed, comic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "Ah. Qué sorpresa. Otra vez lo mismo. Fascinante."
+ },
+ "queen": {
+  "voice": "A haughty, imperious middle-aged woman, icy and sarcastic, powerful. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¿Y esto es lo mejor que pueden ofrecerme? Qué decepción tan predecible."
+ },
+ "lady": {
+  "voice": "A quick-witted, exasperated young woman, fed up with the fools around her, comic timing. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¿En serio? ¿Soy la única persona con cerebro en este palacio?"
+ },
+ "granny": {
+  "voice": "A tiny, cackling, mischievous old woman, creaky voice, delighted by chaos. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Je, je, je! ¡Ay, qué desastre tan maravilloso! ¡Otra vez, otra vez!"
+ },
+ "eager": {
+  "voice": "An eager, proud, people-pleasing courtier, excited to show off, middle-aged man. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Majestad, mire, mire! ¡Lo hice yo solito! ¿Verdad que es precioso?"
+ },
+ "panic": {
+  "voice": "A high-strung man in total panic, shouting in terror, undignified and comic. Speaks Spanish with a neutral Latin American accent, natural native Spanish speaker.",
+  "text": "¡Ay no, ay no, ay no! ¡Corran! ¡Que alguien haga algo, por favor!"
+ }
+}

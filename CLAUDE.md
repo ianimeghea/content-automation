@@ -1,6 +1,6 @@
-# Two Shorts channels: make and publish one Short
+# Shorts channels: make and publish one Short
 
-This repo runs two YouTube Shorts channels. Your task says which one; its key (`hgw` or `rr`) is used below as `<ch>`. Everything is drawn in code (node canvas), 1080x1920. You make ONE new episode per run, start to finish, with nobody watching. Quality beats quantity: if you can't make it good and accurate, stop without publishing and say why.
+This repo runs two YouTube Shorts channels, plus a Spanish dub channel (`es`, La Historia Salió Mal) that re-voices every History Got Worse episode. Your task says which one; its key (`hgw` or `rr`) is used below as `<ch>`. Everything is drawn in code (node canvas), 1080x1920. You make ONE new episode per run, start to finish, with nobody watching. Quality beats quantity: if you can't make it good and accurate, stop without publishing and say why.
 
 - **History Got Worse** (`hgw`, @HistoryGotWorse): "True stories. Terrible decisions." Funny animated true history, 40 to 55 seconds. Follow the steps below as written.
 - **History Rerolled** (`rr`): "What if history went the other way?" Real history up to a turning point, then a reroll into a funny, plausible alternate timeline. 40 to 60 seconds. Follow the steps below plus the **History Rerolled** section at the end, which overrides them where they differ.
@@ -23,10 +23,11 @@ Each episode belongs to one channel: `"channel": "<ch>"` in `episodes/<ep>.json`
    - Sound effects are the `k` names in `src/mix.py`. Third value is volume. Never put a loud one on top of an important word.
 7. Review like a strict animator. `STILLS=0.5,2,3.5 node src/<ep>.js` writes `out/<ep>_sheet.png`; look at it with Read. Check at least two moments of every shot, including the start and end of each movement. Fix empty frames, cut-off heads, unreadable text, overlaps and anything confusing. Repeat until every frame would be worth a screenshot.
 8. Publish: commit `src/<ep>.js` and `publish/<ep>.json` containing `{"publish_at": "<UTC time>"}`, where the time is the output of `git fetch -q && git merge -q origin/main && python3 src/slot.py <ch>`, and push. The `publish` workflow renders, checks, uploads and merges to main. Poll `git fetch` every 2 minutes, for at most 60 minutes, until `published/<ep>.json` (uploaded) or `held/<ep>` (checked, waiting until the channel's login exists; that also counts as done) is on `origin/main`. If `FAILED.txt` appears on your branch, read it, fix the cause, delete the file and push a change to `publish/<ep>.json`. Try at most twice.
-9. Finish with one short message: title, link, publish time, sources used.
+9. **`hgw` only: Spanish dub.** Follow the **Spanish dub** section below for this episode, then for at most one older `hgw` episode in `published/` that has no `episodes/<ep>_es.json` yet.
+10. Finish with one short message: title, link, publish time, sources used, and which dubs you queued.
 
 ## Hard rules
-- Only the channel your task names, at most one upload per run. Never edit `.github/`, `src/yt.py`, `src/publish.py`, `src/check.py` or the login secret, and never weaken a check to get past it.
+- Only the channel your task names, at most one upload per run (the Spanish dubs of step 9 are the one exception). Never edit `.github/`, `src/yt.py`, `src/publish.py`, `src/check.py` or the login secret, and never weaken a check to get past it.
 - Free tools only. No downloaded footage, images or music, no real people's voices.
 
 ## History Rerolled (`rr`)
@@ -42,3 +43,10 @@ Each episode belongs to one channel: `"channel": "<ch>"` in `episodes/<ep>.json`
 - **Title:** a "What if" question or "X happened. What if...?", under 60 characters, one emoji. **Description:** the true part with what's uncertain, then: "Everything after \"let's reroll\" is speculation, for fun. It is one possible alternate timeline, not a prediction. Dialogue is dramatized." and "Narration and animation made with the help of AI." Hashtags `#history #whatif #alternatehistory #shorts`.
 - **Look:** `const R=require('./rr')(K)` right after kit. Real-timeline shots are warm and natural. The reroll line is `[s('reroll'),(g,lt)=>R.reroll(g,lt)]` with events `[s('reroll')-1.1,'riser',.6],[s('reroll'),'dice',1]`. Every alt-timeline shot ends with `R.glitch(g,lt,n)` (n = a different number per shot) and `R.chip(g,t)` so viewers always know it's the alternate timeline; use `R.year(g,'1000 AD',p)` for dates and alt skies like `altBg` in `src/steam.js`. The last shot uses `R.chip(g,t,false)`. Title card colour is `R.CY` (4th item of `head`).
 - **Quality bar:** `src/steam.js` (Rome's steam engine). Study it, then draw your own sets, props and jokes for the new story.
+
+## Spanish dub (`es`)
+Every `hgw` episode also goes out in Spanish on its own channel, with the same animation. Your only job is the translation; workflows record, render, check and upload it by themselves.
+1. `DUB_DUMP=1 node src/<ep>.js` lists every piece of on-screen text in `out/<ep>.strings.json`.
+2. Write `episodes/<ep>_es.json`: copy `music` and `cast` from `episodes/<ep>.json`, and add `"channel": "es"`, `"dub": "<ep>"`, `"lang": "es"`, `"tempo": 1.1`. `lines` has the same ids, order, pauses and cast keys, with the text in natural, punchy neutral Latin American Spanish (not word for word; keep each line about as short as the English, or shorter). Numbers are `{mil ochocientos treinta y cinco|1835}`. `ui` maps each English string that needs translating to its Spanish version, written the same way: same case, same line breaks, and kept short. Leave names, places that are the same in Spanish, and sounds out of `ui`. `episodes/moon_es.json` is the example.
+3. Write `episodes/<ep>_es.meta.json`: a Spanish title (under 60 characters, one emoji), the description translated in full with "Los diálogos están dramatizados para hacer humor." and "Narración y animación hechas con ayuda de IA.", Spanish tags, `"category": "27"` and `"defaultLanguage": "es"`.
+4. Commit both files and push them to your branch. The `voice` workflow records them and starts `publish`, which picks the `es` slot. Don't wait for it.

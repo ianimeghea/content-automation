@@ -22,5 +22,23 @@
   ],
   "narrator": "narrator_rr",
   "tz": "America/New_York"
+ },
+ "es": {
+  "name": "La Historia Salió Mal",
+  "id": "UC7MiE5E-9o73_Zn67nw6PDw",
+  "token": "token_es.json",
+  "secret": "YT_TOKEN_ES",
+  "hours": [
+   [
+    21,
+    "Europe/Madrid"
+   ],
+   [
+    19,
+    "America/Mexico_City"
+   ]
+  ],
+  "narrator": "narrator",
+  "dub_of": "hgw"
  }
 }

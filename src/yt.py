@@ -36,7 +36,9 @@ def upload(path,meta,at=None,public=False):
     y,_=client();m=json.load(open(meta))
     st={'privacyStatus':'public' if public and not at else 'private','selfDeclaredMadeForKids':False}
     if at: st['publishAt']=at
-    r=y.videos().insert(part='snippet,status',body={'snippet':{'title':m['title'],'description':m['description'],'tags':m.get('tags',[]),'categoryId':m.get('category','27')},'status':st},media_body=MediaFileUpload(path,chunksize=8<<20,resumable=True))
+    sn={'title':m['title'],'description':m['description'],'tags':m.get('tags',[]),'categoryId':m.get('category','27')}
+    if m.get('defaultLanguage'): sn['defaultLanguage']=sn['defaultAudioLanguage']=m['defaultLanguage']
+    r=y.videos().insert(part='snippet,status',body={'snippet':sn,'status':st},media_body=MediaFileUpload(path,chunksize=8<<20,resumable=True))
     x=None
     while x is None:
         p,x=r.next_chunk()
