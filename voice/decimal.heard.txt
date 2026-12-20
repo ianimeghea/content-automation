@@ -1,0 +1,15 @@
+decimal hook 0.12 4.86 |  In 1793, France made the day 10 hours long. What if it had stuck?
+decimal minutes 5.28 3.72 |  Each hour had a hundred minutes, each minute, a hundred seconds.
+decimal week 9.2 2.72 |  Even the week got 10 days with one day off.
+decimal clocks 12.17 3.32 |  Clockmakers build clocks with two faces, just in case.
+decimal dropped 15.74 4.32 |  People hated it. By 1795, the 10-hour day was dropped.
+decimal reroll 20.4 1.02 |  So let's re-roll.
+decimal keeps 21.92 3.87 |  This time, the 10-hour day and the 10-day week both stick.
+decimal europe 25.99 3.06 |  Napoleon carries it across Europe, along with the meter.
+decimal britain 29.25 2.09 |  Britain keeps 24 hours out of spite.
+decimal paris 31.65 3.97 |  In 1884, the world sets its clocks to Paris, not London.
+decimal noon 35.82 2.76 |  Noon is now 5 o'clock, midnight is 10.
+decimal rant 38.82 2.05 |  9 days of work for one day off.
+decimal today 41.18 3.74 |  Today, the workday lasts four hours about as long as yours.
+decimal end 45.26 3.48 |  Back in our timeline, France kept the meter and gave time back.
+== decimal 49.44
