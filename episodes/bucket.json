@@ -1,0 +1,131 @@
+{
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {thirteen twenty-five|1325}, an Italian city won a war. The prize? A bucket.",
+   0.3
+  ],
+  [
+   "rivals",
+   "Modena and Bologna were neighbours. They hated each other.",
+   0.2
+  ],
+  [
+   "march",
+   "So Bologna marched out with about {thirty-two thousand|32,000} men.",
+   0.2
+  ],
+  [
+   "boast",
+   "Thirty-two thousand! They won't even show up!",
+   0.3,
+   "boss"
+  ],
+  [
+   "few",
+   "Modena showed up with about {seven thousand|7,000}.",
+   0.25
+  ],
+  [
+   "ran",
+   "At Zappolino, Bologna's giant army broke and ran.",
+   0.2
+  ],
+  [
+   "gates",
+   "Modena chased them all the way to Bologna's gates.",
+   0.2
+  ],
+  [
+   "party",
+   "The story goes, they partied outside the walls, just to rub it in.",
+   0.2
+  ],
+  [
+   "taunt",
+   "Lovely walls! Shame about the army!",
+   0.3,
+   "mod"
+  ],
+  [
+   "trophy",
+   "Then they grabbed a trophy. Gold? The city keys?",
+   0.25
+  ],
+  [
+   "well",
+   "No. A wooden bucket, from a well.",
+   0.25
+  ],
+  [
+   "ours",
+   "Hey! That's our bucket!",
+   0.3,
+   "guard"
+  ],
+  [
+   "tower",
+   "They hung it in their bell tower, like a crown jewel.",
+   0.2
+  ],
+  [
+   "legend",
+   "Legend later said the war started over the bucket. It didn't. That's worse.",
+   0.25
+  ],
+  [
+   "today",
+   "Seven hundred years on, it's still in Modena's town hall.",
+   0.25
+  ],
+  [
+   "end",
+   "Bologna never got it back.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "boss": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "mod": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "guard": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ }
+}
