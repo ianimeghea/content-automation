@@ -1,4 +1,4 @@
-"""python3 src/slot.py [hgw|rr]: prints the channel's next free posting slot in UTC (its hours in channels.json, Amsterdam time), at least 45 minutes from now."""
+"""python3 src/slot.py [hgw|rr]: prints the channel's next free posting slot in UTC (its hours in channels.json, in the channel's tz, default Europe/Amsterdam), at least 45 minutes from now."""
 import json,glob,os,sys,datetime as dt
 from zoneinfo import ZoneInfo
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));Z=ZoneInfo('Europe/Amsterdam');U=dt.timezone.utc
@@ -14,7 +14,7 @@ def busy(ch,skip=None):
         if a: b.append(dt.datetime.fromisoformat(a.replace('Z','+00:00')))
     return b
 def next_slot(ch,skip=None,extra=()):
-    hours=json.load(open(R+'/channels.json'))[ch]['hours'];now=dt.datetime.now(U);b=busy(ch,skip)+list(extra);gap=min(3,24/len(hours)/2)
+    C=json.load(open(R+'/channels.json'))[ch];hours=C['hours'];Z=ZoneInfo(C.get('tz','Europe/Amsterdam'));now=dt.datetime.now(U);b=busy(ch,skip)+list(extra);gap=min(3,24/len(hours)/2)
     for k in range(60):
         d=(now.astimezone(Z)+dt.timedelta(days=k//len(hours))).date();s=dt.datetime(d.year,d.month,d.day,hours[k%len(hours)],tzinfo=Z).astimezone(U)
         if s>now+dt.timedelta(minutes=45) and all(abs((s-x).total_seconds())>gap*3600 for x in b): return s.strftime('%Y-%m-%dT%H:%M:%SZ')

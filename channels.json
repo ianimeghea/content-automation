@@ -6,9 +6,10 @@
   "secret": "YT_TOKEN",
   "hours": [
    13,
-   19
+   18
   ],
-  "narrator": "narrator"
+  "narrator": "narrator",
+  "tz": "America/New_York"
  },
  "rr": {
   "name": "History Rerolled",
@@ -17,8 +18,9 @@
   "secret": "YT_TOKEN_RR",
   "hours": [
    16,
-   22
+   19
   ],
-  "narrator": "narrator_rr"
+  "narrator": "narrator_rr",
+  "tz": "America/New_York"
  }
 }
