@@ -1,15 +1,15 @@
 {
-  "name": "shorts-lab",
+  "name": "content-automation",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "description": "",
+  "license": "UNLICENSED",
+  "description": "Automated animated history Shorts: research, voice, animate, publish",
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1"
-  }
+  },
+  "private": true
 }
