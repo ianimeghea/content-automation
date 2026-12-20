@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+  Access-Control-Allow-Origin = "*"
