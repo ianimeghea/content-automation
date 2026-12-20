@@ -1,0 +1,148 @@
+{
+ "channel": "es",
+ "dub": "bucket",
+ "lang": "es",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "cast": {
+  "boss": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "mod": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "guard": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ },
+ "lines": [
+  [
+   "hook",
+   "En {mil trescientos veinticinco|1325}, una ciudad italiana ganó una guerra. ¿El premio? Un balde.",
+   0.3
+  ],
+  [
+   "rivals",
+   "Módena y Bolonia eran vecinas. Y se odiaban.",
+   0.2
+  ],
+  [
+   "march",
+   "Así que Bolonia salió con unos {treinta y dos mil|32.000} hombres.",
+   0.2
+  ],
+  [
+   "boast",
+   "¡Treinta y dos mil! ¡Ni van a aparecer!",
+   0.3,
+   "boss"
+  ],
+  [
+   "few",
+   "Módena apareció con unos {siete mil|7.000}.",
+   0.25
+  ],
+  [
+   "ran",
+   "En Zappolino, el ejército gigante de Bolonia huyó.",
+   0.2
+  ],
+  [
+   "gates",
+   "Módena los persiguió hasta las puertas de Bolonia.",
+   0.2
+  ],
+  [
+   "party",
+   "Según se cuenta, hicieron fiesta frente a las murallas, solo para burlarse.",
+   0.2
+  ],
+  [
+   "taunt",
+   "¡Lindas murallas! ¡Lástima el ejército!",
+   0.3,
+   "mod"
+  ],
+  [
+   "trophy",
+   "Luego quisieron un trofeo. ¿Oro? ¿Las llaves de la ciudad?",
+   0.25
+  ],
+  [
+   "well",
+   "No. Un balde de madera, de un pozo.",
+   0.25
+  ],
+  [
+   "ours",
+   "¡Oigan! ¡Ese balde es nuestro!",
+   0.3,
+   "guard"
+  ],
+  [
+   "tower",
+   "Lo colgaron en su campanario, como una joya de la corona.",
+   0.2
+  ],
+  [
+   "legend",
+   "Después, la leyenda dijo que la guerra empezó por el balde. No fue así. Eso es peor.",
+   0.25
+  ],
+  [
+   "today",
+   "Setecientos años después, sigue en el ayuntamiento de Módena.",
+   0.25
+  ],
+  [
+   "end",
+   "Bolonia nunca lo recuperó.",
+   0.8
+  ]
+ ],
+ "ui": {
+  "WON A WAR.": "GANÓ UNA GUERRA.",
+  "GOT A BUCKET.": "Y UN BALDE.",
+  "MODENA": "MÓDENA",
+  "BOLOGNA": "BOLONIA",
+  "VICTORY!": "¡VICTORIA!",
+  "CITY": "CIUDAD",
+  "PROPERTY OF BOLOGNA": "PROPIEDAD DE BOLONIA",
+  "THE LEGEND": "LA LEYENDA",
+  "MYTH": "MITO",
+  "SOUVENIR": "RECUERDO",
+  "700 YEARS": "700 AÑOS",
+  "LATER": "DESPUÉS",
+  "MISSING": "SE BUSCA",
+  "SINCE 1325": "DESDE 1325"
+ }
+}
