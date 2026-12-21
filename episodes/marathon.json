@@ -1,0 +1,136 @@
+{
+ "music": {
+  "bpm": 128,
+  "chords": [
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "The {nineteen oh four|1904} Olympic marathon was won on rat poison.",
+   0.3
+  ],
+  [
+   "heat",
+   "St. Louis. Ninety degrees. Dusty dirt roads.",
+   0.15
+  ],
+  [
+   "water",
+   "The organizer was studying dehydration, so there was barely any water.",
+   0.15
+  ],
+  [
+   "org",
+   "Water? Water is for quitters!",
+   0.35,
+   "org"
+  ],
+  [
+   "car",
+   "At mile nine, Fred Lorz quit, and climbed into a car.",
+   0.2
+  ],
+  [
+   "broke",
+   "When the car broke down, he jogged in, and finished first.",
+   0.2
+  ],
+  [
+   "photo",
+   "He even posed with the President's daughter.",
+   0.15
+  ],
+  [
+   "then",
+   "Then someone mentioned the car.",
+   0.3
+  ],
+  [
+   "joke",
+   "It was a joke! Obviously!",
+   0.35,
+   "lorz"
+  ],
+  [
+   "hicks",
+   "Meanwhile, Thomas Hicks was fading. So his trainers gave him strychnine, and egg whites.",
+   0.2
+  ],
+  [
+   "brandy",
+   "Then more strychnine. With brandy.",
+   0.25
+  ],
+  [
+   "coach",
+   "He's doing great!",
+   0.3,
+   "coach"
+  ],
+  [
+   "carry",
+   "They practically carried him over the line. He won.",
+   0.25
+  ],
+  [
+   "apples",
+   "A Cuban runner reportedly ate rotten apples, napped, and still came fourth.",
+   0.2
+  ],
+  [
+   "dogs",
+   "Another was chased a mile off course, by dogs.",
+   0.25
+  ],
+  [
+   "ban",
+   "Lorz was banned for life. It didn't last.",
+   0.3
+  ],
+  [
+   "end",
+   "The next year, he won the Boston Marathon. On foot.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "org": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "lorz": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "coach": {
+   "ref": "doctor",
+   "tempo": 1.05
+  }
+ }
+}
