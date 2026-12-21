@@ -1,0 +1,244 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "techno",
+  "bpm": 124,
+  "seed": 1,
+  "key": 45,
+  "break": [
+   "dying",
+   "imac"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen eighty-five|1985}, Steve Jobs was fired from the company he started.",
+   0.2
+  ],
+  [
+   "garage",
+   "Nine years earlier, he and Steve Wozniak had started Apple, in a garage.",
+   0.15
+  ],
+  [
+   "rich",
+   "By twenty-five, he was worth over two hundred million dollars.",
+   0.2
+  ],
+  [
+   "pepsi",
+   "So he hired the boss of Pepsi, John Sculley, to help run it.",
+   0.1
+  ],
+  [
+   "sugar",
+   "His pitch: do you want to sell sugar water for the rest of your life?",
+   0.25
+  ],
+  [
+   "board",
+   "Two years later, they clashed. And the board sided with Sculley.",
+   0.15
+  ],
+  [
+   "out",
+   "Jobs was pushed aside. Months later, he quit.",
+   0.3
+  ],
+  [
+   "next",
+   "So he started over. A new computer company, called NeXT.",
+   0.1
+  ],
+  [
+   "lucas",
+   "And for ten million dollars, he bought a little graphics team from George Lucas.",
+   0.15
+  ],
+  [
+   "pixar",
+   "They called it Pixar. In {ninety-five|1995}, Pixar went public, and Jobs became a billionaire.",
+   0.25
+  ],
+  [
+   "dying",
+   "Meanwhile, Apple was dying. In {ninety-seven|1997} it lost over a billion dollars.",
+   0.15
+  ],
+  [
+   "back",
+   "So Apple bought NeXT. And with it, Steve Jobs.",
+   0.2
+  ],
+  [
+   "dell",
+   "Michael Dell was asked what he would do. Shut it down, and give the money back.",
+   0.3
+  ],
+  [
+   "imac",
+   "Instead, Jobs bet everything on new products. The iMac. The iPod. The iPhone.",
+   0.2
+  ],
+  [
+   "top",
+   "In {twenty eleven|2011}, Apple briefly became the most valuable company on Earth.",
+   0.25
+  ],
+  [
+   "end",
+   "Fired at thirty. On top of the world at fifty-six.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "img": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+   "big": "FIRED",
+   "sub": "Apple · 1985",
+   "hit": true
+  },
+  {
+   "at": "garage",
+   "big": "THE GARAGE",
+   "sub": "Los Altos · 1976",
+   "img": "File:Apple Garage.jpg"
+  },
+  {
+   "at": "garage",
+   "w": "Wozniak",
+   "q": "Steve Wozniak",
+   "big": "WOZ",
+   "sub": "Co-founder"
+  },
+  {
+   "at": "rich",
+   "q": "Apple II computer",
+   "big": "$200 M+",
+   "kick": "BY AGE 25",
+   "count": true
+  },
+  {
+   "at": "pepsi",
+   "q": "John Sculley",
+   "big": "PEPSI'S BOSS",
+   "sub": "John Sculley · 1983"
+  },
+  {
+   "at": "sugar",
+   "q": "Pepsi-Cola vintage bottle",
+   "big": "SUGAR WATER?"
+  },
+  {
+   "at": "board",
+   "big": "THE BOARD",
+   "sub": "May 1985",
+   "img": "File:Computer macintosh 128k, 1984 (all about Apple onlus).jpg"
+  },
+  {
+   "at": "out",
+   "big": "OUT",
+   "sub": "Resigned · September 1985",
+   "hit": true,
+   "img": "File:Steve Jobs January 1984.jpg"
+  },
+  {
+   "at": "next",
+   "q": "NeXT Computer cube",
+   "big": "NeXT",
+   "sub": "Start-up No. 2"
+  },
+  {
+   "at": "lucas",
+   "q": "George Lucas",
+   "big": "$10 M",
+   "sub": "Lucasfilm's graphics group · 1986",
+   "count": true
+  },
+  {
+   "at": "pixar",
+   "q": "Pixar Animation Studios Emeryville",
+   "big": "PIXAR"
+  },
+  {
+   "at": "pixar",
+   "w": "billionaire",
+   "big": "BILLIONAIRE",
+   "sub": "Pixar goes public · 1995",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "dying",
+   "q": "Apple Infinite Loop Cupertino",
+   "big": "-$1 BILLION",
+   "sub": "Apple's loss · 1997"
+  },
+  {
+   "at": "back",
+   "big": "HE'S BACK",
+   "sub": "Apple buys NeXT · 1997",
+   "img": "File:Steve Jobs is a genius - TNW Conference 2010 - Day 2 (4562970384).jpg"
+  },
+  {
+   "at": "dell",
+   "q": "Michael Dell",
+   "big": "\"SHUT IT DOWN\"",
+   "sub": "Michael Dell · October 1997"
+  },
+  {
+   "at": "imac",
+   "img": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
+   "big": "ALL IN",
+   "hit": true
+  },
+  {
+   "at": "imac",
+   "w": "iMac",
+   "q": "iMac G3 Bondi blue",
+   "big": "iMAC",
+   "sub": "1998",
+   "hit": true,
+   "fit": "contain"
+  },
+  {
+   "at": "imac",
+   "w": "iPod",
+   "img": "File:IPod Line.png",
+   "big": "iPOD",
+   "sub": "2001",
+   "fit": "contain"
+  },
+  {
+   "at": "imac",
+   "w": "iPhone",
+   "q": "original iPhone 2007",
+   "big": "iPHONE",
+   "sub": "2007",
+   "fit": "contain"
+  },
+  {
+   "at": "top",
+   "q": "Apple Store Fifth Avenue cube",
+   "big": "#1",
+   "kick": "MOST VALUABLE COMPANY",
+   "sub": "August 2011"
+  },
+  {
+   "at": "end",
+   "q": "Steve Jobs 2010",
+   "big": "FIRED AT 30",
+   "sub": "",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "w": "top",
+   "big": "#1 AT 56",
+   "same": true
+  }
+ ]
+}

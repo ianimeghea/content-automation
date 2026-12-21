@@ -13,5 +13,12 @@ y,ch=yt.client();up=y.channels().list(part='contentDetails',id=ch['id']).execute
 try: old=[i['snippet']['title'] for i in y.playlistItems().list(part='snippet',playlistId=up,maxResults=50).execute().get('items',[])]
 except Exception: old=[]
 if title in old: sys.exit('A video with this title is already on the channel')
-vid,st=yt.upload(f'out/episode-{ep}.mp4',f'episodes/{ep}.meta.json',at)
+meta=f'episodes/{ep}.meta.json';cf=f'img/{ep}/credits.json'
+if os.path.exists(cf):  # photo episodes: credit every photo, as their licenses require
+    m=json.load(open(meta));seen=set();L=[]
+    for c in json.load(open(cf)):
+        if c['file'] in seen: continue
+        seen.add(c['file']);L.append(f"{c['file'][5:]} by {c['author']}, {c['license']}, via Wikimedia Commons: {c['page']}")
+    m['description']=(m['description'].rstrip()+'\n\nPhotos (colour-graded and cropped):\n'+'\n'.join(L))[:4900];meta=f'out/{ep}.meta.json';json.dump(m,open(meta,'w'),ensure_ascii=False)
+vid,st=yt.upload(f'out/episode-{ep}.mp4',meta,at)
 os.makedirs('published',exist_ok=True);json.dump(dict(id=vid,title=title,channel=os.environ['CH'],publish_at=at),open(done,'w'),ensure_ascii=False,indent=1)

@@ -23,7 +23,7 @@ jobs:
         env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}', YT_TOKEN_ES: '${{ secrets.YT_TOKEN_ES }}'}
         run: |
           set -eo pipefail; { for e in $(python src/pending.py render); do
-          d=$(python -c "import json;print(json.load(open('episodes/$e.json')).get('dub',''))"); if [ -n "$d" ]; then DUB=${e#${d}_} node src/$d.js; else node src/$e.js; fi; python src/mix.py $e; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
+          if grep -q '"shots"' episodes/$e.json; then python src/photos.py $e; node src/photo.js $e; else node src/$e.js; fi; python src/mix.py $e; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
       - name: upload
         env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}', YT_TOKEN_ES: '${{ secrets.YT_TOKEN_ES }}'}
         run: |
@@ -34,7 +34,7 @@ jobs:
             *) mkdir -p held; touch held/$e; git add held/$e; git commit -qm "Checked $e, waiting for its channel's login";; esac; done
           for i in 1 2 3 4; do git fetch -q origin main; git merge -q --no-edit origin/main; git push -q origin HEAD:main && break; sleep 5; [ $i -lt 4 ]; done
           # latest numbers only, on a branch with no history
-          python src/yt.py stats > /tmp/stats.txt; [ -n "$YT_TOKEN_RR" ] && CH=rr python src/yt.py stats >> /tmp/stats.txt; [ -n "$YT_TOKEN_ES" ] && CH=es python src/yt.py stats >> /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
+          python src/yt.py stats > /tmp/stats.txt; [ -n "$YT_TOKEN_RR" ] && CH=rr python src/yt.py stats >> /tmp/stats.txt; [ -n "$YT_TOKEN_ES" ] && CH=rb python src/yt.py stats >> /tmp/stats.txt; git checkout -q --orphan stats; git rm -rfq --cached .; cp /tmp/stats.txt stats.txt; git add -f stats.txt; git commit -qm stats; git push -qf origin stats
       - name: report failure to the branch
         if: failure() && github.ref != 'refs/heads/main'
         run: |

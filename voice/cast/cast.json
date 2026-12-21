@@ -58,5 +58,9 @@
  "narrator_rr": {
   "voice": "A charismatic young American woman telling a wild story to friends, fast and playful, bright and expressive, dramatic pauses, slightly mischievous, clear diction.",
   "text": "What if history went the other way? One tiny choice, one lucky break. So let's reroll it, and watch everything change."
+ },
+ "narrator_rb": {
+  "voice": "A confident American man in his thirties with a deep, smooth, slightly raspy voice. Gripping documentary storyteller narrating a true business story, intense and punchy, building tension, fast pace, short dramatic pauses, very natural and human, clear studio recording.",
+  "text": "In nineteen eighty-five, he was fired from his own company. Twelve years later, that company was dying. And they needed him back."
  }
 }

@@ -55,9 +55,14 @@ name=sys.argv[1];d=json.load(open(f'voice/{name}.json'));ev=json.load(open(f'voi
 v,_=sf.read(f'voice/{name}.wav');v=resample_poly(v,2,1);v=filt(v,80,'high');v=np.pad(v,(0,max(0,n-len(v))))[:n];v*=.8/np.abs(v).max()
 C=lambda k:d['cues'].get(k,[0])[0]
 M=d.get('music')
-if M: cfg=(M['bpm'],M['chords'],M['drums'],M['drop'])
+if M and M.get('style')=='techno': cfg=None
+elif M: cfg=(M['bpm'],M['chords'],M['drums'],M['drop'])
 else: cfg=dict(coin=(112,[[57,60,64],[53,57,60],[48,55,64],[55,59,62]],1,C('start')),pend=(84,[[50,57,65],[46,53,62],[53,57,60],[48,55,64]],1,C('there')-.5),plane=(120,[[52,55,59],[48,55,64],[55,59,62],[50,57,66]],1,0))[name]
-mu=music(n,*cfg);envl=filt(np.abs(v),4,'low');mu*=(1-.6*np.clip(envl/.10,0,1))[:,None]*.62
+if M and M.get('style')=='techno':
+    from techno import techno
+    mu=techno(n,M,C);envl=filt(np.abs(v),4,'low');mu*=(1-.45*np.clip(envl/.10,0,1))[:,None]*M.get('level',.5)
+else:
+    mu=music(n,*cfg);envl=filt(np.abs(v),4,'low');mu*=(1-.6*np.clip(envl/.10,0,1))[:,None]*.62
 fx=np.zeros(n)
 for e in ev:
     i=max(0,int(e['t']*SR));x=e.get('v',1)*sfx(e['k'])[:max(0,n-i)];fx[i:i+len(x)]+=x
