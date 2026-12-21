@@ -1,0 +1,115 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "Scotland once bet a huge chunk of its money on a jungle in Panama.",
+   0.3
+  ],
+  [
+   "door",
+   "The plan: a trade colony linking two oceans. The door of the seas, and the key of the universe.",
+   0.2
+  ],
+  [
+   "ships",
+   "In {sixteen ninety-eight|1698}, five ships sailed there, packed with wigs, combs and wool.",
+   0.2
+  ],
+  [
+   "nobody",
+   "Nobody wanted to buy any of it.",
+   0.3
+  ],
+  [
+   "fever",
+   "Fever, hunger and the Spanish ended the colony within two years.",
+   0.25
+  ],
+  [
+   "union",
+   "A few years later, a broke Scotland united with England.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "pack",
+   "This time, they pack food, and goods people actually want.",
+   0.2
+  ],
+  [
+   "port",
+   "By {seventeen hundred|1700}, New Caledonia is a busy port. Goods cross from ocean to ocean by mule.",
+   0.2
+  ],
+  [
+   "rich",
+   "Scotland gets rich, and tells England: no union, thanks.",
+   0.25
+  ],
+  [
+   "canal",
+   "In {eighteen thirty|1830}, Scottish engineers dig a canal right across Panama.",
+   0.2
+  ],
+  [
+   "toll",
+   "Ten shillings to pass. Or one haggis.",
+   0.3,
+   "keeper"
+  ],
+  [
+   "pays",
+   "Every ship in the world now pays Scotland to take the shortcut.",
+   0.2
+  ],
+  [
+   "bank",
+   "Edinburgh becomes the money capital of the planet. Even Panama hats are tartan.",
+   0.3
+  ],
+  [
+   "end",
+   "Back in our timeline, America opened the Panama Canal in {nineteen fourteen|1914}. Scotland kept the rain.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "keeper": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
