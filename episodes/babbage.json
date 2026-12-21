@@ -1,0 +1,115 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    43,
+    50,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "Britain could have had computers in {eighteen forty-two|1842}. It said no.",
+   0.3
+  ],
+  [
+   "babbage",
+   "Charles Babbage designed a giant brass calculating machine.",
+   0.15
+  ],
+  [
+   "money",
+   "The government paid {seventeen thousand pounds|£17,000}, and waited nearly twenty years.",
+   0.2
+  ],
+  [
+   "cards",
+   "His next design ran on punch cards, and Ada Lovelace wrote it a program.",
+   0.2
+  ],
+  [
+   "peel",
+   "But Prime Minister Robert Peel pulled the plug.",
+   0.15
+  ],
+  [
+   "still",
+   "Twenty years, and still no machine!",
+   0.35,
+   "peel"
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "cheque",
+   "This time, Peel signs the cheque.",
+   0.2
+  ],
+  [
+   "banks",
+   "By {eighteen fifty|1850}, steam computers run every bank in London.",
+   0.15
+  ],
+  [
+   "waltz",
+   "I asked it for the accounts. It played me a waltz!",
+   0.3,
+   "banker"
+  ],
+  [
+   "net",
+   "By {eighteen seventy|1870}, telegraph wires link them up. A Victorian internet.",
+   0.2
+  ],
+  [
+   "cats",
+   "Within a week, it's mostly pictures of cats.",
+   0.3
+  ],
+  [
+   "queen",
+   "By {nineteen hundred|1900}, the Queen gets her first junk mail. She is not amused.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, his engine was finally built in {nineteen ninety-one|1991}. It worked. A century and a half late.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "peel": {
+   "ref": "politician",
+   "tempo": 1.05
+  },
+  "banker": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
