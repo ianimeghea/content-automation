@@ -1,0 +1,162 @@
+{
+ "channel": "es",
+ "dub": "auction",
+ "lang": "es",
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "cast": {
+  "guard": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "jul": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ },
+ "lines": [
+  [
+   "hook",
+   "En el año {ciento noventa y tres|193}, el Imperio romano se vendió en subasta.",
+   0.3
+  ],
+  [
+   "guards",
+   "Primero, los guardaespaldas del emperador lo mataron.",
+   0.2
+  ],
+  [
+   "idea",
+   "Luego tuvieron una idea de negocio.",
+   0.3
+  ],
+  [
+   "sale",
+   "¡Imperio en venta! ¡Gana la mejor oferta!",
+   0.3,
+   "guard"
+  ],
+  [
+   "two",
+   "Llegaron dos ricos. Uno ofertó desde dentro del campamento.",
+   0.15
+  ],
+  [
+   "wall",
+   "El otro gritaba sus ofertas por encima del muro.",
+   0.2
+  ],
+  [
+   "bid",
+   "Uno ofreció {veinte mil|20.000} sestercios por soldado.",
+   0.15
+  ],
+  [
+   "top",
+   "¡{Veinticinco mil|25.000}! ¡Cada uno!",
+   0.3,
+   "jul"
+  ],
+  [
+   "sold",
+   "¡Vendido! Didio Juliano era el nuevo emperador.",
+   0.3
+  ],
+  [
+   "mob",
+   "Roma lo odió. Dicen que la gente le tiraba piedras.",
+   0.2
+  ],
+  [
+   "severus",
+   "Entonces un general, Septimio Severo, marchó sobre Roma.",
+   0.2
+  ],
+  [
+   "plan",
+   "Tranquilos. Tengo elefantes.",
+   0.3,
+   "jul"
+  ],
+  [
+   "circus",
+   "Dicen que entrenó a los elefantes del circo para la guerra. No salió bien.",
+   0.3
+  ],
+  [
+   "senate",
+   "El Senado cambió de bando, y lo condenó a muerte.",
+   0.2
+  ],
+  [
+   "fired",
+   "¿Y los guardias que vendieron el imperio? Severo los despidió.",
+   0.3
+  ],
+  [
+   "end",
+   "Juliano pagó una fortuna por el trono. Le duró {sesenta y seis|66} días.",
+   0.8
+  ]
+ ],
+ "ui": {
+  "LOT 1": "LOTE 1",
+  "ROME": "ROMA",
+  "ROME SOLD": "ROMA VENDIÓ",
+  "ITS EMPIRE": "SU IMPERIO",
+  "SOLD!": "¡VENDIDO!",
+  "EMPEROR": "EMPERADOR",
+  "EMPIRE": "IMPERIO",
+  "FOR SALE": "EN VENTA",
+  "no refunds": "sin reembolsos",
+  "SULPICIANUS": "SULPICIANO",
+  "INSIDE": "DENTRO",
+  "DIDIUS JULIANUS": "DIDIO JULIANO",
+  "OUTSIDE": "FUERA",
+  "EACH!": "¡CADA UNO!",
+  "BOO!": "¡BUU!",
+  "SEPTIMIUS": "SEPTIMIO",
+  "SEVERUS": "SEVERO",
+  "WAR ELEPHANT": "ELEFANTES",
+  "TRAINING": "DE GUERRA",
+  "DAY 1": "DÍA 1",
+  "JULIANUS": "JULIANO",
+  "GUILTY": "CULPABLE",
+  "UNDER NEW": "NUEVA",
+  "MANAGEMENT": "GERENCIA",
+  "FIRED": "DESPEDIDOS",
+  "RECEIPT": "RECIBO",
+  "1x ROMAN EMPIRE": "1x IMPERIO ROMANO",
+  "25,000 HS": "25.000 HS",
+  "x EVERY GUARD": "x CADA GUARDIA",
+  "NO REFUNDS": "SIN REEMBOLSOS",
+  "DAY": "DÍA",
+  "66 DAYS": "66 DÍAS"
+ }
+}

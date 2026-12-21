@@ -1,0 +1,124 @@
+{
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {one ninety-three|193} AD, the Roman Empire was sold at auction.",
+   0.3
+  ],
+  [
+   "guards",
+   "First, the emperor's own bodyguards killed him.",
+   0.2
+  ],
+  [
+   "idea",
+   "Then they had a business idea.",
+   0.3
+  ],
+  [
+   "sale",
+   "Empire for sale! Highest bidder wins!",
+   0.3,
+   "guard"
+  ],
+  [
+   "two",
+   "Two rich men showed up. One bid from inside the camp.",
+   0.15
+  ],
+  [
+   "wall",
+   "The other shouted his bids over the wall.",
+   0.2
+  ],
+  [
+   "bid",
+   "One offered {twenty thousand|20,000} sesterces per soldier.",
+   0.15
+  ],
+  [
+   "top",
+   "Twenty-five thousand! Each!",
+   0.3,
+   "jul"
+  ],
+  [
+   "sold",
+   "Sold! Didius Julianus was now emperor.",
+   0.3
+  ],
+  [
+   "mob",
+   "Rome hated it. Crowds reportedly threw stones at him.",
+   0.2
+  ],
+  [
+   "severus",
+   "Then a general, Septimius Severus, marched on Rome.",
+   0.2
+  ],
+  [
+   "plan",
+   "Don't worry. I have elephants.",
+   0.3,
+   "jul"
+  ],
+  [
+   "circus",
+   "He reportedly trained the circus elephants for war. It did not go well.",
+   0.3
+  ],
+  [
+   "senate",
+   "The Senate switched sides, and sentenced him to death.",
+   0.2
+  ],
+  [
+   "fired",
+   "And the guards who sold the empire? Severus fired them.",
+   0.3
+  ],
+  [
+   "end",
+   "Julianus paid a fortune for the throne. He kept it for {sixty-six|66} days.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "guard": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "jul": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ }
+}

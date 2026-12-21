@@ -1,0 +1,17 @@
+auction_es hook 0.12 3.51 |  En el año 193, el Imperio Romano se vendió en subasta.
+auction_es guards 3.93 2.7 |  Primero, los guardaespaldas del emperador lo mataron.
+auction_es idea 6.82 1.78 |  Luego tuvieron una idea de negocio.
+auction_es sale 8.9 2.8 |  Imperio inventa! Gana la mejor oferta!
+auction_es two 12.0 2.95 |  Llegaron dos ricos, un ofertó desde dentro del campamento.
+auction_es wall 15.1 2.22 |  El otro gritaba sus ofertas por encima del muro.
+auction_es bid 17.51 2.34 |  Uno ofreció 20.000 extercios por soldado.
+auction_es top 20.0 1.87 |  ¡25.000! ¡Cada uno!
+auction_es sold 22.17 2.99 |  ¡Vendido! Didio Juliano era el nuevo emperador.
+auction_es mob 25.46 2.78 |  Roma lo odió. Dicen que la gente le tiraba piedras.
+auction_es severus 28.44 3.34 |  Entonces un general, Septimio Severo, marchó sobre Roma.
+auction_es plan 31.98 1.55 |  Tranquilos, tengo elefantes.
+auction_es circus 33.83 3.44 |  Dicen que entrenó a los elefantes del circo para la guerra. No salió bien.
+auction_es senate 37.57 2.64 |  El senado cambió de bando y lo condenó a muerte.
+auction_es fired 40.41 3.04 |  ¿Y los guardias que vendieron el imperio? Severo los despidió.
+auction_es end 43.74 3.67 |  Juliano pagó una fortuna por el trono, le duró 66 días.
+== auction_es 48.21
