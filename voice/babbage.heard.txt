@@ -1,0 +1,15 @@
+babbage hook 0.12 3.36 |  Britain could have had computers in 1842. It said no.
+babbage babbage 3.78 3.03 |  Charles Babbage designed a giant brass calculating machine.
+babbage money 6.96 4.06 |  The government paid 17,000 pounds and waited nearly 20 years.
+babbage cards 11.22 3.94 |  His next design ran on punch cards and Ada Lovelace wrote it a program.
+babbage peel 15.35 2.53 |  But Prime Minister Robert Peel pulled the plug.
+babbage still 18.03 2.21 |  20 years and still no machine.
+babbage reroll 20.59 1.09 |  So let's re-roll.
+babbage cheque 22.18 2.14 |  This time, Peel signs the check.
+babbage banks 24.52 3.79 |  By 1850, Steam computers run every bank in London.
+babbage waltz 28.46 2.97 |  I asked it for the accounts, it played me a waltz.
+babbage net 31.73 4.1 |  By 1870 telegraph wires link them up, a Victorian internet.
+babbage cats 36.03 2.36 |  Within a week, it's mostly pictures of cats.
+babbage queen 38.7 4.47 |  By 1900, the queen gets her first junk mail. She is not amused. She is not amused.
+babbage end 43.51 5.96 |  Back in our timeline, his engine was finally built in 1991. It worked. A century and a half late.
+== babbage 50.18
