@@ -1,13 +1,6 @@
-10 File:NewtonMA HouseAt307LexingtonStreet.jpg | CC BY-SA 4.0 | User:Magicpiano | face [0.772, 0.223, 0.083]
-11 File:Farmers and Merchants Union Bank, James Street and Dickason Boulevard, Columbus, WI.jpg | CC BY-SA 2.0 | w_lemay | face None
-12 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
-13 File:Newsboy Club. Boston 1915 Exhibit. LOC cph.3a31128.jpg | Public domain | Hine, Lewis Wickes; National Child Labor Committee Collection | face None
-14 File:C.W. Barron, Editor, Wall St. Journal LOC npcc.05463.jpg | Public domain | National Photo Company Collection | face [0.504, 0.387, 0.084]
-15 File:IRC1907-1930Belgium.jpg | Public domain | uploaded by Nickpo | face None
-16 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
-18 File:Egypt. Suez Canal. Italian troop ships passing thro(ough) Canal, Sept. 1935 LOC matpc.22373.tif | Public domain | Matson Collection | face None
-19 File:Avenida Rio Branco (001RR007001).jpg | Public domain | Núcleo de digitalização / IMS | face [0.743, 0.53, 0.084]
-20 File:Massachusetts State House Postcard, 1920, Front.png | Public domain | Mason Bros. Publishing Co., Boston, Massachusetts | face None
-21 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
-22 File:Money-1428594 1920.jpg | CC0 | Maklay62 | face [0.525, 0.932, 0.097]
-23 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+7 File:US-$20-GC-1922-Fr-1187.jpg | Public domain | National Museum of American History | face [0.487, 0.223, 0.098]
+10 File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg | No restrictions | Drake, Samuel Adams, 1833-1905 | face [0.898, 0.806, 0.061]
+11 File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg | Public domain | BPL | face None
+22 File:US-$20-GC-1922-Fr-1187.jpg | Public domain | National Museum of American History | face [0.487, 0.223, 0.098]
+NO USABLE PHOTO for:
+shot 13 (File:Newspaper Row, 1906.JPG): File:Newspaper Row, 1906.JPG: too small
