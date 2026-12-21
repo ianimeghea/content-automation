@@ -1,0 +1,18 @@
+marathon hook 0.12 2.99 |  The 1904 Olympic marathon was won on rat poison.
+marathon heat 3.41 3.7 |  St. Louis. 90 degrees. Dusty dirt roads.
+marathon water 7.26 3.65 |  The organizer was studying dehydration, so there was barely any water.
+marathon org 11.06 2.34 |  Water, water is for quitters.
+marathon car 13.75 3.44 |  At mile nine, Fred Lores quit and climbed into a car.
+marathon broke 17.39 2.65 |  When the car broke down, he jogged in and finished first.
+marathon photo 20.25 1.97 |  He even posed with the president's daughter.
+marathon then 22.37 1.44 |  Then someone mentioned the car.
+marathon joke 24.11 1.42 |  It was a joke, obviously.
+marathon hicks 25.88 4.18 |  Meanwhile, Thomas Hicks was fading, so his trainers gave him strike-kneen and egg whites.
+marathon brandy 30.26 1.98 |  Then more Strick Nine with Brandy.
+marathon coach 32.49 0.96 |  He's doing great.
+marathon carry 33.75 2.38 |  They practically carried him over the line. He won.
+marathon apples 36.39 4.07 |  A Cuban runner reportedly ate rotten apples, napped, and still came forth.
+marathon dogs 40.66 2.61 |  Another was chased a mile off course by dogs.
+marathon ban 43.53 2.33 |  Lores was banned for life, it didn't last.
+marathon end 46.16 3.31 |  The next year, he won the Boston Marathon on foot.
+== marathon 50.17
