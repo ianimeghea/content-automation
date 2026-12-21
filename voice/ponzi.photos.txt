@@ -1,6 +1,24 @@
-0 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+0 File:Electric railway journal (1920) (14738516956).jpg | No restrictions | Internet Archive Book Images | face None
 1 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
-2 File:How to know New York City - a serviceable and trustworthy guide, having its starting point at the Grand Union hotel, just across the street from the Grand Central depot (1900) (14579818908).jpg | No restrictions | Internet Archive Book Images | face [0.419, 0.414, 0.063]
-3 File:German International Reply Coupon, 2022-2026, Back.png | Public domain | aveaoz | face None
-4 File:Fiume carmine 1920 10 cent forgery.jpg | Public domain | Scanned by RokTheCroat | face None
-Commons API error: HTTP 429
+2 File:Old Salamander - the life and naval career of Admiral David Glascoe Farragut (1883) (14768926862).jpg | No restrictions | Internet Archive Book Images | face [0.759, 0.162, 0.103]
+3 File:International Review of the Science and Practice of Agriculture (1912) (14597826150).jpg | No restrictions | Internet Archive Book Images | face None
+5 File:Postcard of a produce vendor (2015.37.4) NMAAHC-2015 37 4 001-000001.tif | CC0 | Adolph Selige Publishing Company | face [0.436, 0.74, 0.062]
+6 File:Quincy Street School - 403002139 - City of Boston Archives.jpg | Public domain | Glasier | face None
+7 File:Money-1428594 1920.jpg | CC0 | Maklay62 | face [0.525, 0.932, 0.097]
+10 File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg | No restrictions | Drake, Samuel Adams, 1833-1905 | face [0.898, 0.806, 0.061]
+11 File:Federal Reserve Bank, Boston, Antique built 1920-1922, moved in 1977 from Post Office Square. (pic.2o5) Boston Financial District. exterior picture November 2019.jpg | CC BY-SA 4.0 | David Adam Kess | face None
+12 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+13 File:National Newspaper Building.jpg | CC BY-SA 2.0 | Luke McKernan | face None
+14 File:C.W. Barron, Editor, Wall St. Journal LOC npcc.05463.jpg | Public domain | National Photo Company Collection | face [0.504, 0.387, 0.084]
+16 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+18 File:Egypt. Suez Canal. Italian troop ships passing thro(ough) Canal, Sept. 1935 LOC matpc.22373.tif | Public domain | Matson Collection | face None
+19 File:Mapa mural Rio de Janeiro, Distrito Federal em 1949.jpg | Public domain | Arquivo Nacional. Fundo Correio do Manhã. | face None
+20 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+21 File:Pyramid scheme website from a YouTube advertisement (November 2021) 01.png | Public domain | Legit Marketing Academy. | face None
+22 File:Massachusetts State House Postcard, 1920, Front.png | Public domain | Mason Bros. Publishing Co., Boston, Massachusetts | face None
+23 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+NO USABLE PHOTO for:
+shot 4 (Italy 1920 postage stamp Vittorio Emanuele III): File:ITA 1905 MB035 pm B002.jpg: too small
+shot 8 (Ponzi crowd Boston 1920): 
+shot 9 (stack of gold certificates 1920s money): 
+shot 15 (International reply coupon 1920): 

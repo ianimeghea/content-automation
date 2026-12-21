@@ -1,20 +1,16 @@
 [
  {
   "n": 0,
-  "src": "Charles Ponzi",
-  "file": "File:Charles Ponzi mug shot.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
-  "author": "US Goverment",
-  "license": "Public domain",
-  "face": [
-   0.795,
-   0.428,
-   0.318
-  ]
+  "src": "Scollay Square Boston 1920",
+  "file": "File:Electric railway journal (1920) (14738516956).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Electric_railway_journal_(1920)_(14738516956).jpg",
+  "author": "Internet Archive Book Images",
+  "license": "No restrictions",
+  "face": null
  },
  {
   "n": 1,
-  "src": "Charles Ponzi 1920",
+  "src": "File:Charles Ponzi mug shot.jpg",
   "file": "File:Charles Ponzi mug shot.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
   "author": "US Goverment",
@@ -27,33 +23,191 @@
  },
  {
   "n": 2,
-  "src": "Boston harbor ship 1900s steamship",
-  "file": "File:How to know New York City - a serviceable and trustworthy guide, having its starting point at the Grand Union hotel, just across the street from the Grand Central depot (1900) (14579818908).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:How_to_know_New_York_City_-_a_serviceable_and_trustworthy_guide,_having_its_starting_point_at_the_Grand_Union_hotel,_just_across_the_street_from_the_Grand_Central_depot_(1900)_(14579818908).jpg",
+  "src": "Boston Harbor steamship 1903",
+  "file": "File:Old Salamander - the life and naval career of Admiral David Glascoe Farragut (1883) (14768926862).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Salamander_-_the_life_and_naval_career_of_Admiral_David_Glascoe_Farragut_(1883)_(14768926862).jpg",
   "author": "Internet Archive Book Images",
   "license": "No restrictions",
   "face": [
-   0.419,
-   0.414,
-   0.063
+   0.759,
+   0.162,
+   0.103
   ]
  },
  {
   "n": 3,
-  "src": "International reply coupon",
-  "file": "File:German International Reply Coupon, 2022-2026, Back.png",
-  "page": "https://commons.wikimedia.org/wiki/File:German_International_Reply_Coupon,_2022-2026,_Back.png",
-  "author": "aveaoz",
+  "src": "International reply coupon 1913",
+  "file": "File:International Review of the Science and Practice of Agriculture (1912) (14597826150).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:International_Review_of_the_Science_and_Practice_of_Agriculture_(1912)_(14597826150).jpg",
+  "author": "Internet Archive Book Images",
+  "license": "No restrictions",
+  "face": null
+ },
+ {
+  "n": 5,
+  "src": "United States 1920 two cent Washington stamp",
+  "file": "File:Postcard of a produce vendor (2015.37.4) NMAAHC-2015 37 4 001-000001.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Postcard_of_a_produce_vendor_(2015.37.4)_NMAAHC-2015_37_4_001-000001.tif",
+  "author": "Adolph Selige Publishing Company",
+  "license": "CC0",
+  "face": [
+   0.436,
+   0.74,
+   0.062
+  ]
+ },
+ {
+  "n": 6,
+  "src": "School Street Boston 1920",
+  "file": "File:Quincy Street School - 403002139 - City of Boston Archives.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quincy_Street_School_-_403002139_-_City_of_Boston_Archives.jpg",
+  "author": "Glasier",
   "license": "Public domain",
   "face": null
  },
  {
-  "n": 4,
-  "src": "Italian postage stamps 1920",
-  "file": "File:Fiume carmine 1920 10 cent forgery.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fiume_carmine_1920_10_cent_forgery.jpg",
-  "author": "Scanned by RokTheCroat",
+  "n": 7,
+  "src": "1920 dollar bills money",
+  "file": "File:Money-1428594 1920.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Money-1428594_1920.jpg",
+  "author": "Maklay62",
+  "license": "CC0",
+  "face": [
+   0.525,
+   0.932,
+   0.097
+  ]
+ },
+ {
+  "n": 10,
+  "src": "Lexington Massachusetts historic mansion",
+  "file": "File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Historic_fields_and_mansions_of_Middlesex_(1874)_(14784262715).jpg",
+  "author": "Drake, Samuel Adams, 1833-1905",
+  "license": "No restrictions",
+  "face": [
+   0.898,
+   0.806,
+   0.061
+  ]
+ },
+ {
+  "n": 11,
+  "src": "Boston bank building 1920",
+  "file": "File:Federal Reserve Bank, Boston, Antique built 1920-1922, moved in 1977 from Post Office Square. (pic.2o5) Boston Financial District. exterior picture November 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank,_Boston,_Antique_built_1920-1922,_moved_in_1977_from_Post_Office_Square._(pic.2o5)_Boston_Financial_District._exterior_picture_November_2019.jpg",
+  "author": "David Adam Kess",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 12,
+  "src": "File:Charles Ponzi mug shot.jpg",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
+ },
+ {
+  "n": 13,
+  "src": "Boston Post newspaper building",
+  "file": "File:National Newspaper Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Newspaper_Building.jpg",
+  "author": "Luke McKernan",
+  "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
+  "n": 14,
+  "src": "Clarence W. Barron",
+  "file": "File:C.W. Barron, Editor, Wall St. Journal LOC npcc.05463.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:C.W._Barron,_Editor,_Wall_St._Journal_LOC_npcc.05463.jpg",
+  "author": "National Photo Company Collection",
+  "license": "Public domain",
+  "face": [
+   0.504,
+   0.387,
+   0.084
+  ]
+ },
+ {
+  "n": 16,
+  "src": "File:Charles Ponzi mug shot.jpg",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
+ },
+ {
+  "n": 18,
+  "src": "Italian ocean liner 1930s",
+  "file": "File:Egypt. Suez Canal. Italian troop ships passing thro(ough) Canal, Sept. 1935 LOC matpc.22373.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt._Suez_Canal._Italian_troop_ships_passing_thro(ough)_Canal,_Sept._1935_LOC_matpc.22373.tif",
+  "author": "Matson Collection",
   "license": "Public domain",
   "face": null
+ },
+ {
+  "n": 19,
+  "src": "Rio de Janeiro 1940s",
+  "file": "File:Mapa mural Rio de Janeiro, Distrito Federal em 1949.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mapa_mural_Rio_de_Janeiro,_Distrito_Federal_em_1949.jpg",
+  "author": "Arquivo Nacional. Fundo Correio do Manhã.",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 20,
+  "src": "File:Charles Ponzi mug shot.jpg",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
+ },
+ {
+  "n": 21,
+  "src": "Ponzi scheme",
+  "file": "File:Pyramid scheme website from a YouTube advertisement (November 2021) 01.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_scheme_website_from_a_YouTube_advertisement_(November_2021)_01.png",
+  "author": "Legit Marketing Academy.",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 22,
+  "src": "Boston State House 1920",
+  "file": "File:Massachusetts State House Postcard, 1920, Front.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Massachusetts_State_House_Postcard,_1920,_Front.png",
+  "author": "Mason Bros. Publishing Co., Boston, Massachusetts",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 23,
+  "src": "File:Charles Ponzi mug shot.jpg",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
  }
 ]
