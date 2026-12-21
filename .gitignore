@@ -14,3 +14,4 @@ voice/lines/
 *.log
 __pycache__/
 voice/local/
+music/

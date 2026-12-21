@@ -10,6 +10,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
+      - name: licensed music (private repo; photo episodes fall back to generated techno without it)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with: {repository: ianimeghea/content-automation-music, ssh-key: '${{ secrets.MUSIC_DEPLOY_KEY }}', path: music}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - uses: actions/setup-python@v5

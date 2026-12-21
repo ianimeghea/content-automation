@@ -2,10 +2,7 @@
  "channel": "rb",
  "format": "photo",
  "music": {
-  "style": "techno",
-  "bpm": 124,
-  "seed": 1,
-  "key": 45,
+  "style": "library",
   "break": [
    "dying",
    "imac"
