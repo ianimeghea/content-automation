@@ -1,4 +1,4 @@
-import sys,json,subprocess,numpy as np,soundfile as sf
+import sys,os,json,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly,butter,sosfilt
 SR=48000;rs=np.random.RandomState(3)
 def filt(x,f,k):return sosfilt(butter(2,f,k,fs=SR,output='sos'),x)
@@ -70,15 +70,17 @@ elif M and M.get('style')=='techno':
     mu=techno(n,M,C);envl=filt(np.abs(v),4,'low');mu*=(1-.45*np.clip(envl/.10,0,1))[:,None]*M.get('level',.5)
 else:
     mu=music(n,*cfg);envl=filt(np.abs(v),4,'low');mu*=(1-.6*np.clip(envl/.10,0,1))[:,None]*.62
+if os.environ.get('NOMUSIC'): mu=mu*0  # TikTok cut: voice and effects only, the song is added in TikTok
 fx=np.zeros(n)
 for e in ev:
     i=max(0,int(e['t']*SR));x=e.get('v',1)*sfx(e['k'])[:max(0,n-i)];fx[i:i+len(x)]+=x
 mix=v[:,None]+mu+.6*fx[:,None];f=int(.15*SR);mix[-f:]*=np.linspace(1,0,f)[:,None];mix=np.tanh(mix*.9)
 sf.write(f'out/{name}.wav',mix,SR)
 out={'coin':'1-coin-flip-trap','pend':'2-thousand-pendulums','plane':'3-plane-boarding'}.get(name,'episode-'+name)
+if os.environ.get('NOMUSIC'): out='tiktok-'+name
 import re
 F='loudnorm=I=-14:TP=-1.5:LRA=9'
 r=subprocess.run(['ffmpeg','-hide_banner','-i',f'out/{name}.wav','-af',F+':print_format=json','-f','null','-'],capture_output=True,text=True).stderr
 j=json.loads(r[r.rindex('{'):r.rindex('}')+1])
 F+=f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=192000,alimiter=limit=0.82:level=false:attack=2:release=60,aresample=48000"
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'out/{name}_v.mp4','-i',f'out/{name}.wav','-af',F,'-c:v','copy','-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',f'out/{out}.mp4'],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'out/{name}_v.mp4','-i',f'out/{name}.wav','-af',F,*(['-c:v','libx264','-preset','medium','-crf','23','-pix_fmt','yuv420p'] if os.environ.get('NOMUSIC') else ['-c:v','copy']),'-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',f'out/{out}.mp4'],check=True)

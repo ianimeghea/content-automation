@@ -27,14 +27,17 @@ jobs:
         env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}', YT_TOKEN_ES: '${{ secrets.YT_TOKEN_ES }}'}
         run: |
           set -eo pipefail; { for e in $(python src/pending.py render); do
-          if grep -q '"shots"' episodes/$e.json; then python src/photos.py $e; node src/photo.js $e; else node src/$e.js; fi; python src/mix.py $e; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
+          if grep -q '"shots"' episodes/$e.json; then python src/photos.py $e; node src/photo.js $e; else node src/$e.js; fi; python src/mix.py $e; if grep -q '"shots"' episodes/$e.json; then NOMUSIC=1 python src/mix.py $e; fi; rm -f out/${e}_v.mp4 out/$e.wav; python src/check.py $e; done; } 2>&1 | tee /tmp/log.txt
       - name: upload
-        env: {YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}', YT_TOKEN_ES: '${{ secrets.YT_TOKEN_ES }}'}
+        env: {GH_TOKEN: '${{ github.token }}', YT_TOKEN: '${{ secrets.YT_TOKEN }}', YT_TOKEN_RR: '${{ secrets.YT_TOKEN_RR }}', YT_TOKEN_ES: '${{ secrets.YT_TOKEN_ES }}'}
         run: |
           set -eo pipefail; exec > >(tee -a /tmp/log.txt) 2>&1; umask 077; trap 'rm -f secrets/token*.json' EXIT
           [ -n "$YT_TOKEN" ] && printf '%s' "$YT_TOKEN" > secrets/token.json; [ -n "$YT_TOKEN_RR" ] && printf '%s' "$YT_TOKEN_RR" > secrets/token_rr.json; [ -n "$YT_TOKEN_ES" ] && printf '%s' "$YT_TOKEN_ES" > secrets/token_es.json
           UP=" $(python src/pending.py upload) "
-          for e in $(python src/pending.py render); do case "$UP" in *" $e "*) python src/publish.py $e; git add published/$e.json; git commit -qm "Published $e";;
+          for e in $(python src/pending.py render); do case "$UP" in *" $e "*) python src/publish.py $e; git add published/$e.json
+              # photo episodes also go to the TikTok queue (music-free cut; the owner schedules them in TikTok Studio)
+              if [ -f out/tiktok-$e.mp4 ]; then for a in $(python src/tiktok_queue.py $e); do gh release delete-asset tiktok $a -y || true; done; gh release upload tiktok out/tiktok-$e.mp4 --clobber; git add tiktok/queue.json; fi
+              git commit -qm "Published $e";;
             *) mkdir -p held; touch held/$e; git add held/$e; git commit -qm "Checked $e, waiting for its channel's login";; esac; done
           for i in 1 2 3 4; do git fetch -q origin main; git merge -q --no-edit origin/main; git push -q origin HEAD:main && break; sleep 5; [ $i -lt 4 ]; done
           # latest numbers only, on a branch with no history

@@ -1,4 +1,5 @@
-// Photo-story renderer (Bet It All): real photos with a red duotone, slow push-ins, beat pulses and big keyword titles.
+// Photo-story renderer (Bet It All): real photos with a red duotone, slow push-ins and big keyword titles that simply appear and disappear
+// (nothing moves to a beat, so any track fits, including one added later on TikTok).
 // node src/photo.js <ep>   (STILLS=1,2.5 node src/photo.js <ep> writes out/<ep>_sheet.png)
 // Shots come from episodes/<ep>.json "shots"; photos from img/<ep>/ (src/photos.py).
 const L=require('./lib'),{createCanvas,loadImage,GlobalFonts}=require('@napi-rs/canvas'),fs=require('fs'),path=require('path');
@@ -20,13 +21,12 @@ shots.forEach((s,i)=>{if(!fs.existsSync(`${R}/img/${ep}/${s.n}.jpg`))s.src=i?sho
 const vig=(()=>{const c=createCanvas(W,H),g=c.getContext('2d'),r=g.createRadialGradient(540,860,320,540,960,1250);r.addColorStop(0,'rgba(0,0,0,0)');r.addColorStop(1,'rgba(0,0,0,.78)');g.fillStyle=r;g.fillRect(0,0,W,H);
  const l=g.createLinearGradient(0,1000,0,H);l.addColorStop(0,'rgba(0,0,0,0)');l.addColorStop(1,'rgba(0,0,0,.65)');g.fillStyle=l;g.fillRect(0,0,W,H);return c})();
 const grain=[0,1,2,3].map(k=>{const c=createCanvas(540,960),g=c.getContext('2d'),D=g.createImageData(540,960);for(let i=0;i<D.data.length;i+=4){const v=Math.random()*255;D.data[i]=D.data[i+1]=D.data[i+2]=v;D.data[i+3]=22}g.putImageData(D,0,0);return c});
-const beat=t=>{const b=t/BEAT;return Math.exp(-(b-Math.floor(b))*BEAT/.11)};// 1 on each kick, decaying
 const brk=M.break?[d.s(M.break[0]),d.s(M.break[1])]:null,drums=t=>!brk||t<brk[0]-.1||t>=brk[1];
 function fit(g,s,size,max){g.font=`${size}px Bebas`;const w=g.measureText(s).width;return w>max?size*max/w:size}
 function title(g,s,lt,len){const y=1235,o=out(prog(lt,0,.16)),a=Math.min(1,lt/.06)*(1-prog(lt,len-.08,len));if(a<=0)return;g.save();g.globalAlpha=a;
  if(s.kick){g.font='46px PopS';g.textAlign='center';g.fillStyle='#fff';g.letterSpacing='6px';g.fillText(s.kick.toUpperCase(),540,y-175);g.letterSpacing='0px'}
  let txt=s.big||'';if(s.count){const m=txt.match(/[\d.,]+/);if(m){const v=parseFloat(m[0].replace(/,/g,'')),k=out(prog(lt,0,.7)),c=v*k;txt=txt.replace(m[0],(Number.isInteger(v)?Math.round(c):c.toFixed(1)).toLocaleString('en-US'))}}
- if(txt){const z=fit(g,s.big,250,960),sc=lerp(1.22,1,o)*(1+.025*beat(d0+lt)*(drums(d0+lt)?1:0));g.translate(540,y);g.scale(sc,sc);g.font=`${z}px Bebas`;g.textAlign='center';g.textBaseline='middle';
+ if(txt){const z=fit(g,s.big,250,960),sc=1;g.translate(540,y);g.scale(sc,sc);g.font=`${z}px Bebas`;g.textAlign='center';g.textBaseline='middle';
   g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=40;g.fillStyle='#fff';g.fillText(txt,0,0);g.shadowBlur=0;g.setTransform(1,0,0,1,0,0)}
  if(s.sub){g.font='40px PopS';g.textAlign='center';g.globalAlpha=a*clamp((lt-.12)/.2);g.fillStyle='rgba(255,255,255,.92)';g.fillText(s.sub,540,y+150)}g.restore()}
 let d0=0;const P={};
@@ -34,10 +34,10 @@ let d0=0;const P={};
  const draw=(g,t,f)=>{const i=shots.findLastIndex(s=>t>=s.t),s=shots[Math.max(0,i)],lt=t-s.t,len=s.end-s.t;d0=s.t;g.fillStyle='#0d0002';g.fillRect(0,0,W,H);
   const im=P[s.src];if(im){const c=cred.find(c=>c.n==s.src),fc=s.focus||(c&&c.face?[c.face[0],c.face[1]+.04]:[.5,.42]);
    // cover the frame; faces sit in the upper half, clear of the title
-   const k=s.same?1.06:lerp(1.0,1.10,prog(lt,0,Math.max(len,2.5)))*(s.n%2?1:1)+(1-out(prog(lt,0,.25)))*.08,base=Math.max(W/im.width,H/im.height)*1.06*k*(1+.012*beat(t)*(drums(t)?1:0));
+   const k=s.same?1.06:lerp(1.0,1.10,prog(lt,0,Math.max(len,2.5)))*(s.n%2?1:1)+(1-out(prog(lt,0,.25)))*.08,base=Math.max(W/im.width,H/im.height)*1.06*k;
    const dw=im.width*base,dh=im.height*base,drift=(s.n%3-1)*28*prog(lt,0,len);let x=540-fc[0]*dw+drift,y=720-fc[1]*dh;x=clamp(x,W-dw,0);y=clamp(y,H-dh,0);
    if(s.fit=='contain'){// whole object visible: blurred cover behind, full picture in the upper part
-    g.save();g.filter='blur(30px) brightness(.55)';g.drawImage(im,x,y,dw,dh);g.restore();const c2=Math.min(1000/im.width,1000/im.height)*k*(1+.012*beat(t)*(drums(t)?1:0)),w2=im.width*c2,h2=im.height*c2;g.drawImage(im,540-w2/2,640-h2/2,w2,h2)}
+    g.save();g.filter='blur(30px) brightness(.55)';g.drawImage(im,x,y,dw,dh);g.restore();const c2=Math.min(1000/im.width,1000/im.height)*k,w2=im.width*c2,h2=im.height*c2;g.drawImage(im,540-w2/2,640-h2/2,w2,h2)}
    else g.drawImage(im,x,y,dw,dh)}
   g.drawImage(vig,0,0);g.drawImage(grain[f%4],0,0,W,H);
   // flash on cuts
