@@ -52,7 +52,8 @@ src/
 voice/cast/          reference clips for the designed voices
 img/                 photos per photo episode, with credits.json
 publish/ published/  release queue and upload receipts
-site/                uploader web app, privacy policy and terms (Netlify)
+site/                privacy policy, terms, photo credits and the weekly TikTok queue page (Netlify)
+tiktok/queue.json    Bet It All episodes waiting to be scheduled on TikTok (music-free cuts in the `tiktok` release)
 .github/workflows/   voice.yml, publish.yml
 ```
 
