@@ -1,6 +1,1 @@
-7 File:US-$20-GC-1922-Fr-1187.jpg | Public domain | National Museum of American History | face [0.487, 0.223, 0.098]
-10 File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg | No restrictions | Drake, Samuel Adams, 1833-1905 | face [0.898, 0.806, 0.061]
-11 File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg | Public domain | BPL | face None
-22 File:US-$20-GC-1922-Fr-1187.jpg | Public domain | National Museum of American History | face [0.487, 0.223, 0.098]
-NO USABLE PHOTO for:
-shot 13 (File:Newspaper Row, 1906.JPG): File:Newspaper Row, 1906.JPG: too small
+13 File:Old Park street and its vicinity (1922) (14764361162).jpg | No restrictions | Lawrence, Robert Means, 1847-1935 | face None
