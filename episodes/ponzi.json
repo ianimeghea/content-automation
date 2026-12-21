@@ -110,9 +110,9 @@
    "at": "hook",
    "big": "50%",
    "kick": "IN 45 DAYS",
-   "sub": "Boston · 1920",
    "hit": true,
-   "q": "Scollay Square Boston 1920"
+   "img": "File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg",
+   "sub": "Boston · 1920"
   },
   {
    "at": "broke",
@@ -128,61 +128,64 @@
    "at": "broke",
    "w": "Boston",
    "big": "$2.50",
-   "sub": "His story of arriving · 1903",
-   "q": "Boston Harbor steamship 1903"
+   "img": "File:Massachusetts State House Postcard, 1920, Front.png",
+   "sub": "His own story · 1903"
   },
   {
    "at": "coupon",
    "big": "THE LOOPHOLE",
-   "sub": "International reply coupon",
+   "img": "File:IRC1907-1930Belgium.jpg",
    "fit": "contain",
-   "q": "International reply coupon 1913"
+   "sub": "International reply coupon"
   },
   {
    "at": "trick",
    "big": "BUY CHEAP",
-   "q": "Italy 1920 postage stamp Vittorio Emanuele III"
+   "same": true
   },
   {
    "at": "trick",
    "w": "America",
    "big": "SWAP",
-   "fit": "contain",
-   "q": "United States 1920 two cent Washington stamp"
+   "same": true
   },
   {
    "at": "company",
-   "q": "School Street Boston 1920",
    "big": "THE PROMISE",
+   "img": "File:Washington Street at Lagrange Street, 1920s.jpg",
    "sub": "Securities Exchange Company"
   },
   {
    "at": "paid",
-   "q": "1920 dollar bills money",
    "big": "PAID",
-   "hit": true
+   "hit": true,
+   "img": "File:Money-1428594 1920.jpg"
   },
   {
    "at": "crowd",
-   "q": "Ponzi crowd Boston 1920",
    "big": "CROWDS",
-   "sub": "School Street · July 1920"
+   "img": "File:Cathedral of the Holy Cross crowd and the Elevated, June 1920.jpg",
+   "sub": "Boston · 1920"
   },
   {
    "at": "millions",
-   "q": "stack of gold certificates 1920s money",
-   "big": "MILLIONS"
+   "big": "MILLIONS",
+   "img": "File:Money-1428594 1920.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ]
   },
   {
    "at": "rich",
-   "q": "Lexington Massachusetts historic mansion",
-   "big": "MANSION"
+   "big": "MANSION",
+   "q": "Lexington Massachusetts house"
   },
   {
    "at": "rich",
    "w": "bank",
-   "q": "Boston bank building 1920",
    "big": "A BANK",
+   "q": "bank interior tellers 1920",
    "sub": "Hanover Trust Company"
   },
   {
@@ -197,8 +200,8 @@
   },
   {
    "at": "post",
-   "q": "Boston Post newspaper building",
    "big": "THE BOSTON POST",
+   "q": "Lewis Hine newsboy Boston",
    "sub": "July 1920"
   },
   {
@@ -210,11 +213,11 @@
   },
   {
    "at": "only",
-   "q": "International reply coupon 1920",
    "big": "27,000",
    "kick": "COUPONS THAT EXISTED",
    "count": true,
    "hit": true,
+   "img": "File:IRC1907-1930Belgium.jpg",
    "fit": "contain"
   },
   {
@@ -237,19 +240,25 @@
   {
    "at": "deport",
    "big": "DEPORTED",
-   "sub": "To Italy · 1934",
-   "q": "Italian ocean liner 1930s"
+   "img": "File:Egypt. Suez Canal. Italian troop ships passing thro(ough) Canal, Sept. 1935 LOC matpc.22373.tif",
+   "sub": "To Italy · 1934"
   },
   {
    "at": "rio",
-   "q": "Rio de Janeiro 1940s",
    "big": "$75",
-   "sub": "Rio de Janeiro · 1949",
-   "count": true
+   "count": true,
+   "img": "File:Avenida Rio Branco (001RR007001).jpg",
+   "sub": "Rio de Janeiro · 1949"
   },
   {
    "at": "name",
-   "big": "HIS NAME",
+   "big": "FOREVER",
+   "img": "File:Massachusetts State House Postcard, 1920, Front.png"
+  },
+  {
+   "at": "word",
+   "big": "PONZI SCHEME",
+   "hit": true,
    "img": "File:Charles Ponzi mug shot.jpg",
    "focus": [
     0.79,
@@ -257,15 +266,9 @@
    ]
   },
   {
-   "at": "word",
-   "big": "PONZI SCHEME",
-   "hit": true,
-   "q": "Ponzi scheme"
-  },
-  {
    "at": "end",
-   "q": "Boston State House 1920",
-   "big": "A FORTUNE?"
+   "big": "A FORTUNE?",
+   "img": "File:Money-1428594 1920.jpg"
   },
   {
    "at": "end",
@@ -273,8 +276,8 @@
    "big": "JUST A NAME",
    "img": "File:Charles Ponzi mug shot.jpg",
    "focus": [
-    0.79,
-    0.43
+    0.25,
+    0.45
    ]
   }
  ]
