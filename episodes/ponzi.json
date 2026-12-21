@@ -179,20 +179,15 @@
   },
   {
    "at": "rich",
-   "big": "MANSION",
-   "img": "File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg",
-   "sub": "Lexington, Massachusetts"
+   "big": "A MANSION",
+   "same": true
   },
   {
    "at": "rich",
    "w": "bank",
    "big": "A BANK",
-   "img": "File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg",
-   "focus": [
-    0.7,
-    0.6
-   ],
-   "sub": "Hanover Trust Company"
+   "img": "File:Old Park street and its vicinity (1922) (14764361162).jpg",
+   "sub": "Boston · 1920"
   },
   {
    "at": "secret",
@@ -207,8 +202,12 @@
   {
    "at": "post",
    "big": "THE BOSTON POST",
-   "sub": "July 1920",
-   "q": "Boston Post 1920 newspaper front page"
+   "img": "File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "sub": "Washington Street · July 1920"
   },
   {
    "at": "barron",
