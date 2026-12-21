@@ -1,0 +1,59 @@
+[
+ {
+  "n": 0,
+  "src": "Charles Ponzi",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
+ },
+ {
+  "n": 1,
+  "src": "Charles Ponzi 1920",
+  "file": "File:Charles Ponzi mug shot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+  "author": "US Goverment",
+  "license": "Public domain",
+  "face": [
+   0.795,
+   0.428,
+   0.318
+  ]
+ },
+ {
+  "n": 2,
+  "src": "Boston harbor ship 1900s steamship",
+  "file": "File:How to know New York City - a serviceable and trustworthy guide, having its starting point at the Grand Union hotel, just across the street from the Grand Central depot (1900) (14579818908).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:How_to_know_New_York_City_-_a_serviceable_and_trustworthy_guide,_having_its_starting_point_at_the_Grand_Union_hotel,_just_across_the_street_from_the_Grand_Central_depot_(1900)_(14579818908).jpg",
+  "author": "Internet Archive Book Images",
+  "license": "No restrictions",
+  "face": [
+   0.419,
+   0.414,
+   0.063
+  ]
+ },
+ {
+  "n": 3,
+  "src": "International reply coupon",
+  "file": "File:German International Reply Coupon, 2022-2026, Back.png",
+  "page": "https://commons.wikimedia.org/wiki/File:German_International_Reply_Coupon,_2022-2026,_Back.png",
+  "author": "aveaoz",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 4,
+  "src": "Italian postage stamps 1920",
+  "file": "File:Fiume carmine 1920 10 cent forgery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fiume_carmine_1920_10_cent_forgery.jpg",
+  "author": "Scanned by RokTheCroat",
+  "license": "Public domain",
+  "face": null
+ }
+]

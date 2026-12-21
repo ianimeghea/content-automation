@@ -1,0 +1,6 @@
+0 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+1 File:Charles Ponzi mug shot.jpg | Public domain | US Goverment | face [0.795, 0.428, 0.318]
+2 File:How to know New York City - a serviceable and trustworthy guide, having its starting point at the Grand Union hotel, just across the street from the Grand Central depot (1900) (14579818908).jpg | No restrictions | Internet Archive Book Images | face [0.419, 0.414, 0.063]
+3 File:German International Reply Coupon, 2022-2026, Back.png | Public domain | aveaoz | face None
+4 File:Fiume carmine 1920 10 cent forgery.jpg | Public domain | Scanned by RokTheCroat | face None
+Commons API error: HTTP 429
