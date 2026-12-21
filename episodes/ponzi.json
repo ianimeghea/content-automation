@@ -186,8 +186,8 @@
    "at": "rich",
    "w": "bank",
    "big": "A BANK",
-   "img": "File:Old Park street and its vicinity (1922) (14764361162).jpg",
-   "sub": "Boston · 1920"
+   "same": true,
+   "sub": "Hanover Trust Company"
   },
   {
    "at": "secret",
@@ -207,7 +207,7 @@
     0.3,
     0.4
    ],
-   "sub": "Washington Street · July 1920"
+   "sub": "Washington Street · 1920"
   },
   {
    "at": "barron",
