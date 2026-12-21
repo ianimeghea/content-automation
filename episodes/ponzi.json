@@ -159,7 +159,8 @@
    "at": "paid",
    "big": "PAID",
    "hit": true,
-   "img": "File:Money-1428594 1920.jpg"
+   "img": "File:US-$20-GC-1922-Fr-1187.jpg",
+   "sub": "Paid with new investors' money"
   },
   {
    "at": "crowd",
@@ -179,13 +180,18 @@
   {
    "at": "rich",
    "big": "MANSION",
-   "q": "Lexington Massachusetts house"
+   "img": "File:Historic fields and mansions of Middlesex (1874) (14784262715).jpg",
+   "sub": "Lexington, Massachusetts"
   },
   {
    "at": "rich",
    "w": "bank",
    "big": "A BANK",
-   "q": "bank interior tellers 1920",
+   "img": "File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg",
+   "focus": [
+    0.7,
+    0.6
+   ],
    "sub": "Hanover Trust Company"
   },
   {
@@ -201,7 +207,7 @@
   {
    "at": "post",
    "big": "THE BOSTON POST",
-   "q": "Lewis Hine newsboy Boston",
+   "img": "File:Newspaper Row, 1906.JPG",
    "sub": "July 1920"
   },
   {
@@ -214,11 +220,11 @@
   {
    "at": "only",
    "big": "27,000",
-   "kick": "COUPONS THAT EXISTED",
    "count": true,
    "hit": true,
    "img": "File:IRC1907-1930Belgium.jpg",
-   "fit": "contain"
+   "fit": "contain",
+   "sub": "Coupons in circulation"
   },
   {
    "at": "arrest",
@@ -268,7 +274,7 @@
   {
    "at": "end",
    "big": "A FORTUNE?",
-   "img": "File:Money-1428594 1920.jpg"
+   "img": "File:US-$20-GC-1922-Fr-1187.jpg"
   },
   {
    "at": "end",
