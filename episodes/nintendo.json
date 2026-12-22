@@ -115,12 +115,6 @@
    "sub": "Kyoto · 1889"
   },
   {
-   "at": "hook",
-   "w": "playing",
-   "big": "PLAYING CARDS",
-   "img": "File:NintendoCards.jpg"
-  },
-  {
    "at": "kyoto",
    "big": "YAMAUCHI",
    "sub": "Fusajiro Yamauchi · founder",
@@ -149,13 +143,6 @@
    "big": "DISNEY",
    "sub": "1959",
    "img": "File:Walt Disney NYWTS.jpg"
-  },
-  {
-   "at": "disney",
-   "w": "Mickey",
-   "big": "MICKEY MOUSE",
-   "same": true,
-   "sub": "On Nintendo cards"
   },
   {
    "at": "public",
