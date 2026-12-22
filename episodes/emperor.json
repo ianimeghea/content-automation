@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    49,
+    52
+   ],
+   [
+    42,
+    45,
+    49
+   ],
+   [
+    47,
+    50,
+    54
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {eighteen fifty-nine|1859}, a broke man declared himself Emperor of the United States.",
+   0.2
+  ],
+  [
+   "along",
+   "And San Francisco went along with it.",
+   0.3
+  ],
+  [
+   "rice",
+   "Joshua Norton had lost his fortune betting on rice.",
+   0.15
+  ],
+  [
+   "ships",
+   "He bought a whole shipload. Then more rice ships arrived.",
+   0.3
+  ],
+  [
+   "paper",
+   "So he wrote to a newspaper, as Emperor. They printed it.",
+   0.3
+  ],
+  [
+   "congress",
+   "Congress is hereby abolished!",
+   0.35,
+   "emp"
+  ],
+  [
+   "army",
+   "Congress ignored him. So he ordered the army to clear it.",
+   0.2
+  ],
+  [
+   "uniform",
+   "The army didn't. But officers did give him a uniform.",
+   0.3
+  ],
+  [
+   "money",
+   "He printed his own money. Plenty of bars took it.",
+   0.3
+  ],
+  [
+   "arrest",
+   "In {eighteen sixty-seven|1867}, a guard arrested him for insanity. The city was furious.",
+   0.2
+  ],
+  [
+   "chief",
+   "Release His Majesty. At once!",
+   0.35,
+   "chief"
+  ],
+  [
+   "salute",
+   "After that, police saluted him in the street.",
+   0.25
+  ],
+  [
+   "bridge",
+   "In {eighteen seventy-two|1872}, he ordered a bridge across the bay. People laughed.",
+   0.3
+  ],
+  [
+   "funeral",
+   "When he died, about ten thousand people came to his funeral.",
+   0.25
+  ],
+  [
+   "built",
+   "In {nineteen thirty-six|1936}, they built his bridge.",
+   0.3
+  ],
+  [
+   "end",
+   "Congress, however, remains technically abolished.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "emp": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "chief": {
+   "ref": "officer",
+   "tempo": 1.05
+  }
+ },
+ "channel": "hgw"
+}
