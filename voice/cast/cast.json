@@ -56,11 +56,11 @@
   "text": "Run! Run! It's right behind me! Why is nobody helping me?!"
  },
  "narrator_rr": {
-  "voice": "A charismatic young American woman telling a wild story to friends, fast and playful, bright and expressive, dramatic pauses, slightly mischievous, clear diction.",
-  "text": "What if history went the other way? One tiny choice, one lucky break. So let's reroll it, and watch everything change."
+  "voice": "A warm, friendly American woman in her late twenties hosting a popular history podcast. Natural, conversational and playful, like chatting with a friend about a wild what-if. Relaxed rhythm, varied intonation, little laughs in the voice, not announcer-like. Clear, close studio microphone.",
+  "text": "Okay, so imagine this. One tiny choice goes the other way, one lucky break never happens. Let's reroll history and see what changes."
  },
  "narrator_rb": {
-  "voice": "A confident American man in his thirties with a deep, smooth, slightly raspy voice. Gripping documentary storyteller narrating a true business story, intense and punchy, building tension, fast pace, short dramatic pauses, very natural and human, clear studio recording.",
-  "text": "In nineteen eighty-five, he was fired from his own company. Twelve years later, that company was dying. And they needed him back."
+  "voice": "A relaxed, friendly American man in his early thirties hosting a popular storytelling podcast. Warm, natural mid-range voice, conversational and genuinely curious, like telling a friend a crazy true story over coffee. Easy rhythm, varied intonation, little smiles in the voice, not announcer-like, not deep, not raspy. Clear, close studio microphone.",
+  "text": "So here's a story that sounds made up. In nineteen eighty-five, he got fired from his own company. Twelve years later, that company was dying, and guess who they called."
  }
 }

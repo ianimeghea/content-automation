@@ -33,7 +33,7 @@ Each episode belongs to one channel: `"channel": "<ch>"` in `episodes/<ep>.json`
 ## History Rerolled (`rr`)
 - **Idea:** one real turning point, then "what if it went the other way?" Pick ones with a big, visual payoff and a funny modern twist: ignored inventions, near misses, lucky weather, failed plans, tiny accidents, odd choices by rulers and explorers. There are thousands: vary era, continent and kind of what-if across the last 5 rr episodes.
 - **Skip:** living people, events in the last 70 years, what-ifs where genocide, slavery or an atrocity "succeeds" or is undone as a joke, what-ifs about Hitler or the Nazis winning, religious founders, current politics.
-- **Script:** `"channel": "rr"` and the narrator is the channel's own voice (set automatically). Shape:
+- **Script:** `"channel": "rr"` and the narrator is the channel's own voice (set automatically, a relaxed podcast host). Never put a top-level `"tempo"` in `rr` or `rb` episodes: the channel sets the pace. Shape:
   1. Hook in under 4 seconds: the real, surprising fact as a question or teaser.
   2. Three to five true lines that set up the turning point. Check these on two independent pages, exactly as in step 3.
   3. The line "So let's reroll." (its own line with id `reroll`).
