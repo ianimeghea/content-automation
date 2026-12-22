@@ -1,0 +1,20 @@
+nintendo hook 0.12 2.9 |  Nintendo started in 1889, selling playing cards.
+nintendo kyoto 3.22 4.7 |  In Kyoto, Fusashiro Yamauchi made Hanafuda Japanese flower cards by hand.
+nintendo heir 8.07 4.86 |  60 years later, his great grandson Hiroshi took over. He was just a student.
+nintendo rule 13.09 2.81 |  His one condition, no other family member could work there.
+nintendo disney 16.05 4.29 |  In 1959, he made a deal with Disney. Mickey Mouse on playing cards.
+nintendo public 20.48 2.26 |  Kids loved them. Nintendo went public.
+nintendo crash 22.95 1.39 |  Then the card market collapsed.
+nintendo bet 24.49 2.13 |  So Yamauchi bet on anything but cards.
+nintendo rice 26.71 1.73 |  Instant rice, it flopped.
+nintendo taxi 28.55 3.53 |  a taxi company. Union fights made it too costly, so he sold it.
+nintendo ruin 32.23 1.63 |  Nintendo was drifting toward ruin.
+nintendo toy 34.16 2.38 |  Then on a factory visit, he spotted a strange toy.
+nintendo yokoi 36.64 4.8 |  A young maintenance engineer, Gunpei Yokoi, had built an extending arm for fun.
+nintendo ultra 41.59 3.71 |  he turned it into a product. The Ultra Hand, it sold over a million.
+nintendo games 45.51 3.55 |  Nintendo became a toy company. Then a video game company.
+nintendo watch 49.21 3.12 |  In 1980, Yokoi's game and watch put games in your pocket.
+nintendo nes 52.47 3.94 |  Its Famicom became the NES and helped revive American gaming after the crash.
+nintendo gameboy 56.56 4.69 |  And in 1989, a century after the first cards, Yokoi's team made the Game Boy.
+nintendo end 61.5 3.27 |  Nintendo bet the company on games, and it still sells playing cards.
+== nintendo 65.37
