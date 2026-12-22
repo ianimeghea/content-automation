@@ -1,0 +1,256 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "crash",
+   "ultra"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Nintendo started in {eighteen eighty-nine|1889}. Selling playing cards.",
+   0.2
+  ],
+  [
+   "kyoto",
+   "In Kyoto, Fusajiro Yamauchi made hanafuda, Japanese flower cards, by hand.",
+   0.15
+  ],
+  [
+   "heir",
+   "Sixty years later, his great-grandson Hiroshi took over. He was just a student.",
+   0.15
+  ],
+  [
+   "disney",
+   "In {nineteen fifty-nine|1959}, he made a deal with Disney. Mickey Mouse on playing cards.",
+   0.15
+  ],
+  [
+   "public",
+   "Kids loved them. Nintendo went public.",
+   0.2
+  ],
+  [
+   "crash",
+   "Then the card market collapsed.",
+   0.15
+  ],
+  [
+   "bet",
+   "So Yamauchi bet on anything but cards.",
+   0.1
+  ],
+  [
+   "rice",
+   "Instant rice. It flopped.",
+   0.1
+  ],
+  [
+   "taxi",
+   "A taxi company. Union fights made it too costly, so he sold it.",
+   0.15
+  ],
+  [
+   "ruin",
+   "Nintendo was drifting toward ruin.",
+   0.3
+  ],
+  [
+   "toy",
+   "Then, on a factory visit, he spotted a strange toy.",
+   0.1
+  ],
+  [
+   "yokoi",
+   "A young maintenance engineer, Gunpei Yokoi, had built an extending arm for fun.",
+   0.15
+  ],
+  [
+   "ultra",
+   "Yamauchi made it a product: the Ultra Hand. It sold over a million.",
+   0.2
+  ],
+  [
+   "games",
+   "Nintendo became a toy company. Then a video game company.",
+   0.15
+  ],
+  [
+   "nes",
+   "Its Famicom became the NES, and helped revive American gaming after the crash.",
+   0.15
+  ],
+  [
+   "gameboy",
+   "And in {nineteen eighty-nine|1989}, a century after the first cards, Yokoi's team made the Game Boy.",
+   0.25
+  ],
+  [
+   "end",
+   "Nintendo bet the company on games. And it still sells playing cards.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "1889",
+   "kick": "NINTENDO",
+   "hit": true,
+   "img": "File:Nintendo 1889.jpg",
+   "sub": "Kyoto · 1889"
+  },
+  {
+   "at": "hook",
+   "w": "playing",
+   "big": "PLAYING CARDS",
+   "img": "File:NintendoCards.jpg"
+  },
+  {
+   "at": "kyoto",
+   "big": "YAMAUCHI",
+   "sub": "Fusajiro Yamauchi · founder",
+   "img": "File:Nintendo former headquarter plate Kyoto.jpg"
+  },
+  {
+   "at": "kyoto",
+   "w": "hanafuda",
+   "big": "HANAFUDA",
+   "sub": "Flower cards",
+   "img": "File:Nintendo Hanafuda.jpg"
+  },
+  {
+   "at": "heir",
+   "big": "HIROSHI",
+   "sub": "Hiroshi Yamauchi · 1949",
+   "q": "Waseda University Okuma Auditorium"
+  },
+  {
+   "at": "disney",
+   "big": "DISNEY",
+   "sub": "1959",
+   "img": "File:Walt Disney 1946.JPG"
+  },
+  {
+   "at": "disney",
+   "w": "Mickey",
+   "big": "MICKEY MOUSE",
+   "same": true,
+   "sub": "On Nintendo cards"
+  },
+  {
+   "at": "public",
+   "big": "PUBLIC",
+   "sub": "Osaka & Kyoto exchanges · 1962",
+   "q": "Osaka Securities Exchange building"
+  },
+  {
+   "at": "crash",
+   "big": "COLLAPSE",
+   "hit": true,
+   "img": "File:Nintendo Hanafuda.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "at": "rice",
+   "big": "INSTANT RICE",
+   "q": "instant rice package Japan"
+  },
+  {
+   "at": "taxi",
+   "big": "TAXIS",
+   "img": "File:Kyoto - taxi.jpg",
+   "sub": "Daiya taxi company"
+  },
+  {
+   "at": "ruin",
+   "big": "RUIN",
+   "hit": true,
+   "img": "File:Nintendo 1889.jpg"
+  },
+  {
+   "at": "toy",
+   "big": "A STRANGE TOY",
+   "q": "Nintendo Ultra Hand"
+  },
+  {
+   "at": "yokoi",
+   "big": "GUNPEI YOKOI",
+   "sub": "Maintenance engineer",
+   "same": true
+  },
+  {
+   "at": "ultra",
+   "big": "ULTRA HAND",
+   "same": true
+  },
+  {
+   "at": "ultra",
+   "w": "million",
+   "big": "1,000,000+",
+   "count": true,
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "games",
+   "big": "TOYS",
+   "img": "File:Nintendo Ultra Machine DX.jpg",
+   "fit": "contain"
+  },
+  {
+   "at": "games",
+   "w": "video",
+   "big": "VIDEO GAMES",
+   "img": "File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg",
+   "fit": "contain"
+  },
+  {
+   "at": "nes",
+   "big": "FAMICOM",
+   "sub": "Japan · 1983",
+   "img": "File:Nintendo-Famicom-Console-Set-FL.jpg",
+   "fit": "contain"
+  },
+  {
+   "at": "nes",
+   "w": "NES",
+   "big": "NES",
+   "sub": "America · 1985",
+   "img": "File:NES-Console-Set.jpg",
+   "fit": "contain"
+  },
+  {
+   "at": "gameboy",
+   "big": "100 YEARS",
+   "img": "File:NintendoCards.jpg"
+  },
+  {
+   "at": "gameboy",
+   "w": "Game",
+   "big": "GAME BOY",
+   "hit": true,
+   "img": "File:Game-Boy-FL.jpg",
+   "fit": "contain",
+   "sub": "1989"
+  },
+  {
+   "at": "end",
+   "big": "BET ON GAMES",
+   "img": "File:Gameboy in hand.jpg"
+  },
+  {
+   "at": "end",
+   "w": "playing",
+   "big": "STILL CARDS",
+   "img": "File:Nintendo Hanafuda.jpg"
+  }
+ ]
+}
