@@ -1,0 +1,17 @@
+suez hook 0.12 3.38 |  Lady Liberty's sculptor pitched a torch lady to Egypt first.
+suez bart 3.8 3.75 |  Augusta Bartholdi loved Egypt's giant ancient statues.
+suez plan 7.71 4.95 |  So he designed a giant lady in robes holding a light for the new Suez Canal.
+suez pitch 12.86 1.63 |  A lighthouse, but a lady!
+suez no 14.79 2.84 |  Egypt's ruler reportedly said, too expensive.
+suez light 17.83 1.72 |  They built a plain lighthouse instead.
+suez reroll 19.9 1.02 |  So let's re-roll.
+suez yes 21.42 1.94 |  This time, Egypt says yes.
+suez rise 23.56 3.52 |  By 1875, a copper giant towers over the canal.
+suez ships 27.23 2.25 |  every ship to India sails right past her.
+suez postcard 29.63 2.74 |  She's on every postcard, the pyramids are jealous.
+suez gift 32.67 2.64 |  But France still wants to give America a gift.
+suez rooster 35.46 2.14 |  So New York gets a giant cobber rooster.
+suez chicken 37.8 1.45 |  They gave us a chicken.
+suez stuck 39.55 3.86 |  When a ship gets stuck in the canal, she holds the light for six days.
+suez end 43.76 5.73 |  Back in our timeline, a torch lady went to New York. Bartholdi reportedly insisted she was a different lady.
+== suez 50.19
