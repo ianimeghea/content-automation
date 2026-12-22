@@ -1,0 +1,17 @@
+emperor hook 0.12 4.15 |  In 1859, a broke man declared himself emperor of the United States.
+emperor along 4.47 1.64 |  and San Francisco went along with it.
+emperor rice 6.41 2.65 |  Joshua Norton had lost his fortune betting on rice.
+emperor ships 9.21 2.95 |  He bought a whole shipload, then more rice ships arrive.
+emperor paper 12.46 2.52 |  So he wrote to a newspaper as emperor, they printed it.
+emperor congress 15.28 2.12 |  Congress is hereby abolished.
+emperor army 17.75 2.71 |  Congress ignored him, so he ordered the army to clear it.
+emperor uniform 20.67 2.52 |  The Army didn't, but officers did give him a uniform.
+emperor money 23.48 2.72 |  He printed his own money, plenty of bars took it.
+emperor arrest 26.5 4.52 |  In 1867, a guard arrested him for insanity. The city was furious.
+emperor chief 31.22 2.56 |  Release his Majesty at once.
+emperor salute 34.13 2.05 |  After that, police saluted him in the street.
+emperor bridge 36.43 3.98 |  In 1872, he ordered a bridge across the bay. People laughed.
+emperor funeral 40.71 2.78 |  When he died, about 10,000 people came to his funeral.
+emperor built 43.74 2.16 |  In 1936, they built his bridge.
+emperor end 46.2 2.44 |  Congress, however, remains technically abolished.
+== emperor 49.34
