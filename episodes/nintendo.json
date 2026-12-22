@@ -130,7 +130,7 @@
   {
    "at": "heir",
    "big": "HIROSHI",
-   "sub": "Hiroshi Yamauchi · 1949",
+   "sub": "Waseda University student · 1949",
    "q": "Waseda University Okuma Auditorium"
   },
   {
@@ -147,7 +147,7 @@
   {
    "at": "public",
    "big": "PUBLIC",
-   "sub": "Osaka & Kyoto exchanges · 1962",
+   "sub": "Osaka Securities Exchange",
    "q": "Osaka Securities Exchange building"
   },
   {
@@ -163,13 +163,13 @@
   {
    "at": "rice",
    "big": "INSTANT RICE",
-   "q": "instant rice pack"
+   "img": "File:Sake Yaki Don - Ishikai AUD9.50 (2369841315).jpg"
   },
   {
    "at": "taxi",
    "big": "TAXIS",
    "img": "File:Kyoto - taxi.jpg",
-   "sub": "Daiya taxi company"
+   "sub": "Kyoto"
   },
   {
    "at": "ruin",
@@ -180,7 +180,12 @@
   {
    "at": "toy",
    "big": "A STRANGE TOY",
-   "q": "reacher grabber tool"
+   "img": "File:Nintendo former headquarter plate Kyoto.jpg",
+   "sub": "At the card factory",
+   "focus": [
+    0.5,
+    0.5
+   ]
   },
   {
    "at": "yokoi",
@@ -189,9 +194,11 @@
    "same": true
   },
   {
-   "at": "ultra",
-   "big": "ULTRA HAND",
-   "same": true
+   "at": "yokoi",
+   "w": "extending",
+   "big": "EXTENDING ARM",
+   "q": "reacher grabber tool",
+   "sub": "Not the original: a modern grabber"
   },
   {
    "at": "ultra",
@@ -199,7 +206,8 @@
    "big": "1,000,000+",
    "count": true,
    "hit": true,
-   "same": true
+   "same": true,
+   "kick": "ULTRA HAND"
   },
   {
    "at": "games",
