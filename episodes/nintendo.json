@@ -25,6 +25,11 @@
    0.15
   ],
   [
+   "rule",
+   "His one condition: no other family member could work there.",
+   0.15
+  ],
+  [
    "disney",
    "In {nineteen fifty-nine|1959}, he made a deal with Disney. Mickey Mouse on playing cards.",
    0.15
@@ -71,12 +76,17 @@
   ],
   [
    "ultra",
-   "Yamauchi made it a product: the Ultra Hand. It sold over a million.",
+   "He turned it into a product: the Ultra Hand. It sold over a million.",
    0.2
   ],
   [
    "games",
    "Nintendo became a toy company. Then a video game company.",
+   0.15
+  ],
+  [
+   "watch",
+   "In {nineteen eighty|1980}, Yokoi's Game and Watch put games in your pocket.",
    0.15
   ],
   [
@@ -130,10 +140,15 @@
    "q": "Waseda University Okuma Auditorium"
   },
   {
+   "at": "rule",
+   "big": "NO FAMILY",
+   "same": true
+  },
+  {
    "at": "disney",
    "big": "DISNEY",
    "sub": "1959",
-   "img": "File:Walt Disney 1946.JPG"
+   "img": "File:Walt Disney NYWTS.jpg"
   },
   {
    "at": "disney",
@@ -161,7 +176,7 @@
   {
    "at": "rice",
    "big": "INSTANT RICE",
-   "q": "instant rice package Japan"
+   "q": "instant rice pack"
   },
   {
    "at": "taxi",
@@ -178,7 +193,7 @@
   {
    "at": "toy",
    "big": "A STRANGE TOY",
-   "q": "Nintendo Ultra Hand"
+   "q": "reacher grabber tool"
   },
   {
    "at": "yokoi",
@@ -213,6 +228,13 @@
    "fit": "contain"
   },
   {
+   "at": "watch",
+   "big": "GAME & WATCH",
+   "sub": "1980",
+   "img": "File:Game-and-watch-ball.jpg",
+   "fit": "contain"
+  },
+  {
    "at": "nes",
    "big": "FAMICOM",
    "sub": "Japan · 1983",
@@ -244,7 +266,8 @@
   {
    "at": "end",
    "big": "BET ON GAMES",
-   "img": "File:Gameboy in hand.jpg"
+   "img": "File:Nintendo Headquarters - panoramio.jpg",
+   "sub": "Kyoto today"
   },
   {
    "at": "end",
