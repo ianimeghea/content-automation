@@ -1,0 +1,17 @@
+wings hook 0.12 4.24 |  A thousand years before the Wright brothers, a man in Spain reportedly flew.
+wings who 4.66 3.11 |  Abbas ibn Furnas, a poet and inventor in Cordoba.
+wings build 7.97 2.66 |  The story goes, he built wings of wood and feathers.
+wings jump 10.83 1.81 |  He jumped off a hill, and glided.
+wings crash 12.89 2.69 |  Then he crashed, hard and hurt his back.
+wings tail 15.88 3.1 |  Hang on, birds land on their tails, I forgot the tail.
+wings wait 19.28 3.35 |  Real gliders wouldn't carry people for nearly another thousand years.
+wings reroll 22.99 1.02 |  So let's re-roll.
+wings remember 24.51 1.8 |  This time, he remembers the tail.
+wings school 26.51 3.51 |  By 900, Cordoba has a gliding school on every hill.
+wings mail 30.17 3.88 |  Letters glide across Spain, airmail, a thousand years early.
+wings strait 34.2 4.41 |  By 1100, merchants glide spices over the Strait of Gibraltar.
+wings pilot 38.81 3.04 |  Please return your tail feathers to the upright position.
+wings airport 42.15 4.39 |  Cordoba opens the world's first airport. Lost luggage follows within a week.
+wings ohio 46.74 3.58 |  and in 1903, two brothers in Ohio stick to bicycles.
+wings end 50.66 3.83 |  Back in our timeline, he got a crater on the moon, bit far to glide.
+== wings 55.19
