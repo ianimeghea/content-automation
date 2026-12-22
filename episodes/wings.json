@@ -1,0 +1,27 @@
+{
+ "channel": "rr",
+ "music": {"bpm": 122, "chords": [[45, 52, 57], [43, 50, 55], [41, 48, 53], [40, 47, 52]], "drums": 1, "drop": 0},
+ "tempo": 1.1,
+ "lines": [
+  ["hook", "A thousand years before the Wright brothers, a man in Spain reportedly flew.", 0.3],
+  ["who", "Abbas ibn Firnas, a poet and inventor in Córdoba.", 0.2],
+  ["build", "The story goes, he built wings of wood and feathers.", 0.2],
+  ["jump", "He jumped off a hill. And glided!", 0.25],
+  ["crash", "Then he crashed. Hard. And hurt his back.", 0.3],
+  ["tail", "Hang on. Birds land on their tails. I forgot the tail!", 0.3, "firnas"],
+  ["wait", "Real gliders wouldn't carry people for nearly another thousand years.", 0.35],
+  ["reroll", "So let's reroll.", 0.5],
+  ["remember", "This time, he remembers the tail.", 0.2],
+  ["school", "By {nine hundred|900}, Córdoba has a gliding school on every hill.", 0.15],
+  ["mail", "Letters glide across Spain. Airmail, a thousand years early.", 0.15],
+  ["strait", "By {eleven hundred|1100}, merchants glide spices over the Strait of Gibraltar.", 0.2],
+  ["pilot", "Please return your tail feathers to the upright position.", 0.3, "pilot"],
+  ["airport", "Córdoba opens the world's first airport. Lost luggage follows within a week.", 0.2],
+  ["ohio", "And in {nineteen oh three|1903}, two brothers in Ohio stick to bicycles.", 0.35],
+  ["end", "Back in our timeline, he got a crater on the Moon. Bit far to glide.", 0.7]
+ ],
+ "cast": {
+  "firnas": {"ref": "gruff", "tempo": 1.05},
+  "pilot": {"ref": "officer", "tempo": 1.05}
+ }
+}
