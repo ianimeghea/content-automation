@@ -1,0 +1,125 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "tempo": 1.1,
+ "lines": [
+  [
+   "hook",
+   "Lady Liberty's sculptor pitched a torch lady to Egypt first.",
+   0.3
+  ],
+  [
+   "bart",
+   "Auguste Bartholdi loved Egypt's giant ancient statues.",
+   0.15
+  ],
+  [
+   "plan",
+   "So he designed a robed giant holding a light, for the new Suez Canal.",
+   0.2
+  ],
+  [
+   "pitch",
+   "A lighthouse! But a lady!",
+   0.3,
+   "bart"
+  ],
+  [
+   "no",
+   "Egypt's ruler reportedly said: too expensive.",
+   0.2
+  ],
+  [
+   "light",
+   "They built a plain lighthouse instead.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "yes",
+   "This time, Egypt says yes.",
+   0.2
+  ],
+  [
+   "rise",
+   "By {eighteen seventy-five|1875}, a copper giant towers over the canal.",
+   0.15
+  ],
+  [
+   "ships",
+   "Every ship to India sails right past her.",
+   0.15
+  ],
+  [
+   "postcard",
+   "She's on every postcard. The pyramids are jealous.",
+   0.3
+  ],
+  [
+   "gift",
+   "But France still wants to give America a gift.",
+   0.15
+  ],
+  [
+   "rooster",
+   "So New York gets a giant copper rooster.",
+   0.2
+  ],
+  [
+   "chicken",
+   "They gave us a chicken?",
+   0.3,
+   "yorker"
+  ],
+  [
+   "stuck",
+   "When a ship gets stuck in the canal, she holds the light for six days.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, a torch lady went to New York. Bartholdi reportedly insisted she was a different lady.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "bart": {
+   "ref": "eager",
+   "tempo": 1.05
+  },
+  "yorker": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
