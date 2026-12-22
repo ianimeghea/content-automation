@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 124,
+  "chords": [
+   [
+    47,
+    50,
+    54
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    42,
+    45,
+    49
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "In {sixteen eighteen|1618}, three men were thrown out of a castle window. All three lived.",
+   0.25
+  ],
+  [
+   "prague",
+   "This was Prague. Protestant nobles were furious with the emperor's officials.",
+   0.2
+  ],
+  [
+   "storm",
+   "So they stormed the castle to talk it over. Briefly.",
+   0.3
+  ],
+  [
+   "window",
+   "Out the window!",
+   0.35,
+   "noble"
+  ],
+  [
+   "out",
+   "Out went two officials. Then their secretary, for good measure.",
+   0.2
+  ],
+  [
+   "drop",
+   "It was a drop of about twenty metres.",
+   0.2
+  ],
+  [
+   "lived",
+   "And they all got up.",
+   0.3
+  ],
+  [
+   "angels",
+   "Catholics said angels caught them.",
+   0.15
+  ],
+  [
+   "dung",
+   "Protestants said they landed in a pile of manure.",
+   0.3
+  ],
+  [
+   "vienna",
+   "The secretary hurried to Vienna, to tell the emperor.",
+   0.15
+  ],
+  [
+   "report",
+   "Your Majesty, they threw me out of a window!",
+   0.3,
+   "sec"
+  ],
+  [
+   "noble",
+   "Later, he was made a noble.",
+   0.15
+  ],
+  [
+   "arise",
+   "Arise... Baron High Fall!",
+   0.3,
+   "emp"
+  ],
+  [
+   "really",
+   "Really. His title was {von Hoh-en-fall|von Hohenfall}. Of the High Fall.",
+   0.25
+  ],
+  [
+   "war",
+   "Oh, and it started a war that lasted thirty years.",
+   0.3
+  ],
+  [
+   "end",
+   "It's called the Second Defenestration of Prague. Yes. There was a first.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "noble": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "sec": {
+   "ref": "panic",
+   "tempo": 1.05
+  },
+  "emp": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ },
+ "channel": "hgw"
+}
