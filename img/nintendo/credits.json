@@ -10,15 +10,6 @@
  },
  {
   "n": 1,
-  "src": "File:NintendoCards.jpg",
-  "file": "File:NintendoCards.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:NintendoCards.jpg",
-  "author": "Nintendo",
-  "license": "Public domain",
-  "face": null
- },
- {
-  "n": 2,
   "src": "File:Nintendo former headquarter plate Kyoto.jpg",
   "file": "File:Nintendo former headquarter plate Kyoto.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_former_headquarter_plate_Kyoto.jpg",
@@ -27,7 +18,7 @@
   "face": null
  },
  {
-  "n": 3,
+  "n": 2,
   "src": "File:Nintendo Hanafuda.jpg",
   "file": "File:Nintendo Hanafuda.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg",
@@ -40,7 +31,7 @@
   ]
  },
  {
-  "n": 4,
+  "n": 3,
   "src": "Waseda University Okuma Auditorium",
   "file": "File:Waseda University - Okuma Auditorium -.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Waseda_University_-_Okuma_Auditorium_-.JPG",
@@ -53,7 +44,20 @@
   ]
  },
  {
-  "n": 7,
+  "n": 5,
+  "src": "File:Walt Disney NYWTS.jpg",
+  "file": "File:Walt Disney NYWTS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_NYWTS.jpg",
+  "author": "New York World-Telegram and the Sun staff photographer: Fisher, Alan, photographer.",
+  "license": "Public domain",
+  "face": [
+   0.403,
+   0.323,
+   0.263
+  ]
+ },
+ {
+  "n": 6,
   "src": "Osaka Securities Exchange building",
   "file": "File:Osaka Securities Exchange Building.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Osaka_Securities_Exchange_Building.jpg",
@@ -62,7 +66,7 @@
   "face": null
  },
  {
-  "n": 8,
+  "n": 7,
   "src": "File:Nintendo Hanafuda.jpg",
   "file": "File:Nintendo Hanafuda.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg",
@@ -75,16 +79,20 @@
   ]
  },
  {
-  "n": 9,
-  "src": "instant rice package Japan",
-  "file": "File:Sake Yaki Don - Ishikai AUD9.50 (2369841315).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sake_Yaki_Don_-_Ishikai_AUD9.50_(2369841315).jpg",
-  "author": "Alpha from Melbourne, Australia",
-  "license": "CC BY-SA 2.0",
-  "face": null
+  "n": 8,
+  "src": "instant rice pack",
+  "file": "File:Einmannpackung Typ1 Inhaltsübersicht.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Einmannpackung_Typ1_Inhalts%C3%BCbersicht.jpg",
+  "author": "Medvedev",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.325,
+   0.55,
+   0.173
+  ]
  },
  {
-  "n": 10,
+  "n": 9,
   "src": "File:Kyoto - taxi.jpg",
   "file": "File:Kyoto - taxi.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kyoto_-_taxi.jpg",
@@ -93,7 +101,7 @@
   "face": null
  },
  {
-  "n": 11,
+  "n": 10,
   "src": "File:Nintendo 1889.jpg",
   "file": "File:Nintendo 1889.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_1889.jpg",
@@ -102,7 +110,16 @@
   "face": null
  },
  {
-  "n": 16,
+  "n": 11,
+  "src": "reacher grabber tool",
+  "file": "File:36 inch reach extender.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:36_inch_reach_extender.jpg",
+  "author": "Shmuser",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 15,
   "src": "File:Nintendo Ultra Machine DX.jpg",
   "file": "File:Nintendo Ultra Machine DX.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Ultra_Machine_DX.jpg",
@@ -111,13 +128,26 @@
   "face": null
  },
  {
-  "n": 17,
+  "n": 16,
   "src": "File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg",
   "file": "File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg",
   "author": "Evan-Amos",
   "license": "Public domain",
   "face": null
+ },
+ {
+  "n": 17,
+  "src": "File:Game-and-watch-ball.jpg",
+  "file": "File:Game-and-watch-ball.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Game-and-watch-ball.jpg",
+  "author": "masatsu",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.175,
+   0.464,
+   0.142
+  ]
  },
  {
   "n": 18,
@@ -153,6 +183,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg",
   "author": "Evan-Amos",
   "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 22,
+  "src": "File:Nintendo Headquarters - panoramio.jpg",
+  "file": "File:Nintendo Headquarters - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_-_panoramio.jpg",
+  "author": "DVMG",
+  "license": "CC BY 3.0",
   "face": null
  },
  {

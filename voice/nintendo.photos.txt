@@ -1,21 +1,14 @@
-0 File:Nintendo 1889.jpg | Public domain | Haiko Honten Co., Ltd. License | face None
-1 File:NintendoCards.jpg | Public domain | Nintendo | face None
-2 File:Nintendo former headquarter plate Kyoto.jpg | CC BY 2.5 | unknown | face None
-3 File:Nintendo Hanafuda.jpg | CC BY 2.0 | fuzzcat | face [0.75, 0.67, 0.073]
-4 File:Waseda University - Okuma Auditorium -.JPG | CC BY-SA 3.0 | XIIIfromTOKYO | face [0.632, 0.795, 0.088]
-7 File:Osaka Securities Exchange Building.jpg | CC0 | Sakai Yayoi | face None
-8 File:Nintendo Hanafuda.jpg | CC BY 2.0 | fuzzcat | face [0.75, 0.67, 0.073]
-9 File:Sake Yaki Don - Ishikai AUD9.50 (2369841315).jpg | CC BY-SA 2.0 | Alpha from Melbourne, Australia | face None
-10 File:Kyoto - taxi.jpg | CC BY-SA 4.0 | Raf24~commonswiki | face None
-11 File:Nintendo 1889.jpg | Public domain | Haiko Honten Co., Ltd. License | face None
-16 File:Nintendo Ultra Machine DX.jpg | CC BY-SA 4.0 | Taidowo | face None
-17 File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg | Public domain | Evan-Amos | face None
-18 File:Nintendo-Famicom-Console-Set-FL.jpg | Public domain | Evan-Amos | face None
-19 File:NES-Console-Set.jpg | Public domain | Evan-Amos | face None
-20 File:NintendoCards.jpg | Public domain | Nintendo | face None
-21 File:Game-Boy-FL.jpg | Public domain | Evan-Amos | face None
-23 File:Nintendo Hanafuda.jpg | CC BY 2.0 | fuzzcat | face [0.75, 0.67, 0.073]
-NO USABLE PHOTO for:
-shot 5 (File:Walt Disney 1946.JPG): File:Walt Disney 1946.JPG: too small
-shot 12 (Nintendo Ultra Hand): 
-shot 22 (File:Gameboy in hand.jpg): File:Gameboy in hand.jpg: too small
+1 File:Nintendo former headquarter plate Kyoto.jpg | CC BY 2.5 | unknown | face None
+2 File:Nintendo Hanafuda.jpg | CC BY 2.0 | fuzzcat | face [0.75, 0.67, 0.073]
+3 File:Waseda University - Okuma Auditorium -.JPG | CC BY-SA 3.0 | XIIIfromTOKYO | face [0.632, 0.795, 0.088]
+5 File:Walt Disney NYWTS.jpg | Public domain | New York World-Telegram and the Sun staff photographer: Fisher, Alan, photographer. | face [0.403, 0.323, 0.263]
+6 File:Osaka Securities Exchange Building.jpg | CC0 | Sakai Yayoi | face None
+7 File:Nintendo Hanafuda.jpg | CC BY 2.0 | fuzzcat | face [0.75, 0.67, 0.073]
+8 File:Einmannpackung Typ1 Inhaltsübersicht.jpg | CC BY-SA 3.0 | Medvedev | face [0.325, 0.55, 0.173]
+9 File:Kyoto - taxi.jpg | CC BY-SA 4.0 | Raf24~commonswiki | face None
+10 File:Nintendo 1889.jpg | Public domain | Haiko Honten Co., Ltd. License | face None
+11 File:36 inch reach extender.jpg | CC BY-SA 4.0 | Shmuser | face None
+15 File:Nintendo Ultra Machine DX.jpg | CC BY-SA 4.0 | Taidowo | face None
+16 File:Nintendo-Color-TV-Game-Blockbreaker-FL.jpg | Public domain | Evan-Amos | face None
+17 File:Game-and-watch-ball.jpg | CC BY-SA 2.0 | masatsu | face [0.175, 0.464, 0.142]
+22 File:Nintendo Headquarters - panoramio.jpg | CC BY 3.0 | DVMG | face None
