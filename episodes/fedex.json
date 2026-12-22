@@ -1,0 +1,249 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "broke",
+   "won"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "FedEx was saved by a weekend of blackjack in Las Vegas.",
+   0.2
+  ],
+  [
+   "idea",
+   "Fred Smith, a former Marine, wanted to fly packages overnight, across America.",
+   0.15
+  ],
+  [
+   "yale",
+   "He'd first sketched the idea in a college paper at Yale. Reportedly, it got a C.",
+   0.2
+  ],
+  [
+   "hub",
+   "The plan: fly everything to one hub in Memphis at night, sort it, and fly it back out.",
+   0.15
+  ],
+  [
+   "start",
+   "In {nineteen seventy-three|1973}, FedEx took off. Fourteen small jets.",
+   0.15
+  ],
+  [
+   "family",
+   "Smith had already poured millions of his family's money into it.",
+   0.15
+  ],
+  [
+   "burn",
+   "It burned money. Fuel prices soared. Lenders said no.",
+   0.2
+  ],
+  [
+   "broke",
+   "By one account, the company was down to its last five thousand dollars.",
+   0.15
+  ],
+  [
+   "fuel",
+   "With a fuel bill due on Monday.",
+   0.25
+  ],
+  [
+   "pilots",
+   "Some pilots reportedly paid for fuel out of their own pockets.",
+   0.2
+  ],
+  [
+   "vegas",
+   "So Smith took the five thousand to Las Vegas. And played blackjack.",
+   0.3
+  ],
+  [
+   "won",
+   "By Monday, he had turned it into thirty-two thousand.",
+   0.2
+  ],
+  [
+   "fly",
+   "Enough to pay the fuel bill. The planes kept flying.",
+   0.15
+  ],
+  [
+   "omen",
+   "Smith later said the winnings weren't decisive. But they were an omen.",
+   0.15
+  ],
+  [
+   "raise",
+   "Soon he raised millions more from investors.",
+   0.1
+  ],
+  [
+   "profit",
+   "By {nineteen seventy-six|1976}, FedEx made its first profit.",
+   0.2
+  ],
+  [
+   "today",
+   "Today it flies to over two hundred countries and territories.",
+   0.2
+  ],
+  [
+   "end",
+   "Five thousand dollars, one blackjack table, and a global empire.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "BLACKJACK",
+   "q": "blackjack table casino cards",
+   "kick": "HOW FEDEX SURVIVED",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "big": "LAS VEGAS",
+   "q": "Las Vegas Strip 1970s",
+   "w": "Las"
+  },
+  {
+   "at": "idea",
+   "big": "FRED SMITH",
+   "q": "Frederick W. Smith",
+   "sub": "Founder"
+  },
+  {
+   "at": "idea",
+   "big": "OVERNIGHT",
+   "q": "FedEx Falcon 20 jet",
+   "w": "overnight"
+  },
+  {
+   "at": "yale",
+   "big": "YALE",
+   "q": "Yale University Old Campus",
+   "sub": "Reportedly: a C",
+   "hit": true
+  },
+  {
+   "at": "hub",
+   "big": "MEMPHIS",
+   "q": "Memphis International Airport",
+   "sub": "The hub"
+  },
+  {
+   "at": "hub",
+   "big": "SORT. FLY BACK.",
+   "q": "FedEx Memphis hub sorting",
+   "w": "sort"
+  },
+  {
+   "at": "start",
+   "big": "14 JETS",
+   "q": "Federal Express Dassault Falcon 20",
+   "sub": "1973",
+   "count": true
+  },
+  {
+   "at": "family",
+   "big": "FAMILY MONEY",
+   "q": "Memphis skyline"
+  },
+  {
+   "at": "burn",
+   "big": "BURNING CASH",
+   "q": "jet fuel truck airport"
+  },
+  {
+   "at": "burn",
+   "big": "\"NO.\"",
+   "q": "bank building 1970s",
+   "w": "Lenders"
+  },
+  {
+   "at": "broke",
+   "big": "$5,000",
+   "kick": "LAST",
+   "count": true,
+   "hit": true,
+   "q": "United States one hundred dollar bill"
+  },
+  {
+   "at": "fuel",
+   "big": "FUEL BILL",
+   "sub": "Due Monday",
+   "q": "aircraft refueling truck airport"
+  },
+  {
+   "at": "pilots",
+   "big": "OWN POCKETS",
+   "q": "Boeing 727 cockpit"
+  },
+  {
+   "at": "vegas",
+   "big": "ALL IN",
+   "q": "Las Vegas casino sign night",
+   "hit": true
+  },
+  {
+   "at": "vegas",
+   "big": "BLACKJACK",
+   "q": "blackjack cards hand",
+   "w": "blackjack"
+  },
+  {
+   "at": "won",
+   "big": "$32,000",
+   "q": "casino chips stack",
+   "kick": "BY MONDAY",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "fly",
+   "big": "STILL FLYING",
+   "q": "FedEx Boeing 727",
+   "sub": "Fuel paid"
+  },
+  {
+   "at": "omen",
+   "big": "\"AN OMEN\"",
+   "q": "Frederick W. Smith",
+   "sub": "Fred Smith"
+  },
+  {
+   "at": "raise",
+   "big": "MILLIONS",
+   "q": "FedEx Express aircraft"
+  },
+  {
+   "at": "profit",
+   "big": "PROFIT",
+   "q": "FedEx truck",
+   "sub": "1976"
+  },
+  {
+   "at": "today",
+   "big": "200+",
+   "q": "FedEx Boeing 777 cargo",
+   "kick": "COUNTRIES & TERRITORIES",
+   "count": true
+  },
+  {
+   "at": "end",
+   "big": "$5,000",
+   "q": "FedEx McDonnell Douglas MD-11",
+   "kick": "WHERE IT STARTED",
+   "hit": true
+  }
+ ],
+ "ready": 1
+}

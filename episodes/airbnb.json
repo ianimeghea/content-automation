@@ -1,0 +1,262 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "debt",
+   "made"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Airbnb was saved by selling breakfast cereal for forty dollars a box.",
+   0.2
+  ],
+  [
+   "rent",
+   "In {two thousand seven|2007}, Brian Chesky and Joe Gebbia couldn't pay their rent in San Francisco.",
+   0.15
+  ],
+  [
+   "hotels",
+   "A big design conference had filled the city's hotels.",
+   0.15
+  ],
+  [
+   "beds",
+   "So they blew up three air mattresses, and rented them out. Breakfast included.",
+   0.15
+  ],
+  [
+   "guests",
+   "Their first three guests paid about eighty dollars each.",
+   0.15
+  ],
+  [
+   "name",
+   "Air bed and breakfast.",
+   0.25
+  ],
+  [
+   "nathan",
+   "A third co-founder, Nathan Blecharczyk, built the website.",
+   0.15
+  ],
+  [
+   "meh",
+   "Investors weren't impressed. Strangers, sleeping in your home?",
+   0.2
+  ],
+  [
+   "again",
+   "They were turned down again, and again.",
+   0.2
+  ],
+  [
+   "debt",
+   "By {two thousand eight|2008}, they were broke, and deep in credit card debt.",
+   0.2
+  ],
+  [
+   "cereal",
+   "So with the election coming, they made cereal.",
+   0.15
+  ],
+  [
+   "boxes",
+   "Obama O's. And Cap'n McCain's.",
+   0.15
+  ],
+  [
+   "price",
+   "Sold as collector's editions. Forty dollars a box.",
+   0.2
+  ],
+  [
+   "made",
+   "It brought in around thirty thousand dollars.",
+   0.15
+  ],
+  [
+   "graham",
+   "Then they showed a box to Paul Graham, at Y Combinator.",
+   0.15
+  ],
+  [
+   "grit",
+   "The story goes, he figured founders who could sell that, could survive anything.",
+   0.2
+  ],
+  [
+   "in",
+   "He let them in, with twenty thousand dollars.",
+   0.2
+  ],
+  [
+   "spread",
+   "Then it spread. Spare rooms, then whole apartments, then even castles.",
+   0.2
+  ],
+  [
+   "ipo",
+   "Twelve years later, Airbnb went public. Worth over a hundred billion dollars on day one.",
+   0.25
+  ],
+  [
+   "end",
+   "Three air beds. A box of cereal. A hundred billion dollars.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "$40 A BOX",
+   "kick": "HOW AIRBNB SURVIVED",
+   "hit": true,
+   "q": "Breakfast cereal"
+  },
+  {
+   "at": "rent",
+   "big": "RENT DUE",
+   "q": "San Francisco apartments Victorian",
+   "sub": "San Francisco · 2007"
+  },
+  {
+   "at": "rent",
+   "big": "BRIAN CHESKY",
+   "q": "Brian Chesky",
+   "w": "Chesky",
+   "sub": "Co-founder"
+  },
+  {
+   "at": "rent",
+   "big": "JOE GEBBIA",
+   "w": "Gebbia",
+   "sub": "Co-founder",
+   "same": true
+  },
+  {
+   "at": "hotels",
+   "big": "SOLD OUT",
+   "q": "Union Square, San Francisco"
+  },
+  {
+   "at": "beds",
+   "big": "3 AIR BEDS",
+   "q": "air mattress",
+   "count": true,
+   "fit": "contain"
+  },
+  {
+   "at": "guests",
+   "big": "$80",
+   "kick": "FIRST GUESTS",
+   "count": true,
+   "q": "guest bedroom air mattress"
+  },
+  {
+   "at": "name",
+   "big": "AIR BED & BREAKFAST",
+   "hit": true,
+   "q": "Pancake"
+  },
+  {
+   "at": "nathan",
+   "big": "NATHAN",
+   "sub": "Co-founder · the website",
+   "q": "Nathan Blecharczyk"
+  },
+  {
+   "at": "meh",
+   "big": "STRANGERS?",
+   "q": "spare bedroom bed"
+  },
+  {
+   "at": "again",
+   "big": "REJECTED",
+   "q": "Sand Hill Road Menlo Park",
+   "hit": true
+  },
+  {
+   "at": "debt",
+   "big": "BROKE",
+   "q": "credit cards",
+   "sub": "2008",
+   "hit": true
+  },
+  {
+   "at": "cereal",
+   "big": "ELECTION 2008",
+   "q": "2008 United States presidential election"
+  },
+  {
+   "at": "boxes",
+   "big": "OBAMA O'S",
+   "fit": "contain",
+   "q": "Cereal box"
+  },
+  {
+   "at": "boxes",
+   "big": "CAP'N McCAIN'S",
+   "w": "McCain",
+   "fit": "contain",
+   "same": true
+  },
+  {
+   "at": "price",
+   "big": "$40",
+   "kick": "COLLECTOR'S EDITION",
+   "count": true,
+   "same": true
+  },
+  {
+   "at": "made",
+   "big": "$30,000",
+   "kick": "AROUND",
+   "count": true,
+   "hit": true,
+   "q": "United States one-dollar bill"
+  },
+  {
+   "at": "graham",
+   "big": "PAUL GRAHAM",
+   "sub": "Y Combinator",
+   "q": "Paul Graham (programmer)"
+  },
+  {
+   "at": "grit",
+   "big": "GRIT",
+   "q": "Paul Graham (programmer)"
+  },
+  {
+   "at": "in",
+   "big": "YOU'RE IN",
+   "sub": "$20,000",
+   "q": "Y Combinator"
+  },
+  {
+   "at": "spread",
+   "big": "EVEN CASTLES",
+   "q": "castle Scotland"
+  },
+  {
+   "at": "ipo",
+   "big": "$100 BILLION+",
+   "kick": "DAY ONE",
+   "count": true,
+   "hit": true,
+   "q": "Airbnb"
+  },
+  {
+   "at": "end",
+   "big": "$100 BILLION",
+   "kick": "3 AIR BEDS. 1 CEREAL.",
+   "hit": true,
+   "same": true
+  }
+ ],
+ "ready": 4
+}

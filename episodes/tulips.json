@@ -1,0 +1,230 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "crash",
+   "twist"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {sixteen thirty-seven|1637}, a single tulip bulb could cost as much as a house.",
+   0.2
+  ],
+  [
+   "arrive",
+   "Tulips had reached the Netherlands from the Ottoman Empire. And the Dutch were obsessed.",
+   0.15
+  ],
+  [
+   "flames",
+   "The rarest had flames on their petals. Caused, we now know, by a virus.",
+   0.2
+  ],
+  [
+   "week",
+   "A tulip only blooms for a week or two. So people traded the bulbs.",
+   0.15
+  ],
+  [
+   "semper",
+   "The star was the Semper Augustus. Red and white.",
+   0.1
+  ],
+  [
+   "price",
+   "Its asking price reportedly hit ten thousand guilders.",
+   0.15
+  ],
+  [
+   "house",
+   "Enough for a grand house on an Amsterdam canal.",
+   0.2
+  ],
+  [
+   "taverns",
+   "Traders bought bulbs still underground, with contracts signed in taverns.",
+   0.15
+  ],
+  [
+   "flip",
+   "Contracts changed hands again and again. Prices kept climbing.",
+   0.2
+  ],
+  [
+   "crash",
+   "Then, in February {sixteen thirty-seven|1637}, at an auction in Haarlem, nobody bid.",
+   0.25
+  ],
+  [
+   "froze",
+   "Within days, the market froze. Buyers refused to pay.",
+   0.2
+  ],
+  [
+   "settle",
+   "Many deals were later settled for a tiny fraction of the price.",
+   0.2
+  ],
+  [
+   "legend",
+   "For centuries, it was told as history's first great bubble. A whole nation ruined by flowers.",
+   0.2
+  ],
+  [
+   "twist",
+   "But historians who dug through the archives found a twist.",
+   0.15
+  ],
+  [
+   "few",
+   "Only a few dozen people ever paid the crazy prices.",
+   0.15
+  ],
+  [
+   "rich",
+   "Most were rich merchants. Very few were ruined.",
+   0.2
+  ],
+  [
+   "today",
+   "Today, the Netherlands still grows billions of tulip bulbs a year.",
+   0.25
+  ],
+  [
+   "end",
+   "The bubble was real. The legend was bigger.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "= A HOUSE",
+   "q": "Tulip mania",
+   "kick": "ONE TULIP BULB",
+   "hit": true
+  },
+  {
+   "at": "arrive",
+   "big": "THE DUTCH",
+   "q": "Dutch Golden Age painting merchants"
+  },
+  {
+   "at": "arrive",
+   "big": "OBSESSED",
+   "w": "obsessed",
+   "q": "Tulip"
+  },
+  {
+   "at": "flames",
+   "big": "FLAMES",
+   "q": "broken tulip striped"
+  },
+  {
+   "at": "flames",
+   "big": "A VIRUS",
+   "q": "tulip breaking virus",
+   "w": "virus",
+   "same": true
+  },
+  {
+   "at": "week",
+   "big": "THE BULBS",
+   "q": "tulip bulbs"
+  },
+  {
+   "at": "semper",
+   "big": "SEMPER AUGUSTUS",
+   "q": "Tulip mania",
+   "sub": "The star",
+   "hit": true
+  },
+  {
+   "at": "price",
+   "big": "10,000",
+   "q": "Dutch guilder coin 17th century",
+   "kick": "GUILDERS",
+   "count": true
+  },
+  {
+   "at": "house",
+   "big": "A CANAL HOUSE",
+   "q": "Herengracht canal houses Amsterdam",
+   "sub": "Amsterdam",
+   "hit": true
+  },
+  {
+   "at": "taverns",
+   "big": "TAVERN DEALS",
+   "q": "Jan Steen"
+  },
+  {
+   "at": "flip",
+   "big": "AGAIN & AGAIN",
+   "same": true
+  },
+  {
+   "at": "crash",
+   "big": "HAARLEM",
+   "sub": "February 1637",
+   "q": "Grote Markt, Haarlem"
+  },
+  {
+   "at": "crash",
+   "big": "NOBODY BID",
+   "q": "Frans Hals portrait merchant",
+   "w": "nobody",
+   "hit": true
+  },
+  {
+   "at": "froze",
+   "big": "FROZEN",
+   "same": true
+  },
+  {
+   "at": "settle",
+   "big": "A FRACTION",
+   "same": true
+  },
+  {
+   "at": "legend",
+   "big": "RUINED?",
+   "same": true
+  },
+  {
+   "at": "twist",
+   "big": "THE TWIST",
+   "q": "old archive documents",
+   "hit": true
+  },
+  {
+   "at": "few",
+   "big": "A FEW DOZEN",
+   "sub": "paid the crazy prices",
+   "q": "Dutch Golden Age"
+  },
+  {
+   "at": "rich",
+   "big": "RICH MERCHANTS",
+   "q": "Syndics of the Drapers' Guild"
+  },
+  {
+   "at": "today",
+   "big": "BILLIONS",
+   "sub": "of bulbs a year",
+   "q": "Keukenhof"
+  },
+  {
+   "at": "end",
+   "big": "THE LEGEND",
+   "q": "Tulip mania",
+   "kick": "BIGGER THAN THE BUBBLE",
+   "hit": true
+  }
+ ],
+ "ready": 7
+}

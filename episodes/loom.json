@@ -1,0 +1,214 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "impossible",
+   "first"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Toyota started out making weaving looms.",
+   0.2
+  ],
+  [
+   "sakichi",
+   "Sakichi Toyoda grew up poor in rural Japan, watching his mother weave by hand.",
+   0.15
+  ],
+  [
+   "life",
+   "He spent his life building better looms.",
+   0.15
+  ],
+  [
+   "king",
+   "He got his first patent in his twenties, and became known as Japan's king of inventors.",
+   0.15
+  ],
+  [
+   "typeg",
+   "In {nineteen twenty-four|1924}, he finished his masterpiece. The Type G.",
+   0.15
+  ],
+  [
+   "shuttle",
+   "It changed shuttles without stopping. And stopped by itself when a thread broke.",
+   0.2
+  ],
+  [
+   "platt",
+   "Britain's Platt Brothers, giants of looms, wanted it.",
+   0.15
+  ],
+  [
+   "deal",
+   "In {nineteen twenty-nine|1929}, they paid a hundred thousand pounds for the rights.",
+   0.2
+  ],
+  [
+   "son",
+   "That money helped his son, Kiichiro, chase a different dream. Cars.",
+   0.2
+  ],
+  [
+   "impossible",
+   "Japan barely made any cars. American giants ruled its roads.",
+   0.2
+  ],
+  [
+   "division",
+   "In {nineteen thirty-three|1933}, Kiichiro opened a car division inside the loom company.",
+   0.15
+  ],
+  [
+   "first",
+   "Two years later, his first prototype rolled out.",
+   0.15
+  ],
+  [
+   "name",
+   "In {nineteen thirty-seven|1937}, Toyota Motor was born. Toyoda became Toyota.",
+   0.2
+  ],
+  [
+   "idea",
+   "And the loom's idea, stop the moment something goes wrong, became the core of how Toyota builds cars.",
+   0.2
+  ],
+  [
+   "top",
+   "Decades later, it became the world's biggest car maker by sales.",
+   0.25
+  ],
+  [
+   "end",
+   "A loom paid for the cars. The cars took over the world.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "LOOMS",
+   "kick": "TOYOTA STARTED WITH",
+   "hit": true,
+   "q": "Toyota Industries"
+  },
+  {
+   "at": "sakichi",
+   "big": "SAKICHI TOYODA",
+   "q": "Sakichi Toyoda",
+   "sub": "Inventor"
+  },
+  {
+   "at": "sakichi",
+   "big": "BY HAND",
+   "w": "weave",
+   "q": "Loom"
+  },
+  {
+   "at": "life",
+   "big": "BETTER LOOMS",
+   "same": true
+  },
+  {
+   "at": "king",
+   "big": "KING OF INVENTORS",
+   "q": "Sakichi Toyoda"
+  },
+  {
+   "at": "typeg",
+   "big": "TYPE G",
+   "sub": "1924",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "shuttle",
+   "big": "NON-STOP",
+   "q": "Shuttle (weaving)"
+  },
+  {
+   "at": "shuttle",
+   "big": "AUTO-STOP",
+   "w": "stopped",
+   "q": "Power loom"
+  },
+  {
+   "at": "platt",
+   "big": "PLATT BROTHERS",
+   "q": "Platt Brothers",
+   "sub": "Oldham, England"
+  },
+  {
+   "at": "deal",
+   "big": "£100,000",
+   "q": "Toyoda Type G loom museum",
+   "kick": "FOR THE RIGHTS",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "son",
+   "big": "KIICHIRO",
+   "q": "Kiichiro Toyoda",
+   "sub": "The son"
+  },
+  {
+   "at": "son",
+   "big": "CARS",
+   "q": "Toyota AA",
+   "w": "Cars",
+   "hit": true
+  },
+  {
+   "at": "impossible",
+   "big": "IMPOSSIBLE?",
+   "q": "Ford Model A 1930s",
+   "sub": "American cars ruled"
+  },
+  {
+   "at": "division",
+   "big": "CAR DIVISION",
+   "sub": "1933",
+   "q": "Toyota"
+  },
+  {
+   "at": "first",
+   "big": "PROTOTYPE",
+   "sub": "1935",
+   "q": "Toyota AA"
+  },
+  {
+   "at": "name",
+   "big": "TOYOTA",
+   "q": "Toyota AA",
+   "sub": "1937",
+   "hit": true
+  },
+  {
+   "at": "idea",
+   "big": "STOP. FIX.",
+   "sub": "Jidoka",
+   "q": "Toyota Production System"
+  },
+  {
+   "at": "top",
+   "big": "No. 1",
+   "q": "Toyota Corolla",
+   "kick": "BY SALES"
+  },
+  {
+   "at": "end",
+   "big": "THE WORLD",
+   "q": "Toyota headquarters Toyota City",
+   "kick": "FROM A LOOM TO",
+   "hit": true
+  }
+ ],
+ "ready": 10
+}

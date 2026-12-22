@@ -1,0 +1,257 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "phones",
+   "back"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen seventy-five|1975}, Kodak invented the digital camera. Then it went bankrupt.",
+   0.2
+  ],
+  [
+   "film",
+   "Kodak was film. Yellow boxes, in homes all over the world.",
+   0.15
+  ],
+  [
+   "moment",
+   "People even called a special moment a Kodak moment.",
+   0.15
+  ],
+  [
+   "money",
+   "It made money on every roll you bought, and every print you made.",
+   0.15
+  ],
+  [
+   "sasson",
+   "Then a young Kodak engineer, Steve Sasson, built something strange.",
+   0.1
+  ],
+  [
+   "nofilm",
+   "A camera with no film. It weighed eight pounds.",
+   0.15
+  ],
+  [
+   "pixels",
+   "Each photo was a hundred by a hundred pixels.",
+   0.1
+  ],
+  [
+   "tape",
+   "And it took twenty-three seconds to save one, to a cassette tape.",
+   0.2
+  ],
+  [
+   "cute",
+   "Sasson says the reaction was roughly: that's cute, but don't tell anyone about it.",
+   0.25
+  ],
+  [
+   "patent",
+   "Kodak got a patent. But film was where the money was.",
+   0.15
+  ],
+  [
+   "peak",
+   "By the late eighties, Kodak had over a hundred and forty thousand employees.",
+   0.2
+  ],
+  [
+   "rivals",
+   "Meanwhile, rivals like Sony and Canon went all in on digital.",
+   0.15
+  ],
+  [
+   "phones",
+   "Then digital cameras took over. Then phones.",
+   0.15
+  ],
+  [
+   "collapse",
+   "Film sales collapsed.",
+   0.25
+  ],
+  [
+   "bankrupt",
+   "In {twenty twelve|2012}, Kodak filed for bankruptcy.",
+   0.2
+  ],
+  [
+   "patents",
+   "To survive, it sold its digital imaging patents, for over five hundred million dollars.",
+   0.15
+  ],
+  [
+   "back",
+   "It came back, much smaller.",
+   0.15
+  ],
+  [
+   "pocket",
+   "And the digital camera it shelved? It's now in almost every pocket on Earth.",
+   0.2
+  ],
+  [
+   "end",
+   "Kodak invented the future. Then put it in a drawer.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "INVENTED",
+   "q": "Steven Sasson",
+   "kick": "KODAK · 1975",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "big": "BANKRUPT",
+   "q": "Kodak Tower",
+   "w": "bankrupt",
+   "hit": true
+  },
+  {
+   "at": "film",
+   "big": "FILM",
+   "q": "Kodak film box",
+   "fit": "contain"
+  },
+  {
+   "at": "film",
+   "big": "EVERY HOME",
+   "q": "Kodak Brownie camera",
+   "w": "homes",
+   "fit": "contain"
+  },
+  {
+   "at": "moment",
+   "big": "KODAK MOMENT",
+   "q": "Kodak Instamatic"
+  },
+  {
+   "at": "money",
+   "big": "EVERY ROLL",
+   "q": "Kodak film roll 35mm",
+   "fit": "contain"
+  },
+  {
+   "at": "sasson",
+   "big": "STEVE SASSON",
+   "q": "Steven Sasson",
+   "sub": "Kodak engineer"
+  },
+  {
+   "at": "nofilm",
+   "big": "NO FILM",
+   "q": "first digital camera Kodak prototype",
+   "fit": "contain"
+  },
+  {
+   "at": "nofilm",
+   "big": "8 POUNDS",
+   "q": "first digital camera 1975",
+   "w": "weighed",
+   "same": true,
+   "count": true
+  },
+  {
+   "at": "pixels",
+   "big": "100 × 100",
+   "sub": "0.01 megapixels",
+   "same": true
+  },
+  {
+   "at": "tape",
+   "big": "23 SECONDS",
+   "sub": "per photo",
+   "count": true,
+   "q": "Compact Cassette"
+  },
+  {
+   "at": "cute",
+   "big": "\"THAT'S CUTE\"",
+   "sub": "Don't tell anyone",
+   "hit": true,
+   "q": "Eastman Business Park"
+  },
+  {
+   "at": "patent",
+   "big": "PATENT",
+   "q": "Kodak building Rochester",
+   "sub": "1978"
+  },
+  {
+   "at": "peak",
+   "big": "140,000+",
+   "kick": "EMPLOYEES",
+   "count": true,
+   "same": true
+  },
+  {
+   "at": "rivals",
+   "big": "SONY & CANON",
+   "q": "Sony Mavica digital camera",
+   "fit": "contain"
+  },
+  {
+   "at": "phones",
+   "big": "DIGITAL",
+   "q": "digital camera compact"
+  },
+  {
+   "at": "phones",
+   "big": "PHONES",
+   "q": "smartphone camera",
+   "w": "phones"
+  },
+  {
+   "at": "collapse",
+   "big": "COLLAPSE",
+   "q": "Kodak film expired boxes",
+   "hit": true
+  },
+  {
+   "at": "bankrupt",
+   "big": "BANKRUPT",
+   "q": "Kodak Tower",
+   "sub": "January 2012",
+   "hit": true
+  },
+  {
+   "at": "patents",
+   "big": "$500 MILLION+",
+   "kick": "PATENTS SOLD",
+   "count": true,
+   "img": "File:Kodak Tower Morrie Silver Way.JPG"
+  },
+  {
+   "at": "back",
+   "big": "STILL ALIVE",
+   "sub": "Smaller",
+   "q": "Kodak Professional film"
+  },
+  {
+   "at": "pocket",
+   "big": "EVERY POCKET",
+   "q": "taking photo with smartphone"
+  },
+  {
+   "at": "end",
+   "big": "THE FUTURE",
+   "q": "Steven Sasson",
+   "kick": "PUT IN A DRAWER",
+   "hit": true
+  }
+ ],
+ "ready": 2
+}

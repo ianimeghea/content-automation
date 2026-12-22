@@ -1,0 +1,263 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "insult",
+   "build"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Lamborghini exists because of a fight over a clutch.",
+   0.2
+  ],
+  [
+   "air",
+   "During the war, Ferruccio was a mechanic in the Italian air force.",
+   0.15
+  ],
+  [
+   "tractors",
+   "After the war, Ferruccio Lamborghini got rich building tractors.",
+   0.15
+  ],
+  [
+   "surplus",
+   "Back home, he turned leftover military vehicles into tractors.",
+   0.15
+  ],
+  [
+   "cars",
+   "He loved fast cars. He owned Ferraris.",
+   0.15
+  ],
+  [
+   "clutch",
+   "But his Ferrari's clutch kept failing.",
+   0.15
+  ],
+  [
+   "apart",
+   "When he took it apart, he found a clutch much like the ones in his tractors.",
+   0.15
+  ],
+  [
+   "price",
+   "Only Ferrari charged far more for it.",
+   0.2
+  ],
+  [
+   "enzo",
+   "So he went to complain to Enzo Ferrari himself.",
+   0.15
+  ],
+  [
+   "insult",
+   "The story goes, Enzo told him to stick to tractors.",
+   0.3
+  ],
+  [
+   "build",
+   "So in {nineteen sixty-three|1963}, Lamborghini started his own car company. Near Ferrari.",
+   0.15
+  ],
+  [
+   "first",
+   "His first car arrived the next year.",
+   0.15
+  ],
+  [
+   "v12",
+   "A V twelve, built to beat Ferrari at its own game.",
+   0.2
+  ],
+  [
+   "miura",
+   "Then, in {nineteen sixty-six|1966}, the Miura. Engine in the middle. Jaw on the floor.",
+   0.2
+  ],
+  [
+   "super",
+   "Many call it the first supercar.",
+   0.2
+  ],
+  [
+   "bull",
+   "The logo, a bull. Ferruccio was a Taurus.",
+   0.2
+  ],
+  [
+   "names",
+   "And many of his cars are named after famous fighting bulls.",
+   0.2
+  ],
+  [
+   "sold",
+   "Hard times came, and in the {seventies|1970s} he sold the company.",
+   0.15
+  ],
+  [
+   "wine",
+   "He retired to a farm in Umbria, and made wine.",
+   0.2
+  ],
+  [
+   "rivals",
+   "Lamborghini and Ferrari have been rivals ever since.",
+   0.2
+  ],
+  [
+   "end",
+   "Ferrari told him to stick to tractors. He built a legend instead.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "A CLUTCH",
+   "q": "Lamborghini Miura",
+   "kick": "LAMBORGHINI STARTED WITH",
+   "hit": true
+  },
+  {
+   "at": "air",
+   "big": "MECHANIC",
+   "sub": "Italian air force",
+   "q": "Ferruccio Lamborghini"
+  },
+  {
+   "at": "tractors",
+   "big": "TRACTORS",
+   "sub": "Lamborghini Trattori",
+   "q": "Lamborghini Trattori"
+  },
+  {
+   "at": "tractors",
+   "big": "FERRUCCIO",
+   "q": "Ferruccio Lamborghini",
+   "w": "Ferruccio"
+  },
+  {
+   "at": "surplus",
+   "big": "WAR SURPLUS",
+   "q": "Military vehicle"
+  },
+  {
+   "at": "cars",
+   "big": "FERRARIS",
+   "q": "Ferrari 250 GT"
+  },
+  {
+   "at": "clutch",
+   "big": "BROKEN",
+   "q": "Ferrari 250"
+  },
+  {
+   "at": "apart",
+   "big": "SAME PART?",
+   "q": "car clutch disc",
+   "fit": "contain"
+  },
+  {
+   "at": "price",
+   "big": "x100 PRICE",
+   "q": "Ferrari 250 GT Lusso",
+   "hit": true
+  },
+  {
+   "at": "enzo",
+   "big": "ENZO FERRARI",
+   "q": "Enzo Ferrari",
+   "sub": "Maranello"
+  },
+  {
+   "at": "insult",
+   "big": "\"STICK TO TRACTORS\"",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "build",
+   "big": "REVENGE",
+   "sub": "1963",
+   "q": "Sant'Agata Bolognese"
+  },
+  {
+   "at": "build",
+   "big": "NEAR FERRARI",
+   "q": "Sant'Agata Bolognese",
+   "w": "Ferrari",
+   "sub": "Sant'Agata Bolognese"
+  },
+  {
+   "at": "first",
+   "big": "350 GT",
+   "q": "Lamborghini 350 GT",
+   "sub": "1964"
+  },
+  {
+   "at": "v12",
+   "big": "V12",
+   "q": "Lamborghini V12 engine"
+  },
+  {
+   "at": "miura",
+   "big": "MIURA",
+   "q": "Lamborghini Miura",
+   "sub": "1966",
+   "hit": true
+  },
+  {
+   "at": "miura",
+   "big": "MID-ENGINE",
+   "w": "middle",
+   "same": true
+  },
+  {
+   "at": "super",
+   "big": "THE FIRST SUPERCAR",
+   "q": "Lamborghini Miura SV"
+  },
+  {
+   "at": "bull",
+   "big": "THE BULL",
+   "sub": "Taurus",
+   "q": "Automobili Lamborghini"
+  },
+  {
+   "at": "names",
+   "big": "FIGHTING BULLS",
+   "q": "Lamborghini Murcielago"
+  },
+  {
+   "at": "sold",
+   "big": "SOLD",
+   "q": "Lamborghini Countach",
+   "sub": "1970s"
+  },
+  {
+   "at": "wine",
+   "big": "WINE",
+   "sub": "Umbria",
+   "q": "Umbria"
+  },
+  {
+   "at": "rivals",
+   "big": "RIVALS",
+   "q": "Lamborghini Aventador",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "big": "A LEGEND",
+   "q": "Lamborghini Miura",
+   "kick": "FROM TRACTORS TO",
+   "hit": true
+  }
+ ],
+ "ready": 8
+}

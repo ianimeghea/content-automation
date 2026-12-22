@@ -1,0 +1,252 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "took",
+   "regret"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {twenty ten|2010}, a man paid ten thousand bitcoin for two pizzas.",
+   0.2
+  ],
+  [
+   "young",
+   "Bitcoin was barely a year old. One coin was worth less than a cent.",
+   0.15
+  ],
+  [
+   "home",
+   "Back then, you could mine bitcoin on a normal home computer.",
+   0.15
+  ],
+  [
+   "laszlo",
+   "Laszlo Hanyecz, a programmer in Florida, mined thousands of them on his computer.",
+   0.15
+  ],
+  [
+   "post",
+   "So he posted on a forum: ten thousand bitcoin, for a couple of pizzas.",
+   0.2
+  ],
+  [
+   "deal",
+   "Four days later, someone took the deal.",
+   0.1
+  ],
+  [
+   "teen",
+   "The buyer, a teenager in California, ordered the pizzas to his door, and took the coins.",
+   0.2
+  ],
+  [
+   "papa",
+   "Two large pizzas from Papa John's. Worth about forty dollars.",
+   0.2
+  ],
+  [
+   "first",
+   "It's known as the first time bitcoin bought real goods.",
+   0.15
+  ],
+  [
+   "gpu",
+   "Hanyecz is also credited with first mining bitcoin on graphics cards.",
+   0.15
+  ],
+  [
+   "more",
+   "And he didn't stop. He spent thousands more coins on pizza.",
+   0.25
+  ],
+  [
+   "took",
+   "Then the price took off.",
+   0.15
+  ],
+  [
+   "ten",
+   "Ten dollars a coin. Then a thousand.",
+   0.15
+  ],
+  [
+   "billion",
+   "In {twenty twenty-five|2025}, at its peak, those ten thousand coins were worth over a billion dollars.",
+   0.3
+  ],
+  [
+   "regret",
+   "Does he regret it? He's said he doesn't.",
+   0.2
+  ],
+  [
+   "proof",
+   "He says it helped show that bitcoin could actually be used.",
+   0.15
+  ],
+  [
+   "day",
+   "Every May twenty-second, fans celebrate Bitcoin Pizza Day.",
+   0.25
+  ],
+  [
+   "party",
+   "Crypto fans mark it the only way that makes sense. By buying pizza.",
+   0.2
+  ],
+  [
+   "end",
+   "Two pizzas. A billion dollars. Hold the regret.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "2 PIZZAS",
+   "q": "pepperoni pizza",
+   "kick": "10,000 BITCOIN FOR",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "big": "10,000 BTC",
+   "w": "bitcoin",
+   "count": true,
+   "fit": "contain",
+   "q": "Bitcoin"
+  },
+  {
+   "at": "young",
+   "big": "< 1 CENT",
+   "q": "bitcoin physical coin",
+   "kick": "ONE BITCOIN"
+  },
+  {
+   "at": "home",
+   "big": "HOME PC",
+   "q": "Personal computer"
+  },
+  {
+   "at": "laszlo",
+   "big": "LASZLO",
+   "sub": "Programmer · Florida",
+   "same": true
+  },
+  {
+   "at": "laszlo",
+   "big": "MINED",
+   "w": "mined",
+   "q": "Graphics card"
+  },
+  {
+   "at": "post",
+   "big": "THE OFFER",
+   "q": "computer keyboard forum",
+   "sub": "May 2010"
+  },
+  {
+   "at": "deal",
+   "big": "DEAL",
+   "q": "Pizza delivery"
+  },
+  {
+   "at": "teen",
+   "big": "THE BUYER",
+   "sub": "A teenager · California",
+   "q": "Suburb"
+  },
+  {
+   "at": "papa",
+   "big": "PAPA JOHN'S",
+   "q": "Papa John's"
+  },
+  {
+   "at": "papa",
+   "big": "~$40",
+   "q": "two pizzas",
+   "w": "forty",
+   "count": true
+  },
+  {
+   "at": "first",
+   "big": "FIRST",
+   "kick": "REAL GOODS",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "gpu",
+   "big": "GPU MINING",
+   "q": "graphics card"
+  },
+  {
+   "at": "more",
+   "big": "MORE PIZZA",
+   "q": "pizza slices"
+  },
+  {
+   "at": "took",
+   "big": "TAKE OFF",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "ten",
+   "big": "$10",
+   "q": "bitcoin",
+   "count": true
+  },
+  {
+   "at": "ten",
+   "big": "$1,000",
+   "w": "thousand",
+   "count": true,
+   "q": "Cryptocurrency"
+  },
+  {
+   "at": "billion",
+   "big": "$1 BILLION+",
+   "kick": "THOSE 10,000 COINS · 2025",
+   "count": true,
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "regret",
+   "big": "NO REGRETS",
+   "q": "pizza margherita"
+  },
+  {
+   "at": "proof",
+   "big": "PROOF",
+   "q": "bitcoin ATM",
+   "sub": "It could be used"
+  },
+  {
+   "at": "day",
+   "big": "PIZZA DAY",
+   "q": "pizza party",
+   "sub": "May 22"
+  },
+  {
+   "at": "party",
+   "big": "PIZZA",
+   "q": "pizza oven pizzeria",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "big": "$1 BILLION",
+   "q": "pepperoni pizza",
+   "kick": "TWO PIZZAS",
+   "hit": true
+  }
+ ],
+ "ready": 6
+}

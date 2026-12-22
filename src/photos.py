@@ -5,21 +5,22 @@ Only freely licensed files are accepted (public domain, CC0, CC BY, CC BY-SA). W
 import sys,json,os,re,io,html,time,urllib.request,urllib.parse,urllib.error
 from PIL import Image,ImageOps
 ep=sys.argv[1];E=json.load(open(f'episodes/{ep}.json'));D=f'img/{ep}';os.makedirs(D,exist_ok=True)
-UA={'User-Agent':'content-automation-bot/1.0 (open-source Shorts renderer)'}
+UA={'User-Agent':'content-automation-bot/1.0 (https://github.com/ianimeghea/content-automation)'}
 OK=re.compile(r'^(public domain|pd\b|pd-|cc0|cc[ -]by(-sa)?[ -]?\d|cc[ -]by(-sa)?$|no restrictions)',re.I)
 def api(**p):
     p.update(format='json',formatversion=2);u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p)
-    for k in range(8):
+    for k in range(4):
         time.sleep(1)
         try: r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60))
         except urllib.error.HTTPError as e:
-            if e.code not in(429,503): raise
+            if e.code not in(429,500,502,503,504): raise
             r={'error':{'info':f'HTTP {e.code}'}}
+        except (urllib.error.URLError,TimeoutError) as e: r={'error':{'info':str(e)}}
         if 'error' not in r: return r
-        print('commons busy, retrying',flush=True);time.sleep(6*(k+1))
+        print('commons busy, retrying:',r['error'].get('code',''),r['error'].get('info','')[:120],flush=True);time.sleep(min(60,6*(k+1)))
     sys.exit('Commons API error: '+r['error'].get('info',''))
 def info(titles):
-    r=api(action='query',titles='|'.join(titles),prop='imageinfo',iiprop='url|size|extmetadata|mime',iiurlwidth=1600)
+    r=api(action='query',titles='|'.join(titles),prop='imageinfo',iiprop='url|size|extmetadata|mime',iiurlwidth=1280)
     return {p['title']:p['imageinfo'][0] for p in r['query'].get('pages',[]) if p.get('imageinfo')}
 plain=lambda s:re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>','',s or ''))).strip()
 def usable(t,i):
@@ -34,6 +35,26 @@ def face(im):
         f=c.detectMultiScale(g,1.1,6,minSize=(max(40,g.shape[1]//25),)*2)
         if len(f): x,y,w,h=max(f,key=lambda r:r[2]*r[3]);return [round(float((x+w/2)/g.shape[1]),3),round(float((y+h/2)/g.shape[0]),3),round(float(h/g.shape[0]),3)]
     except ImportError: pass
+def get(u):
+    for k in range(6):
+        try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30))
+        except Exception: time.sleep(3)
+    return {}
+def search(q):
+    """Candidates for a search: the lead image of a Wikipedia article with that exact title (people, companies, products),
+    then Commons search (when it isn't overloaded), then Openverse's index of Commons."""
+    c=[];r=get('https://en.wikipedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',titles=q,redirects=1,prop='pageimages',piprop='name',format='json',formatversion=2)))
+    for p in r.get('query',{}).get('pages',[]):
+        if p.get('pageimage'): c.append('File:'+p['pageimage'].replace('_',' '))
+    u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',list='search',srnamespace=6,srlimit=12,srsearch=q+' filetype:bitmap',format='json',formatversion=2))
+    r=get(u)
+    if 'query' in r: return c+[p['title'] for p in r['query']['search']]
+    r=get('https://api.openverse.org/v1/images/?'+urllib.parse.urlencode(dict(q=q,source='wikimedia',page_size=12)))
+    ids=[re.sub(r'\D','',x['foreign_landing_url'].split('curid=')[-1]) for x in r.get('results',[]) if 'curid=' in x.get('foreign_landing_url','')]
+    if ids:
+        P=api(action='query',pageids='|'.join(ids))['query'].get('pages',[])
+        t={str(p['pageid']):p['title'] for p in P if 'title' in p};c+=[t[i] for i in ids if i in t]
+    return c
 credits=[];bad=[];C=f'{D}/credits.json'
 old={c['n']:c for c in json.load(open(C))} if os.path.exists(C) else {}
 for n,s in enumerate(E['shots']):
@@ -41,7 +62,7 @@ for n,s in enumerate(E['shots']):
     if o and os.path.exists(f) and o.get('src')==(s.get('img') or s.get('q')): credits.append(o);continue
     if os.path.exists(f): os.remove(f)
     if s.get('img'): cands=[s['img'] if s['img'].startswith('File:') else 'File:'+s['img']]
-    elif s.get('q'): cands=[p['title'] for p in api(action='query',list='search',srnamespace=6,srlimit=12,srsearch=s['q']+' filetype:bitmap')['query']['search']]
+    elif s.get('q'): cands=search(s['q'])
     else: continue
     I=info(cands) if cands else {};pick=None;why=[]
     for t in cands:
@@ -53,7 +74,11 @@ for n,s in enumerate(E['shots']):
     if not pick: bad.append(f'shot {n} ({s.get("img") or s.get("q")}): '+'; '.join(why[:3]));continue
     t,i=pick;m=i['extmetadata']
     if not os.path.exists(f):
-        b=urllib.request.urlopen(urllib.request.Request(i.get('thumburl') or i['url'],headers=UA),timeout=120).read()
+        for k in range(10):
+            try: b=urllib.request.urlopen(urllib.request.Request(i.get('thumburl') or i['url'],headers=UA),timeout=120).read();break
+            except urllib.error.HTTPError as e:
+                if e.code not in(429,500,502,503,504) or k==9: raise
+                print('image server busy, retrying',flush=True);time.sleep(10*(k+1))
         im=ImageOps.exif_transpose(Image.open(io.BytesIO(b)))
         if im.mode in('RGBA','LA','P'): im=im.convert('RGBA');w=Image.new('RGB',im.size,'white');w.paste(im,mask=im.split()[3]);im=w
         im=im.convert('RGB');im.thumbnail((1600,1600));im.save(f,quality=86)

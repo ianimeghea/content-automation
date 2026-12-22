@@ -1,0 +1,236 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "split",
+   "giants"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Two brothers hated each other so much, they split their town in two.",
+   0.2
+  ],
+  [
+   "shoes",
+   "In the {nineteen twenties|1920s}, Adi and Rudolf Dassler made sports shoes in Herzogenaurach, Germany.",
+   0.15
+  ],
+  [
+   "laundry",
+   "They started out in their mother's laundry room.",
+   0.15
+  ],
+  [
+   "roles",
+   "Adi designed the shoes. Rudolf sold them. It worked.",
+   0.15
+  ],
+  [
+   "owens",
+   "In {nineteen thirty-six|1936}, Jesse Owens won four Olympic golds in their shoes.",
+   0.2
+  ],
+  [
+   "war",
+   "Then came the war. And the brothers fell out.",
+   0.15
+  ],
+  [
+   "why",
+   "Nobody knows exactly why. The stories go from politics to an insult in a bomb shelter.",
+   0.25
+  ],
+  [
+   "split",
+   "In {nineteen forty-eight|1948}, the company split.",
+   0.2
+  ],
+  [
+   "puma",
+   "Rudolf set up across the river. His brand became Puma.",
+   0.1
+  ],
+  [
+   "adidas",
+   "Adi stayed, and named his after himself. Adidas.",
+   0.2
+  ],
+  [
+   "sides",
+   "The town picked sides. Bakeries, bars, even football clubs.",
+   0.15
+  ],
+  [
+   "necks",
+   "People checked your shoes before talking to you. They called it the town of bent necks.",
+   0.25
+  ],
+  [
+   "grave",
+   "The brothers never made up. They're buried at opposite ends of the same cemetery.",
+   0.3
+  ],
+  [
+   "giants",
+   "But the rivalry pushed both to the top of the world.",
+   0.15
+  ],
+  [
+   "today",
+   "Today, Adidas and Puma sell billions of dollars of gear every year.",
+   0.15
+  ],
+  [
+   "peace",
+   "In {two thousand nine|2009}, the two companies finally played a friendly football match.",
+   0.25
+  ],
+  [
+   "end",
+   "Two brothers. One river. Two empires.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "BROTHERS",
+   "q": "Adolf Dassler",
+   "kick": "WAR IN THE FAMILY",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "big": "ONE TOWN",
+   "q": "Herzogenaurach",
+   "w": "town"
+  },
+  {
+   "at": "shoes",
+   "big": "HERZOGENAURACH",
+   "q": "Herzogenaurach old town",
+   "sub": "Germany"
+  },
+  {
+   "at": "shoes",
+   "big": "THE DASSLERS",
+   "w": "Dassler",
+   "q": "Shoemaking"
+  },
+  {
+   "at": "laundry",
+   "big": "LAUNDRY ROOM",
+   "q": "shoemaker workshop"
+  },
+  {
+   "at": "roles",
+   "big": "ADI",
+   "sub": "The designer",
+   "q": "Adidas"
+  },
+  {
+   "at": "roles",
+   "big": "RUDOLF",
+   "w": "Rudolf",
+   "sub": "The salesman",
+   "q": "Puma (brand)"
+  },
+  {
+   "at": "owens",
+   "big": "JESSE OWENS",
+   "q": "Jesse Owens",
+   "sub": "Berlin · 1936"
+  },
+  {
+   "at": "owens",
+   "big": "4 GOLDS",
+   "w": "golds",
+   "count": true,
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "war",
+   "big": "FALLOUT",
+   "sub": "1940s",
+   "q": "Germany 1945 ruins town"
+  },
+  {
+   "at": "why",
+   "big": "NOBODY KNOWS",
+   "q": "air raid shelter bunker"
+  },
+  {
+   "at": "split",
+   "big": "THE SPLIT",
+   "sub": "1948",
+   "hit": true,
+   "q": "Aurach (Regnitz)"
+  },
+  {
+   "at": "puma",
+   "big": "PUMA",
+   "q": "Puma headquarters Herzogenaurach",
+   "sub": "Rudolf"
+  },
+  {
+   "at": "adidas",
+   "big": "ADIDAS",
+   "q": "Adidas headquarters Herzogenaurach",
+   "sub": "Adi",
+   "hit": true
+  },
+  {
+   "at": "sides",
+   "big": "PICK A SIDE",
+   "q": "Herzogenaurach Marktplatz"
+  },
+  {
+   "at": "necks",
+   "big": "BENT NECKS",
+   "q": "sneakers feet street",
+   "sub": "Herzogenaurach"
+  },
+  {
+   "at": "grave",
+   "big": "NEVER FORGAVE",
+   "sub": "Opposite ends",
+   "hit": true,
+   "q": "old cemetery Germany graves"
+  },
+  {
+   "at": "giants",
+   "big": "GIANTS",
+   "q": "Adidas World of Sports Herzogenaurach"
+  },
+  {
+   "at": "today",
+   "big": "BILLIONS",
+   "q": "Adidas store"
+  },
+  {
+   "at": "today",
+   "big": "& BILLIONS",
+   "q": "Puma store",
+   "w": "Puma"
+  },
+  {
+   "at": "peace",
+   "big": "PEACE MATCH",
+   "q": "football match stadium",
+   "sub": "2009"
+  },
+  {
+   "at": "end",
+   "big": "TWO EMPIRES",
+   "kick": "ONE RIVER",
+   "hit": true,
+   "img": "File:Herzogenaurach Old Town view.jpg"
+  }
+ ],
+ "ready": 5
+}

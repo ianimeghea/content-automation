@@ -1,0 +1,243 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "burst",
+   "stream"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {two thousand|2000}, Netflix offered to sell itself for fifty million dollars. The buyer said no.",
+   0.2
+  ],
+  [
+   "red",
+   "Netflix mailed DVDs in red envelopes. It was tiny, and it was losing money.",
+   0.15
+  ],
+  [
+   "web",
+   "You picked movies on a website, and they came by mail.",
+   0.15
+  ],
+  [
+   "loss",
+   "That year alone, it would lose fifty-seven million dollars.",
+   0.15
+  ],
+  [
+   "fly",
+   "So the founders, Reed Hastings and Marc Randolph, flew to Dallas.",
+   0.1
+  ],
+  [
+   "king",
+   "To meet the king of video rental. Blockbuster.",
+   0.2
+  ],
+  [
+   "stores",
+   "Blockbuster had thousands of stores, and billions in revenue.",
+   0.15
+  ],
+  [
+   "pitch",
+   "The pitch: buy us for fifty million, and we'll run your website.",
+   0.2
+  ],
+  [
+   "no",
+   "Blockbuster's boss, John Antioco, said no. Randolph says they were nearly laughed out of the room.",
+   0.3
+  ],
+  [
+   "burst",
+   "Then the dot-com bubble burst. Netflix laid off a third of its staff.",
+   0.25
+  ],
+  [
+   "stream",
+   "But it survived. And in {two thousand seven|2007}, it started streaming.",
+   0.15
+  ],
+  [
+   "late",
+   "Blockbuster tried to catch up. Too late.",
+   0.15
+  ],
+  [
+   "bankrupt",
+   "In {twenty ten|2010}, Blockbuster filed for bankruptcy.",
+   0.25
+  ],
+  [
+   "fees",
+   "Its customers never forgot one thing. Blockbuster's late fees.",
+   0.2
+  ],
+  [
+   "worth",
+   "Today, Netflix is worth hundreds of billions of dollars.",
+   0.2
+  ],
+  [
+   "bend",
+   "And Blockbuster? One store is left. In Bend, Oregon.",
+   0.3
+  ],
+  [
+   "end",
+   "Fifty million dollars. The best deal Blockbuster ever turned down.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "$50 MILLION",
+   "kick": "NETFLIX FOR SALE",
+   "count": true,
+   "hit": true,
+   "q": "Blockbuster Video store"
+  },
+  {
+   "at": "hook",
+   "big": "NO.",
+   "q": "Blockbuster Video store",
+   "w": "no",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "red",
+   "big": "RED ENVELOPES",
+   "q": "DVD disc",
+   "fit": "contain"
+  },
+  {
+   "at": "web",
+   "big": "BY MAIL",
+   "q": "DVD-by-mail"
+  },
+  {
+   "at": "loss",
+   "big": "-$57 MILLION",
+   "sub": "Netflix · 2000",
+   "count": true,
+   "q": "DVD"
+  },
+  {
+   "at": "fly",
+   "big": "REED HASTINGS",
+   "q": "Reed Hastings",
+   "sub": "Co-founder"
+  },
+  {
+   "at": "fly",
+   "big": "MARC RANDOLPH",
+   "q": "Marc Randolph",
+   "w": "Randolph",
+   "sub": "Co-founder"
+  },
+  {
+   "at": "fly",
+   "big": "DALLAS",
+   "q": "Dallas skyline",
+   "w": "Dallas",
+   "sub": "Blockbuster HQ"
+  },
+  {
+   "at": "king",
+   "big": "BLOCKBUSTER",
+   "kick": "THE KING",
+   "q": "Blockbuster LLC"
+  },
+  {
+   "at": "stores",
+   "big": "THOUSANDS",
+   "sub": "of stores worldwide",
+   "q": "Video rental shop"
+  },
+  {
+   "at": "pitch",
+   "big": "THE PITCH",
+   "sub": "Buy us · Run your website",
+   "same": true
+  },
+  {
+   "at": "no",
+   "big": "\"NO.\"",
+   "q": "John Antioco",
+   "sub": "John Antioco · Blockbuster CEO",
+   "hit": true
+  },
+  {
+   "at": "no",
+   "big": "LAUGHED OUT",
+   "q": "Blockbuster sign closed",
+   "w": "laughed",
+   "same": true
+  },
+  {
+   "at": "burst",
+   "big": "BUBBLE BURST",
+   "sub": "2001",
+   "q": "Dot-com bubble"
+  },
+  {
+   "at": "burst",
+   "big": "-1/3 STAFF",
+   "q": "empty office cubicles",
+   "w": "laid"
+  },
+  {
+   "at": "stream",
+   "big": "STREAMING",
+   "q": "Netflix streaming television",
+   "sub": "2007",
+   "hit": true
+  },
+  {
+   "at": "late",
+   "big": "TOO LATE",
+   "q": "Blockbuster store closing sale"
+  },
+  {
+   "at": "bankrupt",
+   "big": "BANKRUPT",
+   "sub": "September 2010",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "fees",
+   "big": "LATE FEES",
+   "hit": true,
+   "q": "VHS"
+  },
+  {
+   "at": "worth",
+   "big": "$100s OF BILLIONS",
+   "kick": "NETFLIX TODAY",
+   "q": "Los Gatos, California"
+  },
+  {
+   "at": "bend",
+   "big": "THE LAST ONE",
+   "sub": "Bend, Oregon",
+   "same": true
+  },
+  {
+   "at": "end",
+   "big": "$50 MILLION",
+   "kick": "THE DEAL THEY SKIPPED",
+   "hit": true,
+   "q": "Bend, Oregon"
+  }
+ ],
+ "ready": 3
+}

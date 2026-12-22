@@ -1,0 +1,252 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "crash",
+   "rich"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Isaac Newton, one of the greatest minds in history, lost a fortune on the stock market.",
+   0.2
+  ],
+  [
+   "gravity",
+   "The man who explained gravity, and the motion of the planets.",
+   0.15
+  ],
+  [
+   "london",
+   "In {seventeen twenty|1720}, all of London wanted shares in the South Sea Company.",
+   0.15
+  ],
+  [
+   "promise",
+   "It promised riches from trade with South America. Really, it was a deal on Britain's debt.",
+   0.15
+  ],
+  [
+   "mint",
+   "Newton was already rich. He ran the Royal Mint.",
+   0.15
+  ],
+  [
+   "forgers",
+   "He even hunted down coin forgers, and sent the worst to the gallows.",
+   0.2
+  ],
+  [
+   "sold",
+   "He bought early. Then sold, for a big profit.",
+   0.15
+  ],
+  [
+   "climb",
+   "Then he watched the price keep climbing.",
+   0.1
+  ],
+  [
+   "thousand",
+   "From around a hundred pounds a share, to over a thousand.",
+   0.2
+  ],
+  [
+   "back",
+   "So Newton bought back in. Near the top.",
+   0.3
+  ],
+  [
+   "cards",
+   "All over London, people bet on wilder and wilder schemes.",
+   0.15
+  ],
+  [
+   "crash",
+   "By autumn, the bubble had burst.",
+   0.15
+  ],
+  [
+   "fall",
+   "Shares crashed back toward where they started.",
+   0.15
+  ],
+  [
+   "ruined",
+   "Thousands were ruined. Parliament investigated, and seized directors' estates.",
+   0.2
+  ],
+  [
+   "lost",
+   "Newton reportedly lost around twenty thousand pounds.",
+   0.15
+  ],
+  [
+   "today",
+   "Millions in today's money.",
+   0.2
+  ],
+  [
+   "quote",
+   "He supposedly said he could calculate the motions of the heavens, but not the madness of people.",
+   0.3
+  ],
+  [
+   "rich",
+   "He recovered. When he died, he was still a wealthy man.",
+   0.15
+  ],
+  [
+   "bear",
+   "But reportedly, he could never bear to hear the South Sea mentioned again.",
+   0.2
+  ],
+  [
+   "end",
+   "He explained gravity. The market explained it again.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "ISAAC NEWTON",
+   "q": "Isaac Newton",
+   "kick": "THE GENIUS WHO",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "big": "LOST A FORTUNE",
+   "w": "lost",
+   "hit": true,
+   "q": "Exchange Alley"
+  },
+  {
+   "at": "gravity",
+   "big": "GRAVITY",
+   "q": "Philosophiæ Naturalis Principia Mathematica"
+  },
+  {
+   "at": "london",
+   "big": "SOUTH SEA",
+   "sub": "London · 1720",
+   "q": "South Sea Company"
+  },
+  {
+   "at": "promise",
+   "big": "RICHES",
+   "q": "East Indiaman"
+  },
+  {
+   "at": "promise",
+   "big": "DEBT",
+   "w": "debt",
+   "q": "Bank of England"
+  },
+  {
+   "at": "mint",
+   "big": "THE MINT",
+   "sub": "Master of the Mint",
+   "q": "Royal Mint"
+  },
+  {
+   "at": "forgers",
+   "big": "FORGERS",
+   "q": "18th century coins silver shilling"
+  },
+  {
+   "at": "sold",
+   "big": "PROFIT",
+   "q": "Isaac Newton portrait"
+  },
+  {
+   "at": "climb",
+   "big": "CLIMBING",
+   "q": "South Sea Bubble"
+  },
+  {
+   "at": "thousand",
+   "big": "£100",
+   "count": true,
+   "same": true
+  },
+  {
+   "at": "thousand",
+   "big": "£1,000+",
+   "w": "thousand",
+   "count": true,
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "back",
+   "big": "BACK IN",
+   "sub": "Near the top",
+   "same": true
+  },
+  {
+   "at": "cards",
+   "big": "MANIA",
+   "same": true
+  },
+  {
+   "at": "crash",
+   "big": "BURST",
+   "hit": true,
+   "q": "The South Sea Scheme"
+  },
+  {
+   "at": "fall",
+   "big": "CRASH",
+   "q": "Bubble Cards 1720"
+  },
+  {
+   "at": "ruined",
+   "big": "RUINED",
+   "hit": true,
+   "q": "Parliament of Great Britain"
+  },
+  {
+   "at": "lost",
+   "big": "£20,000",
+   "q": "Isaac Newton portrait older",
+   "kick": "LOST",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "today",
+   "big": "MILLIONS",
+   "q": "gold sovereign coins"
+  },
+  {
+   "at": "quote",
+   "big": "\"THE MADNESS OF PEOPLE\"",
+   "sub": "Supposedly",
+   "same": true
+  },
+  {
+   "at": "rich",
+   "big": "STILL RICH",
+   "sub": "Died 1727",
+   "q": "Westminster Abbey"
+  },
+  {
+   "at": "bear",
+   "big": "NEVER AGAIN",
+   "q": "Isaac Newton death mask"
+  },
+  {
+   "at": "end",
+   "big": "GRAVITY",
+   "kick": "EVEN GENIUSES FALL",
+   "hit": true,
+   "q": "Woolsthorpe Manor"
+  }
+ ],
+ "ready": 9
+}
