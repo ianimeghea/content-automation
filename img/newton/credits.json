@@ -119,6 +119,15 @@
   "face": null
  },
  {
+  "n": 15,
+  "src": "Bubble Cards 1720",
+  "file": "File:South Sea Bubble Cards-Tree.png",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Bubble_Cards-Tree.png",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": null
+ },
+ {
   "n": 16,
   "src": "Parliament of Great Britain",
   "file": "File:Great Britain's Parliament's 1904 statement on the Meitei language (alias Meithei or Manipuri) and the Chin language (alias Kuki Chin or Thadou Chin or Kuki Zo) on the basis of their attachment to Manipur (alias Kangleipak).jpg",
@@ -151,6 +160,19 @@
    0.206,
    0.226,
    0.08
+  ]
+ },
+ {
+  "n": 21,
+  "src": "Isaac Newton death mask",
+  "file": "File:NewtonDeathMask.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NewtonDeathMask.jpg",
+  "author": "Adhemarius",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.509,
+   0.377,
+   0.587
   ]
  },
  {

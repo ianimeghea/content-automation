@@ -80,6 +80,15 @@
   "face": null
  },
  {
+  "n": 9,
+  "src": "Video rental shop",
+  "file": "File:Former Blockbuster video rental shop, Kirkgate - geograph.org.uk - 5825971.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_Blockbuster_video_rental_shop,_Kirkgate_-_geograph.org.uk_-_5825971.jpg",
+  "author": "Mark Anderson",
+  "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
   "n": 11,
   "src": "John Antioco",
   "file": "File:John F Antioco, February 2022.jpg",
@@ -91,6 +100,24 @@
    0.333,
    0.456
   ]
+ },
+ {
+  "n": 12,
+  "src": "Blockbuster sign closed",
+  "file": "File:Countryliner DP19 W364 ABD and Guildford Road gas roadworks.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Countryliner_DP19_W364_ABD_and_Guildford_Road_gas_roadworks.JPG",
+  "author": "Arriva436",
+  "license": "CC BY 3.0",
+  "face": null
+ },
+ {
+  "n": 13,
+  "src": "Dot-com bubble",
+  "file": "File:Lending & Borrowing Decisions - 10 19 08.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Lending_%26_Borrowing_Decisions_-_10_19_08.png",
+  "author": "Farcaster (talk) 01:39, 20 October 2008 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "face": null
  },
  {
   "n": 14,
@@ -117,6 +144,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Blockbuster_Video_closing_sale_-01-_(9719273998).jpg",
   "author": "Ben Schumin from Montgomery Village, Maryland, USA",
   "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "VHS",
+  "file": "File:VHS videocassette - front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VHS_videocassette_-_front.jpg",
+  "author": "LoMit",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
