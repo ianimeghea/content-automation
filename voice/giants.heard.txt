@@ -1,0 +1,17 @@
+giants hook 0.12 3.49 |  A king of Prussia built an army of giants, then never let them fight.
+giants king 3.86 3.3 |  Frederick William I loved one thing, tall soldiers.
+giants scouts 7.36 2.2 |  His recruiters hunted tall men all over Europe.
+giants grab 9.71 1.9 |  Some who said no were simply grabbed.
+giants bread 11.81 1.53 |  I only came out for bread!
+giants pay 13.69 3.25 |  His giants were paid by height, the taller, the richer.
+giants amber 17.24 3.51 |  In 1716, he gave Peter the Great a room made of amber.
+giants swap 20.96 3.54 |  Peter reportedly sent back tall soldiers, about 55.
+giants deal 24.7 3.87 |  A whole room for 55 giants, bargain!
+giants sick 28.92 3.54 |  When the king felt ill, the story goes the giants marched through his bedroom.
+giants paint 32.72 1.63 |  He even painted their portraits.
+giants count 34.6 2.95 |  By 1740, he had over 3,000.
+giants battles 37.75 1.55 |  And how many battles did they fight?
+giants none 39.69 2.31 |  None, he loved them too much to risk them.
+giants son 42.25 2.86 |  His son thought they were a waste of money, and broke them up.
+giants end 45.31 3.94 |  Then he fought his wars with normal-sized men, and became Frederick the Great.
+== giants 49.96
