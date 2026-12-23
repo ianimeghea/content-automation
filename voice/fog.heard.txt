@@ -1,0 +1,17 @@
+fog hook 0.12 3.78 |  The American Revolution was nearly lost in one night, saved by fog.
+fog trap 4.2 4.42 |  1776. The British had Washington's army trapped in Brooklyn.
+fog boats 8.83 3.76 |  That night, sailors secretly rode about 9,000 men across the river.
+fog dawn 12.79 2.72 |  By sunrise, the last troops were still on the shore.
+fog fog 15.77 2.12 |  Then a thick fog rolled in and hit them.
+fog empty 18.13 1.59 |  The British found empty forts.
+fog reroll 20.08 1.13 |  So let's re-roll.
+fog clear 21.71 2.54 |  This time the morning is sunny, very clear.
+fog caught 24.45 3.01 |  Redcoats spot the last boats, Washington is captured.
+fog lovely 27.66 2.6 |  Morning general. Lovely weather, isn't it?
+fog fizzle 30.56 3.51 |  By 1777, the rebellion fizzles out.
+fog july 34.26 1.97 |  The 4th of July is a normal workday.
+fog tea 36.43 1.27 |  Boston gets its T-back.
+fog cricket 37.9 2.73 |  Americans play cricket instead for five days.
+fog colour 40.82 3.96 |  by 2026 300 million Americans spell color with a U.
+fog end 45.13 4.89 |  Back in our timeline, the fog showed up on cue. America's first ally? The weather. The weather.
+== fog 50.72
