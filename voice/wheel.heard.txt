@@ -1,0 +1,17 @@
+wheel hook 0.12 4.09 |  Britain's secret weapon for D-Day, a giant wheel covered in rockets.
+wheel wall 4.46 4.29 |  By 1943, Germany had a concrete wall along the French coast.
+wheel thick 8.9 1.76 |  10 feet high, 7 feet thick.
+wheel idea 10.9 2.02 |  So the Navy's inventors built the Panjandrum.
+wheel parts 13.12 3.65 |  Two 10-foot wheels, explosives in the middle, rockets on the rims.
+wheel plan 16.97 2.55 |  It would roll up the beach and blast through the wall.
+wheel safe 19.82 3.49 |  It's basically a giant firework. Perfectly safe.
+wheel test 23.71 3.65 |  They tested it on a beach in Devon, rockets flew off and it crashed.
+wheel fix 27.66 2.07 |  Their solution? More rockets.
+wheel demo 30.08 3.17 |  In January 1944, they showed it to the top brass.
+wheel clamps 33.45 2.51 |  The clamps broke, rockets shot off in every direction.
+wheel turn 36.16 2.31 |  and the wheel turned toward the officers.
+wheel way 38.77 1.82 |  Is it supposed to be coming this way?
+wheel dog 40.99 3.67 |  a dog chased a rocket, a photographer kept filming until he had to run.
+wheel flip 44.91 2.81 |  Then the wheel flipped over, the project was scrapped.
+wheel end 48.02 4.58 |  In 2009, a replica finally rolled straight, just 65 years late.
+== wheel 53.3
