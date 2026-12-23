@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 128,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "Britain's secret weapon for D-Day: a giant wheel, covered in rockets.",
+   0.25
+  ],
+  [
+   "wall",
+   "By {nineteen forty-three|1943}, Germany had a concrete wall along the French coast.",
+   0.15
+  ],
+  [
+   "thick",
+   "Ten feet high. Seven feet thick.",
+   0.25
+  ],
+  [
+   "idea",
+   "So the Navy's inventors built the Panjandrum.",
+   0.2
+  ],
+  [
+   "parts",
+   "Two ten-foot wheels, explosives in the middle, rockets on the rims.",
+   0.2
+  ],
+  [
+   "plan",
+   "It would roll up the beach, and blast through the wall.",
+   0.3
+  ],
+  [
+   "safe",
+   "It's basically a giant firework. Perfectly safe!",
+   0.4,
+   "boffin"
+  ],
+  [
+   "test",
+   "They tested it on a beach in Devon. Rockets flew off, and it crashed.",
+   0.3
+  ],
+  [
+   "fix",
+   "Their solution? More rockets.",
+   0.35
+  ],
+  [
+   "demo",
+   "In {January nineteen forty-four|January 1944}, they showed it to the top brass.",
+   0.2
+  ],
+  [
+   "clamps",
+   "The clamps broke. Rockets shot off in every direction.",
+   0.2
+  ],
+  [
+   "turn",
+   "And the wheel turned, toward the officers.",
+   0.3
+  ],
+  [
+   "way",
+   "Is it supposed to be coming this way?",
+   0.4,
+   "brass"
+  ],
+  [
+   "dog",
+   "A dog chased a rocket. A photographer kept filming, until he had to run.",
+   0.25
+  ],
+  [
+   "flip",
+   "Then the wheel flipped over. The project was scrapped.",
+   0.3
+  ],
+  [
+   "end",
+   "In {two thousand nine|2009}, a replica finally rolled straight. Just sixty-five years late.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "boffin": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "brass": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ },
+ "channel": "hgw"
+}
