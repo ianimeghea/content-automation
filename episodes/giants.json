@@ -1,0 +1,29 @@
+{
+ "music": {"bpm": 112, "chords": [[43, 47, 50], [40, 43, 47], [45, 48, 52], [38, 42, 45]], "drums": 1, "drop": 0},
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  ["hook", "A king of Prussia built an army of giants. Then never let them fight.", 0.25],
+  ["king", "Frederick William the First loved one thing: tall soldiers.", 0.2],
+  ["scouts", "His recruiters hunted tall men all over Europe.", 0.15],
+  ["grab", "Some who said no were simply grabbed.", 0.2],
+  ["bread", "I only came out for bread!", 0.35, "man"],
+  ["pay", "His giants were paid by height. The taller, the richer.", 0.3],
+  ["amber", "In {seventeen sixteen|1716}, he gave Peter the Great a room made of amber.", 0.2],
+  ["swap", "Peter reportedly sent back tall soldiers. About fifty-five.", 0.2],
+  ["deal", "A whole room, for fifty-five giants? Bargain!", 0.35, "king"],
+  ["sick", "When the king felt ill, the story goes, the giants marched through his bedroom.", 0.25],
+  ["paint", "He even painted their portraits.", 0.25],
+  ["count", "By {seventeen forty|1740}, he had over three thousand.", 0.2],
+  ["battles", "And how many battles did they fight?", 0.4],
+  ["none", "None. He loved them too much to risk them.", 0.25],
+  ["son", "His son thought they were a waste of money, and broke them up.", 0.2],
+  ["end", "Then he fought his wars with normal-sized men, and became Frederick the Great.", 0.7]
+ ],
+ "cast": {
+  "man": {"ref": "panic", "tempo": 1.05},
+  "king": {"ref": "pompous", "tempo": 1.05}
+ },
+ "channel": "hgw"
+}
