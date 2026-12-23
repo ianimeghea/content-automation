@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    40,
+    47,
+    52
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    53
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "The American Revolution was nearly lost in one night. Saved by fog.",
+   0.3
+  ],
+  [
+   "trap",
+   "{Seventeen seventy-six|1776}. The British had Washington's army trapped in Brooklyn.",
+   0.2
+  ],
+  [
+   "boats",
+   "That night, sailors secretly rowed about nine thousand men across the river.",
+   0.2
+  ],
+  [
+   "dawn",
+   "By sunrise, the last troops were still on the shore.",
+   0.25
+  ],
+  [
+   "fog",
+   "Then a thick fog rolled in and hid them.",
+   0.25
+  ],
+  [
+   "empty",
+   "The British found empty forts.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "clear",
+   "This time, the morning is sunny. Very clear.",
+   0.2
+  ],
+  [
+   "caught",
+   "Redcoats spot the last boats. Washington is captured.",
+   0.2
+  ],
+  [
+   "lovely",
+   "Morning, General. Lovely weather, isn't it?",
+   0.3,
+   "redcoat"
+  ],
+  [
+   "fizzle",
+   "By {seventeen seventy-seven|1777}, the rebellion fizzles out.",
+   0.2
+  ],
+  [
+   "july",
+   "The Fourth of July is a normal workday.",
+   0.2
+  ],
+  [
+   "tea",
+   "Boston gets its tea back.",
+   0.2
+  ],
+  [
+   "cricket",
+   "Americans play cricket instead. For five days.",
+   0.2
+  ],
+  [
+   "colour",
+   "By {twenty twenty-six|2026}, three hundred million Americans spell colour with a U.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, the fog showed up on cue. America's first ally? The weather.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "redcoat": {
+   "ref": "officer",
+   "tempo": 1.05
+  }
+ }
+}
