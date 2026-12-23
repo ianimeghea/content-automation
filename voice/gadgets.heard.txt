@@ -1,0 +1,16 @@
+gadgets hook 0.12 3.95 |  Britain once tried to wow China with gadgets. The emperor said, no thanks.
+gadgets ship 4.37 3.88 |  In 1793, a British embassy sailed to the Qianlong Emperor.
+gadgets gifts 8.45 3.97 |  They brought a planetarium, a telescope, air pumps and fancy carriages.
+gadgets ask 12.62 2.93 |  and asked for more trade and an embassy in Beijing.
+gadgets letter 15.8 3.21 |  He wrote back, we have no use for your country's manufacturers.
+gadgets reroll 19.37 1.13 |  So let's reroll.
+gadgets peek 21.0 2.4 |  This time, the emperor looks through the telescope.
+gadgets ten 23.59 3.11 |  Strange and ingenious, I'll take ten.
+gadgets copy 27.01 3.41 |  By 1795, Palace workshops copy every machine.
+gadgets canal 30.61 1.8 |  Steamboats chug up the Grand Canal.
+gadgets rail 32.62 3.34 |  By 1830, a railway runs from Beijing to Canton.
+gadgets planet 36.15 3.38 |  Chinese astronomers find a new planet and name it after a dragon.
+gadgets shops 39.73 3.38 |  London shops fill with steam gadgets stamped, made in China.
+gadgets sell 43.31 1.88 |  Wait, we came here to sell to them?
+gadgets end 45.5 5.33 |  Back in our timeline, one polite letter, every request refused and a long boat ride home.
+== gadgets 51.53
