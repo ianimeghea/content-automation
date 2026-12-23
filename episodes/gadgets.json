@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    40,
+    47,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Britain once tried to wow China with gadgets. The emperor said: no thanks.",
+   0.3
+  ],
+  [
+   "ship",
+   "In {seventeen ninety-three|1793}, a British embassy sailed to the Qianlong Emperor.",
+   0.2
+  ],
+  [
+   "gifts",
+   "They brought a planetarium, a telescope, air pumps and fancy carriages.",
+   0.2
+  ],
+  [
+   "ask",
+   "And asked for more trade, and an embassy in Beijing.",
+   0.25
+  ],
+  [
+   "letter",
+   "He wrote back: we have no use for your country's manufactures.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "peek",
+   "This time, the emperor looks through the telescope.",
+   0.2
+  ],
+  [
+   "ten",
+   "Strange and ingenious? I'll take ten!",
+   0.3,
+   "emperor"
+  ],
+  [
+   "copy",
+   "By {seventeen ninety-five|1795}, palace workshops copy every machine.",
+   0.2
+  ],
+  [
+   "canal",
+   "Steamboats chug up the Grand Canal.",
+   0.2
+  ],
+  [
+   "rail",
+   "By {eighteen thirty|1830}, a railway runs from Beijing to Canton.",
+   0.2
+  ],
+  [
+   "planet",
+   "Chinese astronomers find a new planet, and name it after a dragon.",
+   0.2
+  ],
+  [
+   "shops",
+   "London shops fill with steam gadgets stamped: made in China.",
+   0.2
+  ],
+  [
+   "sell",
+   "Wait. We came here to sell to them!",
+   0.3,
+   "merchant"
+  ],
+  [
+   "end",
+   "Back in our timeline: one polite letter, every request refused, and a long boat ride home.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "emperor": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "merchant": {
+   "ref": "nervous",
+   "tempo": 1.05
+  }
+ }
+}
