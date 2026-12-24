@@ -40,6 +40,19 @@
   "face": null
  },
  {
+  "n": 4,
+  "src": "File:Schuhmacherwerkstatt HH.jpg",
+  "file": "File:Schuhmacherwerkstatt HH.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schuhmacherwerkstatt_HH.jpg",
+  "author": "Chianti",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.403,
+   0.193,
+   0.072
+  ]
+ },
+ {
   "n": 5,
   "src": "Adidas",
   "file": "File:Adidas Telstar 18 in Russia vs. Argentina.jpg",
@@ -71,6 +84,15 @@
   ]
  },
  {
+  "n": 9,
+  "src": "File:Nuremberg in Ruins 1945 HD-SN-99-02986.JPEG",
+  "file": "File:Nuremberg in Ruins 1945 HD-SN-99-02986.JPEG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nuremberg_in_Ruins_1945_HD-SN-99-02986.JPEG",
+  "author": "Keystone/Second Roberts Commission",
+  "license": "Public domain",
+  "face": null
+ },
+ {
   "n": 10,
   "src": "air raid shelter bunker",
   "file": "File:München Waakirchner Straße Bunker Luftschutzbunker Notausgang Ausgang neuhof Fachoberschule.jpg",
@@ -84,12 +106,30 @@
   ]
  },
  {
+  "n": 11,
+  "src": "File:Neuses Erlangen Aurach 001.JPG",
+  "file": "File:Neuses Erlangen Aurach 001.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Neuses_Erlangen_Aurach_001.JPG",
+  "author": "Janericloebe",
+  "license": "CC BY 3.0",
+  "face": null
+ },
+ {
   "n": 12,
   "src": "Puma headquarters Herzogenaurach",
   "file": "File:Daniel Cox - Puma Headquarters in Herzogenaurach (DEU).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Cox_-_Puma_Headquarters_in_Herzogenaurach_(DEU).jpg",
   "author": "Daniel Cox",
   "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 13,
+  "src": "Adidas Superstar",
+  "file": "File:Adidas Superstar shoes pair.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adidas_Superstar_shoes_pair.jpg",
+  "author": "Yahoo! Blog from Sunnyvale, California, USA",
+  "license": "CC BY 2.0",
   "face": null
  },
  {
@@ -108,6 +148,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Houston_sneakers_(Unsplash).jpg",
   "author": "Ayo Ogunseinde armedshutter",
   "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 16,
+  "src": "File:Heilbronn - Böckingen - Friedhof - Rosenstrauß auf Grab (2).jpg",
+  "file": "File:Heilbronn - Böckingen - Friedhof - Rosenstrauß auf Grab (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heilbronn_-_B%C3%B6ckingen_-_Friedhof_-_Rosenstrau%C3%9F_auf_Grab_(2).jpg",
+  "author": "Roman Eisele",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
