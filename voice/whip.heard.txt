@@ -1,0 +1,17 @@
+whip hook 0.12 3.22 |  A Persian king once had the sea whipped 300 times.
+whip king 3.59 3.46 |  In 480 BC, King Xerxes set out to invade Greece.
+whip strait 7.21 2.94 |  In his way, a straight of open sea called the Hellespont.
+whip bridge 10.35 3.11 |  So his engineers tied boats together into two giant bridges.
+whip storm 13.67 1.99 |  then a storm smashed them to pieces.
+whip rage 15.96 2.84 |  Nobody says no to me, not even water.
+whip lash 19.15 3.55 |  So says Herodotus, he sentenced the sea to 300 lashes.
+whip chain 22.9 4.06 |  Men threw shackles into the waves and reportedly branded it with hot irons.
+whip bad 27.21 2.04 |  Bad C. Very Bad C.
+whip heads 29.6 2.77 |  The bridge builders had it worse. They lost their heads.
+whip ships 32.67 3.27 |  He rebuilt with hundreds of ships, his army took seven days to cross.
+whip salamis 36.19 3.98 |  Months later, at Salamis, the Greeks lured his fleet into a narrow strait.
+whip throne 40.32 3.74 |  Xerxes watched from a throne on a hill, as scribes took notes.
+whip smash 44.26 1.27 |  His Navy was crushed.
+whip scribe 45.83 2.31 |  Scribes do not write this down.
+whip end 48.48 1.39 |  The sea never apologized.
+== whip 50.57
