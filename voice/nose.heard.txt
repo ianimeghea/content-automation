@@ -1,0 +1,18 @@
+nose hook 0.12 3.31 |  This astronomer had a metal nose and a pet elk that got drunk.
+nose meet 3.68 4.96 |  In 1566, Danish nobleman Tycho Brahe argued with his cousin.
+nose math 8.79 1.66 |  Reportedly, about math.
+nose cousin 10.65 1.61 |  Your formula is wrong, cousin.
+nose duel 12.56 2.01 |  so they fought with swords in the dark.
+nose slice 14.87 1.49 |  Tycho lost part of his nose.
+nose fake 16.66 1.82 |  So he wore a metal one for life.
+nose silver 18.68 2.15 |  Pure Silver, obviously.
+nose island 21.17 2.63 |  A king gave him an island where he mapped the stars.
+nose elk 24.0 1.3 |  He also kept a tame elk.
+nose beer 25.5 3.75 |  The story goes, it drank too much beer and fell down the stairs.
+nose banquet 29.55 2.98 |  In 1601 at a banquet, Tycho needed the toilet.
+nose rude 32.73 2.19 |  But as Kepler tells it, leaving would be rude.
+nose hold 35.16 1.56 |  I shall simply hold it.
+nose dead 37.07 1.45 |  Eleven days later, he was dead.
+nose dug 38.87 5.04 |  In 2010, scientists dug him up. The silver nose? Probably brass.
+nose end 44.21 2.01 |  He mapped the heavens, manners got him.
+== nose 46.93
