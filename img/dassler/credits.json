@@ -40,19 +40,6 @@
   "face": null
  },
  {
-  "n": 4,
-  "src": "shoemaker workshop",
-  "file": "File:1881 Liebermann Schusterwerkstatt anagoria.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:1881_Liebermann_Schusterwerkstatt_anagoria.JPG",
-  "author": "Max Liebermann",
-  "license": "Public domain",
-  "face": [
-   0.335,
-   0.077,
-   0.101
-  ]
- },
- {
   "n": 5,
   "src": "Adidas",
   "file": "File:Adidas Telstar 18 in Russia vs. Argentina.jpg",
@@ -84,15 +71,6 @@
   ]
  },
  {
-  "n": 9,
-  "src": "Germany 1945 ruins town",
-  "file": "File:General Dwight Eisenhower in Warsaw, 1945.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:General_Dwight_Eisenhower_in_Warsaw,_1945.jpg",
-  "author": "Central Photographic Agency (CAF) in Warsaw",
-  "license": "Public domain",
-  "face": null
- },
- {
   "n": 10,
   "src": "air raid shelter bunker",
   "file": "File:München Waakirchner Straße Bunker Luftschutzbunker Notausgang Ausgang neuhof Fachoberschule.jpg",
@@ -106,30 +84,12 @@
   ]
  },
  {
-  "n": 11,
-  "src": "Aurach (Regnitz)",
-  "file": "File:Stegaurach Hochwasser 2023-20231227-RM-144823.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Stegaurach_Hochwasser_2023-20231227-RM-144823.jpg",
-  "author": "Ermell",
-  "license": "CC BY-SA 4.0",
-  "face": null
- },
- {
   "n": 12,
   "src": "Puma headquarters Herzogenaurach",
   "file": "File:Daniel Cox - Puma Headquarters in Herzogenaurach (DEU).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Cox_-_Puma_Headquarters_in_Herzogenaurach_(DEU).jpg",
   "author": "Daniel Cox",
   "license": "CC BY-SA 4.0",
-  "face": null
- },
- {
-  "n": 13,
-  "src": "Adidas headquarters Herzogenaurach",
-  "file": "File:People receiving training at the adidas headquarter in Herzogenaurach Germany (venue The Shed).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:People_receiving_training_at_the_adidas_headquarter_in_Herzogenaurach_Germany_(venue_The_Shed).jpg",
-  "author": "Jardenberg",
-  "license": "CC BY 4.0",
   "face": null
  },
  {
@@ -149,19 +109,6 @@
   "author": "Ayo Ogunseinde armedshutter",
   "license": "CC0",
   "face": null
- },
- {
-  "n": 16,
-  "src": "old cemetery Germany graves",
-  "file": "File:Old Cemetery, World War II German memorial grave, 2020 Nyergesújfalu.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Old_Cemetery,_World_War_II_German_memorial_grave,_2020_Nyerges%C3%BAjfalu.jpg",
-  "author": "Globetrotter19",
-  "license": "CC BY-SA 3.0",
-  "face": [
-   0.552,
-   0.694,
-   0.085
-  ]
  },
  {
   "n": 17,
