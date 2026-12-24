@@ -1,0 +1,133 @@
+{
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  [
+   "hook",
+   "This astronomer had a metal nose. And a pet elk that got drunk.",
+   0.25
+  ],
+  [
+   "meet",
+   "In {fifteen sixty-six|1566}, Danish nobleman Tycho Brahe argued with his cousin.",
+   0.15
+  ],
+  [
+   "math",
+   "Reportedly, about math.",
+   0.2
+  ],
+  [
+   "cousin",
+   "Your formula is wrong, cousin.",
+   0.3,
+   "cousin"
+  ],
+  [
+   "duel",
+   "So they fought with swords. In the dark.",
+   0.3
+  ],
+  [
+   "slice",
+   "Tycho lost part of his nose.",
+   0.3
+  ],
+  [
+   "fake",
+   "So he wore a metal one, for life.",
+   0.2
+  ],
+  [
+   "silver",
+   "Pure silver, obviously.",
+   0.35,
+   "tycho"
+  ],
+  [
+   "island",
+   "A king gave him an island, where he mapped the stars.",
+   0.2
+  ],
+  [
+   "elk",
+   "He also kept a tame elk.",
+   0.2
+  ],
+  [
+   "beer",
+   "The story goes, it drank too much beer, and fell down the stairs.",
+   0.3
+  ],
+  [
+   "banquet",
+   "In {sixteen oh one|1601}, at a banquet, Tycho needed the toilet.",
+   0.2
+  ],
+  [
+   "rude",
+   "But, as Kepler tells it, leaving would be rude.",
+   0.25
+  ],
+  [
+   "hold",
+   "I shall simply hold it.",
+   0.35,
+   "tycho"
+  ],
+  [
+   "dead",
+   "Eleven days later, he was dead.",
+   0.35
+  ],
+  [
+   "dug",
+   "In {twenty ten|2010}, scientists dug him up. The silver nose? Probably brass.",
+   0.3
+  ],
+  [
+   "end",
+   "He mapped the heavens. Manners got him.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "tycho": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "cousin": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ },
+ "channel": "hgw"
+}
