@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    40,
+    47,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {eighteen fifty-six|1856}, the US Army bought camels. On purpose.",
+   0.3
+  ],
+  [
+   "plan",
+   "The plan: haul supplies across the desert Southwest.",
+   0.15
+  ],
+  [
+   "ship",
+   "Dozens of camels sailed across the Atlantic to Texas.",
+   0.15
+  ],
+  [
+   "loads",
+   "They carried heavy loads, and went days without water.",
+   0.15
+  ],
+  [
+   "horses",
+   "The horses? Terrified. The smell alone sent them running.",
+   0.2
+  ],
+  [
+   "war",
+   "Then came the Civil War. The camels were sold, or wandered off.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "yes",
+   "This time, the Army loves them, and orders a thousand more.",
+   0.2
+  ],
+  [
+   "mail",
+   "By {eighteen seventy|1870}, the mail crosses the desert by Camel Express.",
+   0.15
+  ],
+  [
+   "cowboys",
+   "Cowboys become camelboys. Duels at high noon get a lot taller.",
+   0.2
+  ],
+  [
+   "sheriff",
+   "This town ain't big enough for both our humps.",
+   0.3,
+   "sheriff"
+  ],
+  [
+   "route",
+   "Route {sixty-six|66} opens as a camel trail, with hay drive-throughs.",
+   0.15
+  ],
+  [
+   "truck",
+   "Pickup trucks never catch on. Camels don't need gas.",
+   0.2
+  ],
+  [
+   "movie",
+   "And every Western ends riding into the sunset, on a camel.",
+   0.3
+  ],
+  [
+   "end",
+   "Back in our timeline, runaway camels roamed the desert for years. Still scaring horses. On purpose.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "sheriff": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
