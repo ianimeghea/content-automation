@@ -124,7 +124,7 @@
   {
    "at": "laundry",
    "big": "LAUNDRY ROOM",
-   "q": "cobbler tools"
+   "img": "File:Schuhmacherwerkstatt HH.jpg"
   },
   {
    "at": "roles",
@@ -157,7 +157,7 @@
    "at": "war",
    "big": "FALLOUT",
    "sub": "1940s",
-   "q": "Nuremberg 1945 destroyed old town"
+   "img": "File:Nuremberg in Ruins 1945 HD-SN-99-02986.JPEG"
   },
   {
    "at": "why",
@@ -169,7 +169,7 @@
    "big": "THE SPLIT",
    "sub": "1948",
    "hit": true,
-   "q": "Aurach Herzogenaurach"
+   "img": "File:Neuses Erlangen Aurach 001.JPG"
   },
   {
    "at": "puma",
@@ -180,7 +180,7 @@
   {
    "at": "adidas",
    "big": "ADIDAS",
-   "q": "Adidas Laces Herzogenaurach",
+   "q": "Adidas Superstar",
    "sub": "Adi",
    "hit": true
   },
@@ -199,7 +199,7 @@
    "big": "NEVER FORGAVE",
    "sub": "Opposite ends",
    "hit": true,
-   "q": "Friedhof Grabsteine"
+   "img": "File:Heilbronn - Böckingen - Friedhof - Rosenstrauß auf Grab (2).jpg"
   },
   {
    "at": "giants",
