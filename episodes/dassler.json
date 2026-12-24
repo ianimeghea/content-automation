@@ -124,7 +124,7 @@
   {
    "at": "laundry",
    "big": "LAUNDRY ROOM",
-   "q": "shoemaker workshop"
+   "q": "cobbler tools"
   },
   {
    "at": "roles",
@@ -157,7 +157,7 @@
    "at": "war",
    "big": "FALLOUT",
    "sub": "1940s",
-   "q": "Germany 1945 ruins town"
+   "q": "Nuremberg 1945 destroyed old town"
   },
   {
    "at": "why",
@@ -169,7 +169,7 @@
    "big": "THE SPLIT",
    "sub": "1948",
    "hit": true,
-   "q": "Aurach (Regnitz)"
+   "q": "Aurach Herzogenaurach"
   },
   {
    "at": "puma",
@@ -180,7 +180,7 @@
   {
    "at": "adidas",
    "big": "ADIDAS",
-   "q": "Adidas headquarters Herzogenaurach",
+   "q": "Adidas Laces Herzogenaurach",
    "sub": "Adi",
    "hit": true
   },
@@ -192,15 +192,14 @@
   {
    "at": "necks",
    "big": "BENT NECKS",
-   "q": "sneakers feet street",
-   "sub": "Herzogenaurach"
+   "q": "sneakers feet street"
   },
   {
    "at": "grave",
    "big": "NEVER FORGAVE",
    "sub": "Opposite ends",
    "hit": true,
-   "q": "old cemetery Germany graves"
+   "q": "Friedhof Grabsteine"
   },
   {
    "at": "giants",
