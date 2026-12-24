@@ -1,0 +1,29 @@
+{
+ "music": {"bpm": 124, "chords": [[50, 53, 57], [51, 55, 58], [48, 51, 55], [50, 54, 57]], "drums": 1, "drop": 0},
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "lines": [
+  ["hook", "A Persian king once had the sea whipped. Three hundred times.", 0.25],
+  ["king", "In {four eighty BC|480 BC}, King Xerxes set out to invade Greece.", 0.15],
+  ["strait", "In his way: a strait of open sea called the Hellespont.", 0.2],
+  ["bridge", "So his engineers tied boats together into two giant bridges.", 0.2],
+  ["storm", "Then a storm smashed them to pieces.", 0.3],
+  ["rage", "Nobody says no to me. Not even water!", 0.35, "xerxes"],
+  ["lash", "So, says Herodotus, he sentenced the sea to three hundred lashes.", 0.2],
+  ["chain", "Men threw shackles into the waves, and reportedly branded it with hot irons.", 0.25],
+  ["bad", "Bad sea. Very bad sea.", 0.35, "whipper"],
+  ["heads", "The bridge builders had it worse. They lost their heads.", 0.3],
+  ["ships", "He rebuilt with hundreds of ships. His army took seven days to cross.", 0.25],
+  ["salamis", "Months later, at Salamis, the Greeks lured his fleet into a narrow strait.", 0.15],
+  ["throne", "Xerxes watched from a throne on a hill, as scribes took notes.", 0.2],
+  ["smash", "His navy was crushed.", 0.3],
+  ["scribe", "Scribes! Do not write this down.", 0.35, "xerxes"],
+  ["end", "The sea never apologized.", 0.7]
+ ],
+ "cast": {
+  "xerxes": {"ref": "rage", "tempo": 1.05},
+  "whipper": {"ref": "deadpan", "tempo": 1.05}
+ },
+ "channel": "hgw"
+}
