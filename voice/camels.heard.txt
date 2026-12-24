@@ -1,0 +1,16 @@
+camels hook 0.12 3.47 |  In 1856, the U.S. Army bought camels. On purpose?
+camels plan 3.89 2.99 |  The plan hall supplies across the desert southwest.
+camels ship 7.03 2.63 |  Dozens of camels sailed across the Atlantic to Texas.
+camels loads 9.8 2.62 |  They carried heavy loads and went days without water.
+camels horses 12.58 3.33 |  The horses, terrified, the smell alone sent them running.
+camels war 16.11 3.64 |  Then came the Civil War. The camels were sold or wandered off.
+camels reroll 20.1 1.13 |  So let's reroll.
+camels yes 21.73 3.25 |  This time, the army loves them and orders a thousand more.
+camels mail 25.18 3.74 |  By 1870, the mail crosses the desert by Camel Express.
+camels cowboys 29.07 3.68 |  Cowboys become camel boys, duels at high noon get a lot taller.
+camels sheriff 32.95 2.22 |  This town ain't big enough for both our humps.
+camels route 35.47 3.41 |  Route 66 opens as a camel trail with hay drive-throughs.
+camels truck 39.03 3.24 |  Pick up trucks never catch on. Camels don't need gas.
+camels movie 42.48 2.96 |  and every Western ends riding into the sunset on a camel.
+camels end 45.74 6.0 |  Back in our timeline, runaway camels roamed the desert for years, still scaring horses. On purpose...
+== camels 52.44
