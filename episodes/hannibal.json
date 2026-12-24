@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    47,
+    54,
+    59
+   ],
+   [
+    43,
+    50,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Hannibal could have taken Rome. He just... didn't.",
+   0.3
+  ],
+  [
+   "alps",
+   "He'd marched war elephants over the Alps.",
+   0.15
+  ],
+  [
+   "cannae",
+   "Then at Cannae, in {two sixteen BC|216 BC}, he crushed a giant Roman army.",
+   0.2
+  ],
+  [
+   "dine",
+   "The story goes, his cavalry chief said: march now, and in five days we dine in Rome.",
+   0.2
+  ],
+  [
+   "think",
+   "Hannibal said: let me think about it.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "yes",
+   "This time, Hannibal says yes. Five days later, dinner in Rome.",
+   0.2
+  ],
+  [
+   "rent",
+   "Rome becomes a small town that pays Carthage rent.",
+   0.15
+  ],
+  [
+   "ships",
+   "Carthage wants customers, not legions. Merchant ships everywhere.",
+   0.15
+  ],
+  [
+   "purple",
+   "Their famous purple dye goes cheap. Everyone dresses like a king.",
+   0.15
+  ],
+  [
+   "punic",
+   "No Latin means no Spanish, no French. Europe speaks Punic.",
+   0.2
+  ],
+  [
+   "bus",
+   "By the year {one thousand|1000}, elephants are the buses.",
+   0.2
+  ],
+  [
+   "late",
+   "The number nine elephant is late. Again.",
+   0.3,
+   "commuter"
+  ],
+  [
+   "ruins",
+   "Today, tourists visit the ruins of a little village called Rome.",
+   0.3
+  ],
+  [
+   "end",
+   "Back in our timeline, Hannibal waited, and Rome won. His cavalry chief got history's longest I told you so.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "commuter": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
