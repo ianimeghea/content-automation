@@ -1,0 +1,16 @@
+hannibal hook 0.12 3.1 |  Hannibal could have taken Rome, he just didn't.
+hannibal alps 3.52 2.02 |  He'd marched war elephants over the Alps.
+hannibal cannae 5.68 4.06 |  Then at Canet in 216 BC, he crushed a giant Roman army.
+hannibal dine 9.94 4.96 |  The story goes, his cavalry chief said, March now, and in five days we dine in Rome.
+hannibal think 15.11 2.05 |  Hannibal said, let me think about it.
+hannibal reroll 17.5 1.13 |  So let's reroll.
+hannibal yes 19.13 4.08 |  This time, Hannibal says yes, five days later, dinner in Rome.
+hannibal rent 23.41 2.79 |  Rome becomes a small town that pays Carthage rent.
+hannibal ships 26.35 3.33 |  Carthage wants customers, not legions, merchant ships everywhere.
+hannibal purple 29.83 3.64 |  Their famous purple dye goes cheap. Everyone dresses like a king.
+hannibal punic 33.62 4.05 |  No Latin means no Spanish, no French, Europe speaks Punic.
+hannibal bus 37.88 2.52 |  By the year 1000, elephants are the buses.
+hannibal late 40.59 2.54 |  The number 9 elephant is late.
+hannibal ruins 43.43 3.19 |  Today, tourists visit the ruins of a little village called Rome.
+hannibal end 46.91 5.66 |  Back in our timeline, Hannibal waited, and Rome won. His cavalry chief got history's longest I told you so.
+== hannibal 53.28
