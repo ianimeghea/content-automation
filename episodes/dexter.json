@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "A millionaire faked his own death. Just to watch his own funeral.",
+   0.25
+  ],
+  [
+   "cash",
+   "Timothy Dexter got rich buying paper money everyone thought was worthless.",
+   0.15
+  ],
+  [
+   "paid",
+   "Then the government paid it back.",
+   0.3
+  ],
+  [
+   "coal",
+   "The story goes, rivals told him to ship coal to Newcastle. A coal town.",
+   0.2
+  ],
+  [
+   "rival",
+   "Brilliant idea, Tim.",
+   0.35,
+   "rival"
+  ],
+  [
+   "strike",
+   "His ships arrived during a miners' strike. The coal sold.",
+   0.3
+  ],
+  [
+   "pans",
+   "Then he shipped bed warmers to the tropics.",
+   0.15
+  ],
+  [
+   "ladle",
+   "Sugar makers bought them. As ladles.",
+   0.3
+  ],
+  [
+   "lord",
+   "So he called himself Lord, and filled his yard with about forty wooden statues.",
+   0.15
+  ],
+  [
+   "self",
+   "One was of himself.",
+   0.35
+  ],
+  [
+   "book",
+   "He wrote a book with almost no punctuation.",
+   0.15
+  ],
+  [
+   "page",
+   "So a later edition added a page of just punctuation.",
+   0.2
+  ],
+  [
+   "pepper",
+   "Pepper and salt it as you please!",
+   0.35,
+   "dexter"
+  ],
+  [
+   "fake",
+   "Then, the fake funeral. About three thousand people came.",
+   0.25
+  ],
+  [
+   "cry",
+   "Then he showed up alive, and complained his wife hadn't cried enough.",
+   0.3
+  ],
+  [
+   "end",
+   "When he died for real, in {eighteen oh six|1806}, it was his second funeral.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "rival": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  },
+  "dexter": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
