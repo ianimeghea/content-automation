@@ -1,0 +1,17 @@
+bridge hook 0.12 4.41 |  In 1502, Leonardo da Vinci sent the Ottoman Sultan a bridge design.
+bridge horn 4.83 4.31 |  The Sultan by is it the second wanted a bridge across Istanbul's Golden Horn.
+bridge arch 9.29 4.35 |  Leonardo drew one giant flat stone arch, about 240 meters.
+bridge ships 13.79 2.68 |  High enough for sailing ships to pass right underneath.
+bridge longest 16.62 2.06 |  It would have been the longest bridge in the world.
+bridge no 18.88 1.52 |  The Sultan said no thanks.
+bridge reroll 20.75 1.13 |  So let's reroll.
+bridge yes 22.37 4.04 |  This time he says yes. Leonardo Pax's notebooks for Istanbul.
+bridge built 26.62 4.56 |  By 1510, the arch is done. Ships sail under, camels walk over.
+bridge more 31.38 2.63 |  Now the Sultan wants everything else in those notebooks.
+bridge fly 34.16 3.58 |  Flying machines over the boss for us, mostly landing in the boss for us.
+bridge sultan 37.94 3.2 |  Another bridge to Asia and make it bigger.
+bridge asia 41.44 3.72 |  By 1520, a giant bridge links Europe and Asia.
+bridge mona 45.31 3.3 |  The Mona Lisa gets painted in Istanbul, holding a Turkish coffee.
+bridge italy 48.81 2.26 |  Today, Italy still asks for her back.
+bridge end 51.37 5.93 |  Back in our timeline, his bridge did get built. In 2001, in Norway, over a highway,
+== bridge 58.01
