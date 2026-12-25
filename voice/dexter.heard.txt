@@ -1,0 +1,17 @@
+dexter hook 0.12 3.09 |  A millionaire faked his own death, just to watch his own funeral.
+dexter cash 3.46 3.47 |  Timothy Dexter got rich buying paper money everyone thought was worthless.
+dexter paid 7.08 1.52 |  Then the government paid it back.
+dexter coal 8.91 3.9 |  The story goes rivals told him to ship Cole to Newcastle, a coal town.
+dexter rival 13.0 1.39 |  Brilliant Idea, Tim.
+dexter strike 14.74 3.26 |  His ships arrived during a minor strike. The coal sold.
+dexter pans 18.3 2.13 |  Then he shipped bed warmers to the tropics.
+dexter ladle 20.59 2.04 |  Sugar makers bought them as ladles.
+dexter lord 22.93 4.1 |  So he called himself Lord and filled his yard with about 40 wooden statues.
+dexter self 27.18 1.06 |  One was of himself.
+dexter book 28.59 1.98 |  He wrote a book with almost no punctuation.
+dexter page 30.72 2.69 |  So a later edition added a page of just punctuation.
+dexter pepper 33.61 2.65 |  Pepper and salt it as you please.
+dexter fake 36.61 3.66 |  Then the fake funeral, about 3,000 people came.
+dexter cry 40.52 3.07 |  Then he showed up alive and complained his wife hadn't cried enough.
+dexter end 43.89 3.07 |  When he died for real in 1806, it was his second funeral.
+== dexter 47.67
