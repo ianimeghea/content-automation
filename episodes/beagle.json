@@ -1,0 +1,22 @@
+{
+ "channel": "rr",
+ "music": {"bpm": 120, "chords": [[48, 55, 60], [45, 52, 57], [41, 48, 53], [43, 50, 55]], "drums": 1, "drop": 0},
+ "lines": [
+  ["hook", "Darwin nearly missed his famous voyage. Because of his nose.", 0.3],
+  ["ship", "In {eighteen thirty-one|1831}, Captain FitzRoy needed a naturalist for the Beagle.", 0.15],
+  ["face", "But FitzRoy believed you could judge a man's character by his face.", 0.15],
+  ["nose", "And he doubted anyone with that nose had the energy for the trip.", 0.25],
+  ["yes", "Luckily, he said yes. Darwin sailed, and changed biology forever.", 0.35],
+  ["reroll", "So let's reroll.", 0.5],
+  ["no", "This time, FitzRoy trusts the nose. Rejected.", 0.2],
+  ["parson", "Darwin becomes a quiet country parson, like his father wanted.", 0.15],
+  ["beetles", "He fills the house with beetles. Thousands of beetles.", 0.2],
+  ["wallace", "In {eighteen fifty-eight|1858}, Alfred Russel Wallace cracks natural selection. Solo.", 0.15],
+  ["ring", "Wallace's theory of evolution. Lovely ring to it.", 0.3, "wallace"],
+  ["catch", "Meanwhile, FitzRoy's nose test catches on.", 0.15],
+  ["uni", "By {nineteen hundred|1900}, nose reading is taught at university.", 0.15],
+  ["scan", "Today, every job interview ends with a nose scan.", 0.35],
+  ["end", "Back in our timeline, Darwin later joked that his nose had spoken falsely.", 0.7]
+ ],
+ "cast": {"wallace": {"ref": "eager", "tempo": 1.05}}
+}
