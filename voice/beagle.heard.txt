@@ -1,0 +1,16 @@
+beagle hook 0.12 3.05 |  Darwin nearly missed his famous voyage because of his nose.
+beagle ship 3.47 4.14 |  In 1831, Captain Fitzroy needed a naturalist for the Beagle.
+beagle face 7.76 3.24 |  But Fitzroy believed you could judge a man's character by his face.
+beagle nose 11.15 2.99 |  and he doubted anyone with that nose had the energy for the trip.
+beagle yes 14.39 4.12 |  Luckily, he said yes, Darwin sailed and changed biology forever.
+beagle reroll 18.86 1.13 |  So let's reroll.
+beagle no 20.49 3.35 |  This time, Fitzroy trusts the nose, rejected.
+beagle parson 24.04 3.41 |  Darwin becomes a quiet country person, like his father wanted.
+beagle beetles 27.6 2.75 |  He fills the house with beetles, thousands of beetles.
+beagle wallace 30.55 4.97 |  In 1858, Alfred Russell Wallace cracks natural selection. So low.
+beagle ring 35.67 3.0 |  Wallace's theory of evolution, lovely ring to it.
+beagle catch 38.97 3.11 |  Meanwhile, Fitzroy's nose test catches on.
+beagle uni 42.22 2.92 |  By 1900, nose reading is taught at university.
+beagle scan 45.3 2.79 |  Today, every job interview ends with a nose scan.
+beagle end 48.44 3.87 |  Back in our timeline, Darwin later joked that his nose had spoken falsely.
+== beagle 53.01
