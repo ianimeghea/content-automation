@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {fifteen oh two|1502}, Leonardo da Vinci sent the Ottoman Sultan a bridge design.",
+   0.3
+  ],
+  [
+   "horn",
+   "Sultan Bayezid the Second wanted a bridge across Istanbul's Golden Horn.",
+   0.15
+  ],
+  [
+   "arch",
+   "Leonardo drew one giant, flat stone arch. About {two hundred forty|240} metres.",
+   0.15
+  ],
+  [
+   "ships",
+   "High enough for sailing ships to pass right underneath.",
+   0.15
+  ],
+  [
+   "longest",
+   "It would have been the longest bridge in the world.",
+   0.2
+  ],
+  [
+   "no",
+   "The Sultan said no thanks.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "yes",
+   "This time, he says yes. Leonardo packs his notebooks for Istanbul.",
+   0.2
+  ],
+  [
+   "built",
+   "By {fifteen ten|1510}, the arch is done. Ships sail under, camels walk over.",
+   0.2
+  ],
+  [
+   "more",
+   "Now the Sultan wants everything else in those notebooks.",
+   0.15
+  ],
+  [
+   "fly",
+   "Flying machines over the Bosphorus. Mostly landing in the Bosphorus.",
+   0.2
+  ],
+  [
+   "sultan",
+   "Another bridge. To Asia. And make it bigger.",
+   0.3,
+   "sultan"
+  ],
+  [
+   "asia",
+   "By {fifteen twenty|1520}, a giant bridge links Europe and Asia.",
+   0.15
+  ],
+  [
+   "mona",
+   "The Mona Lisa gets painted in Istanbul, holding a Turkish coffee.",
+   0.2
+  ],
+  [
+   "italy",
+   "Today, Italy still asks for her back.",
+   0.3
+  ],
+  [
+   "end",
+   "Back in our timeline, his bridge did get built. In {two thousand one|2001}. In Norway. Over a highway.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "sultan": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
