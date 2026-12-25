@@ -1,0 +1,29 @@
+{
+ "music": {"bpm": 118, "chords": [[50, 53, 57], [46, 50, 53], [48, 52, 55], [45, 49, 52]], "drums": 1, "drop": 0},
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  ["hook", "In {eighteen seventy-six|1876}, it rained meat. In Kentucky.", 0.25],
+  ["sky", "March third. A clear sky over Bath County.", 0.15],
+  ["soap", "Mrs. Crouch was outside, making soap.", 0.2],
+  ["fall", "Then chunks of red meat came down. Like snowflakes.", 0.3],
+  ["snow", "That is not snow.", 0.35, "crouch"],
+  ["size", "Some pieces were three or four inches wide. They stuck to the fences.", 0.2],
+  ["taste", "So, naturally, two men tasted it.", 0.3],
+  ["chew", "Mutton. Maybe venison.", 0.35, "taster"],
+  ["algae", "One expert declared it wasn't meat at all. Just a kind of algae, called nostoc.", 0.2],
+  ["micro", "Then the microscopes came out. Lung. Muscle. Cartilage.", 0.3],
+  ["blame", "A Louisville doctor blamed vultures.", 0.2],
+  ["vomit", "Vultures throw up to lighten up for take-off. When one starts, the rest may follow.", 0.25],
+  ["flock", "A whole flock! Vomiting! In formation!", 0.35, "doc"],
+  ["open", "Nobody saw any birds that day. So the case is still open.", 0.25],
+  ["end", "But most likely, two men tasted vulture vomit. And called it mutton.", 0.7]
+ ],
+ "cast": {
+  "crouch": {"ref": "lady", "tempo": 1.05},
+  "taster": {"ref": "gruff", "tempo": 1.05},
+  "doc": {"ref": "doctor", "tempo": 1.05}
+ }
+}
