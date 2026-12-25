@@ -1,0 +1,16 @@
+meat hook 0.12 3.28 |  In 1876, it rained meat in Kentucky.
+meat sky 3.65 2.52 |  March 3rd, a clear sky over Bath County.
+meat soap 6.31 2.15 |  Mrs. Crouch was outside, making soap.
+meat fall 8.66 3.04 |  Then chunks of red meat came down, like snowflakes.
+meat snow 12.0 1.1 |  That is not snow.
+meat size 13.45 3.8 |  Some pieces were three or four inches wide. They stuck to the fences.
+meat taste 17.46 2.28 |  So naturally, two men tasted it.
+meat chew 20.04 1.2 |  Mutton, maybe venison?
+meat algae 21.59 4.61 |  One expert declared it wasn't meat at all. Just a kind of algae, called nastock.
+meat micro 26.4 3.89 |  Then the microscopes came out, lung, muscle, cartilage,
+meat blame 30.58 1.75 |  A Louisville doctor blamed vultures.
+meat vomit 32.54 4.45 |  Vultures throw up to lighten up for takeoff, when one starts the rest may follow.
+meat flock 37.23 2.52 |  a whole flock vomiting in formation.
+meat open 40.1 3.0 |  Nobody saw any birds that day, so the case is still open.
+meat end 43.35 4.13 |  But most likely, two men tasted vulture vomit, and called it mutton.
+== meat 48.17
