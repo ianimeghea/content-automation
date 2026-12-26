@@ -1,0 +1,16 @@
+robots hook 0.12 3.13 |  In 1206, an engineer built a robot band for parties.
+robots who 3.55 3.7 |  Al Jazeera was chief engineer to a prince in what is now Turkey.
+robots soap 7.41 3.59 |  His robot servant poured water, then offered you soap and a towel.
+robots band 11.19 3.21 |  His robot band played from a boat at royal drinking parties.
+robots clock 14.55 2.98 |  plus an elephant clock that banged a drum every half hour.
+robots party 17.78 2.1 |  And the robots, they stayed at the party.
+robots reroll 20.23 1.13 |  So let's re-roll.
+robots chores 21.86 2.54 |  This time the Prince asks, can they do chores?
+robots tea 24.6 3.06 |  By 1220, robots pour tea in every palace.
+robots camels 27.81 2.75 |  Clockwork camels haul caravans along the Silk Road.
+robots spit 30.71 2.08 |  Wonderful. It still spits.
+robots tour 33.09 3.67 |  By 1400, robot bands tour from Cairo to Venice.
+robots square 36.91 3.17 |  Every town gets an elephant clock, nobody is late again.
+robots dayoff 40.28 2.85 |  By 1500, a robot asks for a day off.
+robots end 43.48 5.95 |  Back in our timeline, smart speakers took 800 more years, and mostly we asked them to play music.
+== robots 50.13
