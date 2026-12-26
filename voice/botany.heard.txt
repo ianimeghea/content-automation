@@ -1,0 +1,15 @@
+botany hook 0.12 3.79 |  In 1788, France reached Australia. Just days too late.
+botany ships 4.21 3.89 |  Explore La Peruse sailed into Botany Bay with two ships on a science voyage.
+botany brits 8.26 3.12 |  But the British first fleet had beaten him there by about a week.
+botany polite 11.53 3.21 |  So he stayed polite, camped for six weeks, and sailed away.
+botany reroll 15.08 1.13 |  So let's reroll.
+botany first 16.71 4.31 |  This time the French arrive first and plant a flag just in case.
+botany beach 21.22 3.24 |  When the British arrive, someone's selling croissants on the beach.
+botany officer 24.66 2.47 |  Right. Has anyone got a map of New Zealand?
+botany vines 27.44 3.32 |  By 1800, vineyards cover the hills around Sydney.
+botany boules 30.91 1.81 |  the National Sport Beach Pitonk.
+botany snails 32.92 2.17 |  every backyard barbecue grill snails.
+botany opera 35.29 3.17 |  Sydney's famous opera house shaped like a croissant.
+botany bonjour 38.65 2.45 |  and every Australian says, bonjour mates!
+botany end 41.45 5.22 |  Back in our timeline, La Peru sailed off and vanished. His last letters went home by British ships.
+== botany 47.37
