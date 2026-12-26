@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {twelve oh six|1206}, an engineer built a robot band. For parties.",
+   0.3
+  ],
+  [
+   "who",
+   "His name was al-Jazari, chief engineer to a prince in what is now Turkey.",
+   0.15
+  ],
+  [
+   "soap",
+   "He built a robot servant that poured water, then offered you soap and a towel.",
+   0.2
+  ],
+  [
+   "band",
+   "His robot band played from a boat at royal drinking parties.",
+   0.15
+  ],
+  [
+   "pegs",
+   "And the drummer's beat could reportedly be changed, by moving little pegs.",
+   0.2
+  ],
+  [
+   "clock",
+   "Plus an elephant clock, whose driver banged a drum every half hour.",
+   0.25
+  ],
+  [
+   "party",
+   "The prince had it all written down in a book. And the robots stayed at the party.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "chores",
+   "This time, the prince asks: can they do chores?",
+   0.2
+  ],
+  [
+   "tea",
+   "By {twelve twenty|1220}, robot servants pour tea in every palace.",
+   0.15
+  ],
+  [
+   "camels",
+   "Clockwork camels haul caravans along the Silk Road.",
+   0.15
+  ],
+  [
+   "spit",
+   "Wonderful. It still spits.",
+   0.3,
+   "trader"
+  ],
+  [
+   "tour",
+   "By {fourteen hundred|1400}, robot bands tour from Cairo to Venice.",
+   0.15
+  ],
+  [
+   "square",
+   "Every town square gets a giant elephant clock. Nobody is ever late again.",
+   0.2
+  ],
+  [
+   "dayoff",
+   "By {fifteen hundred|1500}, the first robot asks for a day off.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, smart speakers took another eight hundred years. And mostly, we ask them to play music.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "trader": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
