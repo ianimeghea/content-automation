@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    48,
+    51,
+    55
+   ],
+   [
+    44,
+    48,
+    51
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {the fifteen hundreds|the 1500s}, a French court put rats on trial. With a lawyer.",
+   0.25
+  ],
+  [
+   "barley",
+   "Near Autun, rats had eaten the barley crop.",
+   0.15
+  ],
+  [
+   "summon",
+   "So the church court summoned them. In person.",
+   0.25
+  ],
+  [
+   "enter",
+   "Bring in the accused!",
+   0.4,
+   "judge"
+  ],
+  [
+   "nobody",
+   "Nobody came.",
+   0.3
+  ],
+  [
+   "lawyer",
+   "Their lawyer, Chassenée, objected.",
+   0.15
+  ],
+  [
+   "villages",
+   "His clients lived in many villages. One summons was not enough.",
+   0.2
+  ],
+  [
+   "parish",
+   "So it was read from the pulpit, in every parish.",
+   0.2
+  ],
+  [
+   "dear",
+   "Dear rats. Please come to court.",
+   0.35,
+   "priest"
+  ],
+  [
+   "still",
+   "Still, no rats.",
+   0.3
+  ],
+  [
+   "cats",
+   "Then the lawyer explained. The roads were full of cats.",
+   0.2
+  ],
+  [
+   "fear",
+   "My clients fear for their lives! Who will protect them from the cats?",
+   0.35,
+   "chass"
+  ],
+  [
+   "safe",
+   "He demanded safe passage. A promise the villagers' cats would not attack.",
+   0.2
+  ],
+  [
+   "record",
+   "There's no clear record of a verdict. As far as we know, the rats never came.",
+   0.25
+  ],
+  [
+   "judge",
+   "Their lawyer became the top judge of Provence.",
+   0.25
+  ],
+  [
+   "end",
+   "The barley, however, was never seen again.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "judge": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "priest": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  },
+  "chass": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ }
+}
