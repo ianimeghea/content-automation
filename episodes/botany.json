@@ -1,0 +1,109 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    40,
+    47,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {seventeen eighty-eight|1788}, France reached Australia. Just days too late.",
+   0.3
+  ],
+  [
+   "ships",
+   "Explorer La Pérouse sailed into Botany Bay with two ships, on a science voyage.",
+   0.15
+  ],
+  [
+   "brits",
+   "But the British First Fleet had beaten him there by about a week.",
+   0.15
+  ],
+  [
+   "polite",
+   "So he stayed polite, camped for six weeks, and sailed away.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "first",
+   "This time, the French arrive first. And plant a flag, just in case.",
+   0.2
+  ],
+  [
+   "beach",
+   "When the British arrive, someone's selling croissants on the beach.",
+   0.2
+  ],
+  [
+   "officer",
+   "Right. Has anyone got a map of New Zealand?",
+   0.3,
+   "officer"
+  ],
+  [
+   "vines",
+   "By {eighteen hundred|1800}, vineyards cover the hills around Sydney.",
+   0.15
+  ],
+  [
+   "boules",
+   "The national sport? Beach pétanque.",
+   0.2
+  ],
+  [
+   "snails",
+   "Every backyard barbecue grills snails.",
+   0.2
+  ],
+  [
+   "opera",
+   "Sydney's famous opera house? Shaped like a croissant.",
+   0.2
+  ],
+  [
+   "bonjour",
+   "And every Australian says: bonjour, mate.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, La Pérouse sailed off and vanished. His last letters went home by British ship.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "officer": {
+   "ref": "officer",
+   "tempo": 1.05
+  }
+ }
+}
