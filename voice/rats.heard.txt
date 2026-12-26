@@ -1,0 +1,17 @@
+rats hook 0.12 3.56 |  in the 1500s of French court put rats on trial with a lawyer.
+rats barley 3.93 2.4 |  Near Aten, rats had eaten the barley crop.
+rats summon 6.48 2.16 |  So the church courts summoned them in person.
+rats enter 8.89 1.78 |  Bring in the accused.
+rats nobody 11.07 0.88 |  Nobody came.
+rats lawyer 12.25 2.21 |  Their lawyer, Chassani, objected.
+rats villages 14.61 3.51 |  His clients lived in many villages. One summons was not enough.
+rats parish 18.32 2.28 |  So it was read from the pulpit in every parish.
+rats dear 20.8 2.27 |  Dear rats, please come to court.
+rats still 23.43 0.96 |  Still no rats.
+rats cats 24.69 2.66 |  Then the lawyer explained the roads were full of cats.
+rats fear 27.55 3.88 |  my clients fear for their lives. Who will protect them from the cats?
+rats safe 31.79 4.02 |  He demanded safe passage, a promise the villagers' cats would not attack.
+rats record 36.01 4.01 |  there's no clear record of a verdict. As far as we know, the rats never came.
+rats judge 40.27 2.28 |  Their lawyer became the top judge of Provence.
+rats end 42.8 2.25 |  The barley, however, was never seen again.
+== rats 45.75
