@@ -35,32 +35,27 @@
   ],
   [
    "who",
-   "His name was al-Jazari, chief engineer to a prince in what is now Turkey.",
+   "Al-Jazari was chief engineer to a prince, in what is now Turkey.",
    0.15
   ],
   [
    "soap",
-   "He built a robot servant that poured water, then offered you soap and a towel.",
+   "His robot servant poured water, then offered you soap and a towel.",
    0.2
   ],
   [
    "band",
-   "His robot band played from a boat at royal drinking parties.",
+   "His robot band played from a boat, at royal drinking parties.",
    0.15
   ],
   [
-   "pegs",
-   "And the drummer's beat could reportedly be changed, by moving little pegs.",
-   0.2
-  ],
-  [
    "clock",
-   "Plus an elephant clock, whose driver banged a drum every half hour.",
+   "Plus an elephant clock that banged a drum every half hour.",
    0.25
   ],
   [
    "party",
-   "The prince had it all written down in a book. And the robots stayed at the party.",
+   "And the robots? They stayed at the party.",
    0.35
   ],
   [
@@ -75,7 +70,7 @@
   ],
   [
    "tea",
-   "By {twelve twenty|1220}, robot servants pour tea in every palace.",
+   "By {twelve twenty|1220}, robots pour tea in every palace.",
    0.15
   ],
   [
@@ -96,17 +91,17 @@
   ],
   [
    "square",
-   "Every town square gets a giant elephant clock. Nobody is ever late again.",
+   "Every town gets an elephant clock. Nobody is late again.",
    0.2
   ],
   [
    "dayoff",
-   "By {fifteen hundred|1500}, the first robot asks for a day off.",
+   "By {fifteen hundred|1500}, a robot asks for a day off.",
    0.35
   ],
   [
    "end",
-   "Back in our timeline, smart speakers took another eight hundred years. And mostly, we ask them to play music.",
+   "Back in our timeline, smart speakers took eight hundred more years. And mostly, we ask them to play music.",
    0.7
   ]
  ],
