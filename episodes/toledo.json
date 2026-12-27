@@ -1,0 +1,137 @@
+{
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "cast": {
+  "mason": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "two": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  },
+  "mich": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ },
+ "lines": [
+  [
+   "hook",
+   "In {eighteen thirty-five|1835}, Ohio and Michigan went to war. Over Toledo.",
+   0.3
+  ],
+  [
+   "strip",
+   "Both claimed a strip of land, with the little town of Toledo on it.",
+   0.2
+  ],
+  [
+   "armies",
+   "Ohio sent about six hundred militiamen. Michigan sent about a thousand.",
+   0.2
+  ],
+  [
+   "ours",
+   "Toledo is ours! Charge!",
+   0.3,
+   "mason"
+  ],
+  [
+   "river",
+   "Mostly, they stood across a river, and yelled insults.",
+   0.2
+  ],
+  [
+   "battle",
+   "In the one real battle, Michigan men fired over the heads of Ohio surveyors.",
+   0.15
+  ],
+  [
+   "hit",
+   "Nobody was hit.",
+   0.3
+  ],
+  [
+   "blood",
+   "The only blood of the war was spilled by a man named Two Stickney.",
+   0.2
+  ],
+  [
+   "two",
+   "Yes. Two. My brother is One.",
+   0.35,
+   "two"
+  ],
+  [
+   "knife",
+   "He stabbed a Michigan sheriff, with a pen knife. The sheriff lived.",
+   0.3
+  ],
+  [
+   "congress",
+   "Then Congress stepped in, and gave Toledo to Ohio.",
+   0.2
+  ],
+  [
+   "prize",
+   "As a consolation prize, Michigan got most of the Upper Peninsula.",
+   0.2
+  ],
+  [
+   "snow",
+   "A Detroit paper called it a land of perpetual snows.",
+   0.15
+  ],
+  [
+   "mad",
+   "We wanted Toledo!",
+   0.3,
+   "mich"
+  ],
+  [
+   "copper",
+   "Then they found copper. And iron. Mountains of it.",
+   0.2
+  ],
+  [
+   "rich",
+   "For forty years, Michigan was America's biggest copper producer.",
+   0.3
+  ],
+  [
+   "end",
+   "So Ohio won the war. And got Toledo.",
+   0.7
+  ]
+ ]
+}
