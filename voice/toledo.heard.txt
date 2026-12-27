@@ -1,0 +1,18 @@
+toledo hook 0.12 3.8 |  In 1835 Ohio and Michigan went to war. Over Toledo.
+toledo strip 4.22 3.1 |  Both claimed a strip of land, with the little town of Toledo on it.
+toledo armies 7.52 3.77 |  Ohio sent about 600 militiamen. Michigan sent about a thousand.
+toledo ours 11.49 2.52 |  Toledo is ours charge.
+toledo river 14.31 3.02 |  Mostly, they stood across a river and yelled insults.
+toledo battle 17.53 4.14 |  In the one real battle, Michigan men fired over the heads of Ohio surveyors.
+toledo hit 21.82 0.86 |  Nobody was hit.
+toledo blood 22.98 3.17 |  The only blood of the war was spilled by a man named Two Stickney.
+toledo two 26.35 2.62 |  Yes, two, my brother is one.
+toledo knife 29.32 3.85 |  He stabbed a Michigan sheriff with a pen knife. The sheriff lived.
+toledo congress 33.47 2.88 |  Then Congress stepped in and gave Toledo to Ohio.
+toledo prize 36.55 3.27 |  As a consolation prize, Michigan got most of the upper peninsula.
+toledo snow 40.02 2.76 |  A Detroit paper called it a Land of Perpetual Snows.
+toledo mad 42.93 1.35 |  We wanted Toledo!
+toledo copper 44.58 2.78 |  Then they found copper and iron, mountains of it.
+toledo rich 47.56 3.36 |  For 40 years, Michigan was America's biggest copper producer.
+toledo end 51.22 2.48 |  So Ohio won the war and got Toledo.
+== toledo 54.4
