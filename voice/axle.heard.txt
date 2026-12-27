@@ -1,0 +1,16 @@
+axle hook 0.12 4.42 |  1,500 years ago, people in Mexico had wheels. They put them on clay dogs.
+axle toys 4.84 4.26 |  In Veracruz, potters made little dogs and jaguars that rolled on four wheels.
+axle maybe 9.26 3.38 |  Toys? Sacred offerings? Archaeologists still argue.
+axle why 12.83 3.9 |  But there were no horses or oxen to pull a cart, just mountains and jungle.
+axle backs 16.88 2.04 |  so every load went on someone's back.
+axle reroll 19.28 1.13 |  So let's re-roll.
+axle porter 20.9 3.23 |  This time, a tired porter stares at a rolling clay dog.
+axle unfair 24.28 2.54 |  Why does the dog get wheels? And I don't?
+axle barrows 27.12 3.72 |  By 600, wheelbarrows haul stone to every pyramid.
+axle roads 31.0 4.21 |  The Maya already built smooth white roads. Now, hand carts race along them.
+axle pots 35.36 3.38 |  Potters wheels spin out 10 times the pots, markets overflow.
+axle mills 38.89 4.57 |  By 900, water wheels grind maize all day. Tortillas go industrial.
+axle clock 43.61 3.74 |  by 1200, a giant clockwork calendar ticks in every plaza.
+axle coin 47.55 2.42 |  And the little wheel dog, it's on every coin.
+axle end 50.32 5.51 |  Back in our timeline, the clay dogs sit in museums, wheels and all, going nowhere.
+== axle 56.53
