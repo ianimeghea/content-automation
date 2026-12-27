@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 124,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "cast": {
+  "peter": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "boyar": {
+   "ref": "nervous",
+   "tempo": 1.05
+  }
+ },
+ "lines": [
+  [
+   "hook",
+   "In {sixteen ninety-eight|1698}, Russia's tsar started taxing beards.",
+   0.3
+  ],
+  [
+   "trip",
+   "First, Peter the Great toured Europe, in disguise.",
+   0.2
+  ],
+  [
+   "fake",
+   "Fake name. Over two metres tall.",
+   0.25
+  ],
+  [
+   "ships",
+   "He worked in Dutch shipyards, and fell for all things Western.",
+   0.2
+  ],
+  [
+   "faces",
+   "Including shaved faces.",
+   0.3
+  ],
+  [
+   "home",
+   "Back home, his nobles threw him a welcome party.",
+   0.15
+  ],
+  [
+   "shears",
+   "Peter grabbed some shears, and cut off their beards. Himself.",
+   0.25
+  ],
+  [
+   "mine",
+   "My beard! I've had it for forty years!",
+   0.3,
+   "boyar"
+  ],
+  [
+   "tax",
+   "Soon, keeping a beard cost money.",
+   0.2
+  ],
+  [
+   "rich",
+   "Rich merchants paid up to a hundred rubles a year.",
+   0.2
+  ],
+  [
+   "peasant",
+   "Peasants paid a coin every time they entered a town.",
+   0.2
+  ],
+  [
+   "token",
+   "Payers got a copper token, with a beard on it.",
+   0.25
+  ],
+  [
+   "carry",
+   "No token? You could be fined, or arrested.",
+   0.2
+  ],
+  [
+   "show",
+   "Papers! Beard papers!",
+   0.35,
+   "peter"
+  ],
+  [
+   "catherine",
+   "Catherine the Great finally scrapped the tax in {seventeen seventy-two|1772}.",
+   0.25
+  ],
+  [
+   "end",
+   "Today, men still pay to keep their beards. They call it a barber.",
+   0.7
+  ]
+ ]
+}
