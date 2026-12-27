@@ -1,49 +1,254 @@
 {
  "channel": "rb",
  "format": "photo",
- "music": {"style": "library", "break": ["alone", "google"]},
+ "music": {
+  "style": "library",
+  "break": [
+   "alone",
+   "google"
+  ]
+ },
  "lines": [
-  ["hook", "Google was once for sale. For under a million dollars. And the buyer said no.", 0.2],
-  ["stanford", "In the late nineties, two Stanford students, Larry Page and Sergey Brin, built a search engine.", 0.15],
-  ["rank", "It ranked web pages by the links pointing to them. And it worked.", 0.15],
-  ["busy", "But it was eating their time. The story goes, they wanted to get back to their studies.", 0.2],
-  ["excite", "So they offered it to Excite, one of the biggest sites on the web.", 0.15],
-  ["price", "By most accounts, the asking price was about one million dollars.", 0.15],
-  ["khosla", "Excite backer Vinod Khosla reportedly got them down to seven hundred and fifty thousand.", 0.2],
-  ["bell", "Excite's boss, George Bell, still said no.", 0.3],
-  ["why", "He later said Page wanted one thing: rip out Excite's search, and put Google in.", 0.15],
-  ["culture", "Bell said he chose culture over opportunity.", 0.3],
-  ["alone", "So Google stayed on its own.", 0.15],
-  ["merge", "Excite merged with a cable internet company, At Home, in a deal worth billions.", 0.15],
-  ["bust", "Then the dot com bubble burst. In {two thousand one|2001}, Excite At Home went bankrupt.", 0.2],
-  ["ten", "The Excite name was sold for about ten million dollars.", 0.3],
-  ["google", "Google? In {two thousand four|2004}, it went public, worth about twenty-seven billion dollars.", 0.2],
-  ["two", "Twenty years later, its parent company passed two trillion.", 0.25],
-  ["end", "Under a million dollars. And they said no.", 0.6]
+  [
+   "hook",
+   "Google was once for sale. For under a million dollars. And the buyer said no.",
+   0.2
+  ],
+  [
+   "stanford",
+   "In the late nineties, two Stanford students, Larry Page and Sergey Brin, built a search engine.",
+   0.15
+  ],
+  [
+   "rank",
+   "It ranked web pages by the links pointing to them. And it worked.",
+   0.15
+  ],
+  [
+   "busy",
+   "But it was eating their time. The story goes, they wanted to get back to their studies.",
+   0.2
+  ],
+  [
+   "excite",
+   "So they offered it to Excite, one of the biggest sites on the web.",
+   0.15
+  ],
+  [
+   "price",
+   "By most accounts, the asking price was about one million dollars.",
+   0.15
+  ],
+  [
+   "khosla",
+   "Excite backer Vinod Khosla reportedly got them down to seven hundred and fifty thousand.",
+   0.2
+  ],
+  [
+   "bell",
+   "Excite's boss, George Bell, still said no.",
+   0.3
+  ],
+  [
+   "why",
+   "He later said Page wanted one thing: rip out Excite's search, and put Google in.",
+   0.15
+  ],
+  [
+   "culture",
+   "Bell said he chose culture over opportunity.",
+   0.3
+  ],
+  [
+   "alone",
+   "So Google stayed on its own.",
+   0.15
+  ],
+  [
+   "merge",
+   "Excite merged with a cable internet company, At Home, in a deal worth billions.",
+   0.15
+  ],
+  [
+   "bust",
+   "Then the dot com bubble burst. In {two thousand one|2001}, Excite At Home went bankrupt.",
+   0.2
+  ],
+  [
+   "ten",
+   "The Excite name was sold for about ten million dollars.",
+   0.3
+  ],
+  [
+   "google",
+   "Google? In {two thousand four|2004}, it went public, worth about twenty-seven billion dollars.",
+   0.2
+  ],
+  [
+   "two",
+   "Twenty years later, its parent company passed two trillion.",
+   0.25
+  ],
+  [
+   "end",
+   "Under a million dollars. And they said no.",
+   0.6
+  ]
  ],
  "shots": [
-  {"at": "hook", "q": "Larry Page and Sergey Brin", "big": "GOOGLE", "kick": "FOR SALE", "sub": "Late 1990s", "hit": true},
-  {"at": "hook", "w": "million", "q": "Googleplex Mountain View", "big": "UNDER $1 M"},
-  {"at": "hook", "w": "no", "big": "NO.", "same": true, "hit": true},
-  {"at": "stanford", "q": "Stanford University Main Quad", "big": "STANFORD", "sub": "Two PhD students"},
-  {"at": "stanford", "w": "Larry", "q": "Larry Page", "big": "LARRY PAGE"},
-  {"at": "stanford", "w": "Sergey", "q": "Sergey Brin", "big": "SERGEY BRIN"},
-  {"at": "rank", "q": "Google first production server", "big": "LINKS", "sub": "The idea behind PageRank"},
-  {"at": "busy", "q": "Gates Computer Science Building Stanford", "big": "NO TIME", "sub": "Back to their studies?"},
-  {"at": "excite", "q": "1990s personal computer CRT monitor", "big": "EXCITE", "sub": "A giant of the early web"},
-  {"at": "price", "q": "United States one hundred dollar bills", "big": "$1 MILLION", "kick": "ASKING PRICE", "count": true},
-  {"at": "khosla", "q": "Vinod Khosla", "big": "$750,000", "sub": "Vinod Khosla · Excite backer", "count": true},
-  {"at": "bell", "q": "Redwood City California", "big": "NO.", "sub": "Excite CEO George Bell", "hit": true},
-  {"at": "why", "q": "Larry Page 2009", "big": "RIP IT OUT", "sub": "Page's condition"},
-  {"at": "culture", "q": "Silicon Valley office building 1990s", "big": "CULTURE", "sub": "over opportunity"},
-  {"at": "alone", "q": "Google garage Menlo Park", "big": "UNSOLD"},
-  {"at": "merge", "q": "cable modem", "big": "BILLIONS", "sub": "Excite + @Home · 1999"},
-  {"at": "bust", "q": "NASDAQ MarketSite Times Square", "big": "DOT-COM CRASH"},
-  {"at": "bust", "w": "bankrupt", "big": "BANKRUPT", "sub": "Excite@Home · 2001", "same": true, "hit": true},
-  {"at": "ten", "q": "empty office cubicles", "big": "$10 M", "sub": "The Excite brand · 2001", "count": true},
-  {"at": "google", "q": "Googleplex sign", "big": "$27 BILLION", "sub": "Google goes public · 2004", "count": true},
-  {"at": "two", "q": "Google Bay View campus", "big": "$2 TRILLION", "sub": "Alphabet · 2024", "hit": true},
-  {"at": "end", "q": "Sergey Brin Larry Page Google", "big": "UNDER $1 M"},
-  {"at": "end", "w": "no", "big": "REJECTED", "same": true}
+  {
+   "at": "hook",
+   "q": "Larry Page and Sergey Brin",
+   "big": "GOOGLE",
+   "kick": "FOR SALE",
+   "sub": "Late 1990s",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "million",
+   "big": "UNDER $1 M",
+   "same": true
+  },
+  {
+   "at": "hook",
+   "w": "no",
+   "big": "NO.",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "stanford",
+   "q": "Stanford University Main Quad",
+   "big": "STANFORD",
+   "sub": "Two PhD students"
+  },
+  {
+   "at": "stanford",
+   "w": "Larry",
+   "q": "Larry Page",
+   "big": "LARRY PAGE"
+  },
+  {
+   "at": "stanford",
+   "w": "Sergey",
+   "q": "Sergey Brin",
+   "big": "SERGEY BRIN"
+  },
+  {
+   "at": "rank",
+   "q": "Google first production server",
+   "big": "LINKS",
+   "sub": "The idea behind PageRank"
+  },
+  {
+   "at": "busy",
+   "q": "Gates Computer Science Building Stanford",
+   "big": "NO TIME",
+   "sub": "Back to their studies?"
+  },
+  {
+   "at": "excite",
+   "q": "1990s personal computer CRT monitor",
+   "big": "EXCITE",
+   "sub": "A giant of the early web"
+  },
+  {
+   "at": "price",
+   "q": "United States one hundred dollar bills",
+   "big": "$1 MILLION",
+   "kick": "ASKING PRICE",
+   "count": true
+  },
+  {
+   "at": "khosla",
+   "q": "Vinod Khosla",
+   "big": "$750,000",
+   "sub": "Vinod Khosla · Excite backer",
+   "count": true
+  },
+  {
+   "at": "bell",
+   "big": "NO.",
+   "sub": "Excite CEO George Bell",
+   "hit": true,
+   "img": "File:Gateway 2000.jpg",
+   "focus": [
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "at": "why",
+   "big": "RIP IT OUT",
+   "sub": "Page's condition",
+   "img": "File:Google’s First Production Server.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "at": "culture",
+   "big": "CULTURE",
+   "sub": "over opportunity",
+   "same": true
+  },
+  {
+   "at": "alone",
+   "q": "Google garage Menlo Park",
+   "big": "UNSOLD"
+  },
+  {
+   "at": "merge",
+   "q": "cable modem",
+   "big": "BILLIONS",
+   "sub": "Excite + @Home · 1999"
+  },
+  {
+   "at": "bust",
+   "q": "NASDAQ MarketSite Times Square",
+   "big": "DOT-COM CRASH"
+  },
+  {
+   "at": "bust",
+   "w": "bankrupt",
+   "big": "BANKRUPT",
+   "sub": "Excite@Home · 2001",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "ten",
+   "big": "$10 M",
+   "sub": "The Excite brand · 2001",
+   "count": true,
+   "q": "for sale sign"
+  },
+  {
+   "at": "google",
+   "big": "$27 BILLION",
+   "sub": "Google goes public · 2004",
+   "count": true,
+   "img": "File:Larry Page in the European Parliament, 17.06.2009.jpg"
+  },
+  {
+   "at": "two",
+   "big": "$2 TRILLION",
+   "sub": "Alphabet · 2024",
+   "hit": true,
+   "img": "File:Googleplex HQ (cropped).jpg"
+  },
+  {
+   "at": "end",
+   "q": "Sergey Brin Larry Page Google",
+   "big": "UNDER $1 M"
+  },
+  {
+   "at": "end",
+   "w": "no",
+   "big": "REJECTED",
+   "same": true
+  }
  ]
 }
