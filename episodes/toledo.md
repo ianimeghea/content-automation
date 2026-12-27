@@ -18,3 +18,4 @@ SOURCES:
 - Toledo LocalWiki, Two Stickney (son of Major Benjamin Stickney, pen knife, wounds not fatal, only blood shed): https://localwiki.org/toledo/Two_Stickney
 - WorldAtlas, How Michigan Lost Toledo and Got the Upper Peninsula (Detroit Free Press "perpetual snows", later copper and iron): https://www.worldatlas.com/places/how-michigan-lost-toledo-and-got-the-upper-peninsula.html
 - Michigan Tech, Michigan largest US copper source 1847-1887: https://ss.sites.mtu.edu/mhugl/?p=2055
+- Wikipedia, Stevens T. Mason (born October 27, 1811; acting territorial governor, so 23 in spring 1835): https://en.wikipedia.org/wiki/Stevens_T._Mason
