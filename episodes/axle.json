@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    40,
+    47,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Fifteen hundred years ago, people in Mexico had wheels. They put them on clay dogs.",
+   0.3
+  ],
+  [
+   "toys",
+   "In Veracruz, potters made little dogs and jaguars that rolled on four wheels.",
+   0.15
+  ],
+  [
+   "maybe",
+   "Toys? Sacred offerings? Archaeologists still argue.",
+   0.2
+  ],
+  [
+   "why",
+   "But there were no horses or oxen to pull a cart. Just mountains and jungle.",
+   0.15
+  ],
+  [
+   "backs",
+   "So every load went on someone's back.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "porter",
+   "This time, a tired porter stares at a rolling clay dog.",
+   0.15
+  ],
+  [
+   "unfair",
+   "Why does the dog get wheels, and I don't?",
+   0.3,
+   "porter"
+  ],
+  [
+   "barrows",
+   "By {six hundred|600}, wheelbarrows haul stone to every pyramid.",
+   0.15
+  ],
+  [
+   "roads",
+   "The Maya already built smooth white roads. Now handcarts race along them.",
+   0.15
+  ],
+  [
+   "pots",
+   "Potter's wheels spin out ten times the pots. Markets overflow.",
+   0.15
+  ],
+  [
+   "mills",
+   "By {nine hundred|900}, water wheels grind maize all day. Tortillas go industrial.",
+   0.15
+  ],
+  [
+   "clock",
+   "By {twelve hundred|1200}, a giant clockwork calendar ticks in every plaza.",
+   0.2
+  ],
+  [
+   "coin",
+   "And the little wheeled dog? It's on every coin.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, the clay dogs sit in museums. Wheels and all. Going nowhere.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "porter": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
