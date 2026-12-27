@@ -1,0 +1,17 @@
+typhoon hook 0.12 4.04 |  In 1281, a giant fleet sailed to conquer Japan. The weather said no. No.
+typhoon khan 4.46 3.55 |  Kublai Khan ruled the Mongols in China. He wanted Japan too.
+typhoon ships 8.16 1.69 |  So he sent thousands of ships.
+typhoon wall 10.01 3.35 |  But Samurai and a long stone wall kept his army off the beach.
+typhoon storm 13.56 2.23 |  Then, a typhoon smashed the waiting fleet.
+typhoon kami 16.04 2.42 |  Japan called it kamikaze, the divine wind.
+typhoon reroll 18.81 1.13 |  So let's reroll.
+typhoon turn 20.43 2.68 |  This time, the typhoon misses. The fleet lands.
+typhoon deal 23.26 3.69 |  Nobody wants a long war so both sides cut a deal, trade and horses.
+typhoon horses 27.11 4.03 |  Mongol horses meet Japanese mountains, the horses are not impressed.
+typhoon tea 31.34 3.77 |  Lovely tea. Now try it with fermented mares milk.
+typhoon sumo 35.41 3.83 |  Sumo meets Mongolian wrestling, one match lasts three days.
+typhoon yurts 39.39 3.28 |  By 1300, Kyoto has yurts with paperwalls.
+typhoon sushi 42.82 3.67 |  Sushi rides the Silk Road to Persia, the fish does not survive.
+typhoon train 46.69 3.06 |  And today, the bullet train is pulled by very fast horses.
+typhoon end 50.1 5.05 |  In our timeline, the Mongols never took Japan. Seven centuries later, they took Sumo instead.
+== typhoon 55.85
