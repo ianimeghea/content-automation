@@ -1,0 +1,17 @@
+beard hook 0.12 3.16 |  In 1698, Russia's Tsar started taxing beards.
+beard trip 3.58 2.48 |  First Peter, the great toward Europe in disguise.
+beard fake 6.26 2.34 |  fake name, over 2 meters tall.
+beard ships 8.85 3.04 |  He worked in Dutch shipyards and fell for all things western.
+beard faces 12.08 1.35 |  including shaved faces.
+beard home 13.73 2.68 |  Back home, his nobles threw him a welcome party.
+beard shears 16.56 3.49 |  Peter grabbed some shears and cut off their beards, himself.
+beard mine 20.29 1.84 |  My beard, I've had it for 40 years.
+beard tax 22.44 1.91 |  Soon, keeping a beard cost money.
+beard rich 24.54 2.33 |  Rich merchants paid up to 100 rubles a year.
+beard peasant 27.07 2.33 |  Peasants paid a coin every time they entered a town.
+beard token 29.61 2.39 |  Payers got a copper token with a beard on it.
+beard carry 32.24 2.29 |  No token, you could be fined or arrested.
+beard show 34.74 2.03 |  Papers, beard papers!
+beard catherine 37.12 3.26 |  Catherine the Great finally scrapped the tax in 1772.
+beard end 40.63 3.17 |  Today, men still pay to keep their beards, they call it a barber.
+== beard 44.5
