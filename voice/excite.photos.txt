@@ -1,21 +1,5 @@
-0 File:Google page brin.jpg | CC BY 2.0 | Ehud Kenan | face [0.745, 0.457, 0.316]
-1 File:The Googleplex. Mountain View, CA - panoramio.jpg | CC BY 3.0 | Robert Barlow | face [0.716, 0.478, 0.42]
-3 File:Stanford University Main Quad - 7 June 2009.jpg | CC BY 2.0 | Steve Jurvetson from Menlo Park, USA | face None
-4 File:Larry Page in the European Parliament, 17.06.2009 (cropped 2).jpg | CC BY-SA 3.0 | Stansfield PL | face [0.418, 0.301, 0.4]
-5 File:Sergey Brin DC Summit 2026 (cropped).jpg | Public domain | The White House | face [0.564, 0.351, 0.381]
-6 File:Google’s First Production Server.jpg | CC BY 2.0 | Steve Jurvetson | face [0.554, 0.454, 0.034]
-7 File:Gates Computer Science Building - panoramio.jpg | CC BY 3.0 | Bohao Zhao | face None
-8 File:Gateway 2000.jpg | CC BY-SA 4.0 | MBlairMartin | face None
-9 File:United States one-hundred-dollar bill.jpg | CC BY 4.0 | عکاس: محمدمهدی دورانی | face None
-10 File:2024-03-14 SXSW Vinod-Khosla 08741.jpg | CC BY 4.0 | Jay Dixit | face [0.565, 0.401, 0.258]
-11 File:Man and delivery robot waiting at pedestrian crosing in Redwood City, California.jpg | CC BY 4.0 | Christopher Down | face [0.882, 0.095, 0.072]
-12 File:LarryHama5.23.09ByLuigiNovi.jpg | CC BY 3.0 | Luigi Novi | face [0.503, 0.27, 0.252]
-14 File:Google garage.JPG | CC BY-SA 3.0 | Jordiipa | face None
-15 File:CBN CG3368 cable modem.jpg | CC BY 4.0 | Kuohuanhuan | face [0.581, 0.897, 0.043]
-16 File:Nasdaq MarketSite (51494550508).jpg | CC BY 2.0 | ajay_suresh | face None
-18 File:Saturated Reflection (242630649).jpeg | CC BY 3.0 | Marco Dias | face None
-20 File:Aerial view of the Kodak campus in Mount Dennis.jpg | Public domain | William James | face None
-21 File:Google page brin.jpg | CC BY 2.0 | Ehud Kenan | face [0.745, 0.457, 0.316]
-NO USABLE PHOTO for:
-shot 13 (Silicon Valley office building 1990s): 
-shot 19 (Googleplex sign): 
+11 File:Gateway 2000.jpg | CC BY-SA 4.0 | MBlairMartin | face None
+12 File:Google’s First Production Server.jpg | CC BY 2.0 | Steve Jurvetson | face [0.554, 0.454, 0.034]
+18 File:Shopping Season Diwali Sale Signs.jpg | CC BY 2.0 | Caitlin Regan | face None
+19 File:Larry Page in the European Parliament, 17.06.2009.jpg | CC BY-SA 4.0 | Marcin Mycielski, European Parliament (Stansfield) | face [0.465, 0.191, 0.164]
+20 File:Googleplex HQ (cropped).jpg | CC BY-SA 4.0 | Asoundd | face None

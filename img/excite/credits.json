@@ -13,19 +13,6 @@
   ]
  },
  {
-  "n": 1,
-  "src": "Googleplex Mountain View",
-  "file": "File:The Googleplex. Mountain View, CA - panoramio.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Googleplex._Mountain_View,_CA_-_panoramio.jpg",
-  "author": "Robert Barlow",
-  "license": "CC BY 3.0",
-  "face": [
-   0.716,
-   0.478,
-   0.42
-  ]
- },
- {
   "n": 3,
   "src": "Stanford University Main Quad",
   "file": "File:Stanford University Main Quad - 7 June 2009.jpg",
@@ -115,28 +102,24 @@
  },
  {
   "n": 11,
-  "src": "Redwood City California",
-  "file": "File:Man and delivery robot waiting at pedestrian crosing in Redwood City, California.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Man_and_delivery_robot_waiting_at_pedestrian_crosing_in_Redwood_City,_California.jpg",
-  "author": "Christopher Down",
-  "license": "CC BY 4.0",
-  "face": [
-   0.882,
-   0.095,
-   0.072
-  ]
+  "src": "File:Gateway 2000.jpg",
+  "file": "File:Gateway 2000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gateway_2000.jpg",
+  "author": "MBlairMartin",
+  "license": "CC BY-SA 4.0",
+  "face": null
  },
  {
   "n": 12,
-  "src": "Larry Page 2009",
-  "file": "File:LarryHama5.23.09ByLuigiNovi.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:LarryHama5.23.09ByLuigiNovi.jpg",
-  "author": "Luigi Novi",
-  "license": "CC BY 3.0",
+  "src": "File:Google’s First Production Server.jpg",
+  "file": "File:Google’s First Production Server.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Google%E2%80%99s_First_Production_Server.jpg",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
   "face": [
-   0.503,
-   0.27,
-   0.252
+   0.554,
+   0.454,
+   0.034
   ]
  },
  {
@@ -172,20 +155,33 @@
  },
  {
   "n": 18,
-  "src": "empty office cubicles",
-  "file": "File:Saturated Reflection (242630649).jpeg",
-  "page": "https://commons.wikimedia.org/wiki/File:Saturated_Reflection_(242630649).jpeg",
-  "author": "Marco Dias",
-  "license": "CC BY 3.0",
+  "src": "for sale sign",
+  "file": "File:Shopping Season Diwali Sale Signs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shopping_Season_Diwali_Sale_Signs.jpg",
+  "author": "Caitlin Regan",
+  "license": "CC BY 2.0",
   "face": null
  },
  {
+  "n": 19,
+  "src": "File:Larry Page in the European Parliament, 17.06.2009.jpg",
+  "file": "File:Larry Page in the European Parliament, 17.06.2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009.jpg",
+  "author": "Marcin Mycielski, European Parliament (Stansfield)",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.465,
+   0.191,
+   0.164
+  ]
+ },
+ {
   "n": 20,
-  "src": "Google Bay View campus",
-  "file": "File:Aerial view of the Kodak campus in Mount Dennis.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Kodak_campus_in_Mount_Dennis.jpg",
-  "author": "William James",
-  "license": "Public domain",
+  "src": "File:Googleplex HQ (cropped).jpg",
+  "file": "File:Googleplex HQ (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+  "author": "Asoundd",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
