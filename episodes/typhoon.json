@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {twelve eighty-one|1281}, a giant fleet sailed to conquer Japan. The weather said no.",
+   0.3
+  ],
+  [
+   "khan",
+   "Kublai Khan ruled the Mongols and China. He wanted Japan too.",
+   0.15
+  ],
+  [
+   "ships",
+   "So he sent thousands of ships.",
+   0.15
+  ],
+  [
+   "wall",
+   "But samurai and a long stone wall kept his army off the beach.",
+   0.2
+  ],
+  [
+   "storm",
+   "Then a typhoon smashed the waiting fleet.",
+   0.25
+  ],
+  [
+   "kami",
+   "Japan called it kamikaze. The divine wind.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "turn",
+   "This time, the typhoon misses. The fleet lands.",
+   0.15
+  ],
+  [
+   "deal",
+   "Nobody wants a long war, so both sides cut a deal: trade and horses.",
+   0.15
+  ],
+  [
+   "horses",
+   "Mongol horses meet Japanese mountains. The horses are not impressed.",
+   0.2
+  ],
+  [
+   "tea",
+   "Lovely tea. Now try it with fermented mare's milk.",
+   0.3,
+   "envoy"
+  ],
+  [
+   "sumo",
+   "Sumo meets Mongolian wrestling. One match lasts three days.",
+   0.15
+  ],
+  [
+   "yurts",
+   "By {thirteen hundred|1300}, Kyoto has yurts with paper walls.",
+   0.15
+  ],
+  [
+   "sushi",
+   "Sushi rides the Silk Road to Persia. The fish does not survive.",
+   0.2
+  ],
+  [
+   "train",
+   "And today, the bullet train is pulled by very fast horses.",
+   0.35
+  ],
+  [
+   "end",
+   "In our timeline, the Mongols never took Japan. Seven centuries later, they took sumo instead.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "envoy": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
