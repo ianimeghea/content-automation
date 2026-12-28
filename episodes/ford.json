@@ -1,0 +1,259 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "broke",
+   "third"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Henry Ford's first two car companies failed. One of them became Cadillac.",
+   0.2
+  ],
+  [
+   "shed",
+   "In {eighteen ninety-six|1896}, Ford, a Detroit engineer, built a car in his backyard shed. The Quadricycle.",
+   0.15
+  ],
+  [
+   "wall",
+   "The story goes, it was too wide for the door. So he knocked down the wall.",
+   0.2
+  ],
+  [
+   "first",
+   "In {eighteen ninety-nine|1899}, investors backed his first company. The Detroit Automobile Company.",
+   0.1
+  ],
+  [
+   "folded",
+   "It built about twenty vehicles, then folded.",
+   0.25
+  ],
+  [
+   "race",
+   "So Ford went racing, and beat one of America's top carmakers, Alexander Winton.",
+   0.15
+  ],
+  [
+   "second",
+   "The win bought him a second company, with his name on it.",
+   0.15
+  ],
+  [
+   "out",
+   "But Ford kept racing, investors lost patience, and in {nineteen oh two|1902} he walked out.",
+   0.2
+  ],
+  [
+   "leland",
+   "They called in an expert, Henry Leland, to sell off the factory.",
+   0.15
+  ],
+  [
+   "cadillac",
+   "Leland had a better idea. Keep building, under a new name. Cadillac.",
+   0.3
+  ],
+  [
+   "broke",
+   "Ford was thirty-eight. Two companies, two failures.",
+   0.3
+  ],
+  [
+   "third",
+   "In {nineteen oh three|1903}, he tried once more, with twenty-eight thousand dollars. Ford Motor Company.",
+   0.2
+  ],
+  [
+   "modelt",
+   "In {nineteen oh eight|1908} came the Model T. Simple, tough, and cheap.",
+   0.15
+  ],
+  [
+   "line",
+   "Then the moving assembly line. Building a chassis went from twelve hours to about ninety minutes.",
+   0.2
+  ],
+  [
+   "millions",
+   "By {nineteen twenty-seven|1927}, Ford had built fifteen million Model Ts.",
+   0.25
+  ],
+  [
+   "lincoln",
+   "And Henry Leland? He later founded Lincoln. When it ran out of money, Ford bought it.",
+   0.3
+  ],
+  [
+   "end",
+   "He walked out of Cadillac. Twenty years later, he bought Lincoln.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Henry Ford",
+   "big": "2 FAILURES",
+   "sub": "Henry Ford",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "Cadillac",
+   "q": "1903 Cadillac Model A",
+   "big": "CADILLAC",
+   "fit": "contain"
+  },
+  {
+   "at": "shed",
+   "img": "File:FordQuadricycle.jpg",
+   "big": "QUADRICYCLE",
+   "sub": "Detroit · 1896"
+  },
+  {
+   "at": "wall",
+   "q": "Ford Bagley Avenue workshop Greenfield Village",
+   "big": "TOO WIDE"
+  },
+  {
+   "at": "first",
+   "q": "Detroit Automobile Company",
+   "big": "COMPANY #1",
+   "sub": "Detroit · 1899"
+  },
+  {
+   "at": "folded",
+   "q": "Woodward Avenue Detroit 1900",
+   "big": "~20 VEHICLES"
+  },
+  {
+   "at": "folded",
+   "w": "folded",
+   "big": "FOLDED",
+   "sub": "January 1901",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "race",
+   "q": "Alexander Winton",
+   "big": "WINTON",
+   "sub": "Grosse Pointe · October 1901"
+  },
+  {
+   "at": "second",
+   "q": "Henry Ford 1901",
+   "big": "COMPANY #2",
+   "sub": "The Henry Ford Company"
+  },
+  {
+   "at": "out",
+   "q": "Ford 999 race car",
+   "big": "KEPT RACING"
+  },
+  {
+   "at": "out",
+   "w": "walked",
+   "big": "WALKED OUT",
+   "sub": "1902",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "leland",
+   "q": "Henry M. Leland",
+   "big": "HENRY LELAND",
+   "sub": "Sent to sell off the factory"
+  },
+  {
+   "at": "cadillac",
+   "w": "Cadillac",
+   "q": "Cadillac Runabout 1903",
+   "big": "CADILLAC",
+   "sub": "Same company · new name",
+   "fit": "contain",
+   "hit": true
+  },
+  {
+   "at": "broke",
+   "q": "Henry Ford portrait 1904",
+   "big": "AGE 38"
+  },
+  {
+   "at": "third",
+   "q": "Ford Model A 1903",
+   "big": "$28,000",
+   "kick": "ONE LAST TRY",
+   "count": true,
+   "fit": "contain"
+  },
+  {
+   "at": "third",
+   "w": "Motor",
+   "q": "Ford Piquette Avenue Plant",
+   "big": "FORD MOTOR CO.",
+   "sub": "June 1903"
+  },
+  {
+   "at": "modelt",
+   "q": "Ford Model T",
+   "big": "MODEL T",
+   "sub": "1908",
+   "fit": "contain"
+  },
+  {
+   "at": "line",
+   "q": "Ford assembly line 1913",
+   "big": "ASSEMBLY LINE",
+   "sub": "Highland Park · 1913"
+  },
+  {
+   "at": "line",
+   "w": "ninety",
+   "big": "90 MINUTES",
+   "kick": "WAS 12 HOURS",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "millions",
+   "q": "Henry Ford Model T 15 millionth 1927",
+   "big": "15,000,000",
+   "kick": "MODEL Ts",
+   "count": true
+  },
+  {
+   "at": "lincoln",
+   "q": "Lincoln Model L 1922",
+   "big": "LINCOLN",
+   "sub": "Founded by Leland · 1917"
+  },
+  {
+   "at": "lincoln",
+   "w": "bought",
+   "big": "BOUGHT",
+   "sub": "Ford · 1922",
+   "same": true
+  },
+  {
+   "at": "end",
+   "q": "Henry Ford 1919",
+   "big": "WALKED OUT",
+   "kick": "CADILLAC"
+  },
+  {
+   "at": "end",
+   "w": "Lincoln",
+   "big": "BOUGHT IT",
+   "kick": "LINCOLN",
+   "same": true,
+   "hit": true
+  }
+ ]
+}
