@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    43,
+    50,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen hundred|1900}, about a third of America's cars ran on batteries.",
+   0.3
+  ],
+  [
+   "quiet",
+   "They were quiet and clean, and you never had to crank them by hand.",
+   0.15
+  ],
+  [
+   "clara",
+   "Henry Ford's own wife, Clara, drove an electric.",
+   0.2
+  ],
+  [
+   "starter",
+   "But in {nineteen twelve|1912}, the electric starter killed the hand crank.",
+   0.15
+  ],
+  [
+   "cheap",
+   "And Ford's Model T was far cheaper. Gas won.",
+   0.2
+  ],
+  [
+   "edison",
+   "Ford and Edison even built an electric car together. They shelved it in {nineteen fourteen|1914}.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "hums",
+   "This time, Edison's batteries work. Ford's next car doesn't roar. It hums.",
+   0.15
+  ],
+  [
+   "posts",
+   "By {nineteen twenty|1920}, every town square has a charging post next to the horse trough.",
+   0.15
+  ],
+  [
+   "fill",
+   "Fill her up? Sure. Come back after lunch.",
+   0.3,
+   "mechanic"
+  ],
+  [
+   "trips",
+   "Road trips go sixty miles at a time. Motels pop up every sixty miles.",
+   0.15
+  ],
+  [
+   "oil",
+   "Texas oil? Mostly lamps and squeaky hinges.",
+   0.2
+  ],
+  [
+   "smog",
+   "Los Angeles never gets smog. Just traffic.",
+   0.2
+  ],
+  [
+   "rods",
+   "By {nineteen fifty-five|1955}, teens race silent hot rods, making the engine noises themselves.",
+   0.35
+  ],
+  [
+   "end",
+   "In our timeline, electric cars took a century to come back. Clara was just early.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "mechanic": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
