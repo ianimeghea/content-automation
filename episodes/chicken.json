@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    48,
+    52,
+    55
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    50,
+    54,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "cast": {
+  "granny": {
+   "ref": "granny",
+   "tempo": 1.05
+  },
+  "lloyd": {
+   "ref": "nervous",
+   "tempo": 1.05
+  },
+  "barker": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen forty-five|1945}, a chicken lost his head. And kept living.",
+   0.3
+  ],
+  [
+   "farm",
+   "A Colorado farmer, Lloyd Olsen, was making dinner.",
+   0.15
+  ],
+  [
+   "neck",
+   "His mother-in-law loved the neck. So he aimed high.",
+   0.2
+  ],
+  [
+   "gran",
+   "Leave me plenty of neck, Lloyd!",
+   0.3,
+   "granny"
+  ],
+  [
+   "axe",
+   "The axe came down. The chicken got up.",
+   0.2
+  ],
+  [
+   "walk",
+   "Next morning, he was still pecking. With no head.",
+   0.3
+  ],
+  [
+   "lloyd",
+   "Dinner is... running a little late.",
+   0.35,
+   "lloyd"
+  ],
+  [
+   "name",
+   "Lloyd named him Mike, and fed him with an eyedropper.",
+   0.2
+  ],
+  [
+   "utah",
+   "Scientists said the axe had missed his brain stem.",
+   0.25
+  ],
+  [
+   "tour",
+   "So Mike went on tour. Crowds paid to see him.",
+   0.2
+  ],
+  [
+   "barker",
+   "Step right up! No head, better manners than you!",
+   0.3,
+   "barker"
+  ],
+  [
+   "months",
+   "He lived like that for eighteen months.",
+   0.25
+  ],
+  [
+   "choke",
+   "Then, one night in Phoenix, Mike started choking.",
+   0.2
+  ],
+  [
+   "dropper",
+   "The story goes, his eyedropper was left at the last show.",
+   0.3
+  ],
+  [
+   "fest",
+   "Today, his town throws him a festival every year.",
+   0.25
+  ],
+  [
+   "end",
+   "Lloyd's mother-in-law never did get that neck.",
+   0.8
+  ]
+ ]
+}
