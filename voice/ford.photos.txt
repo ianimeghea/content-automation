@@ -1,6 +1,5 @@
-1 File:1903 Cadillac Model A Runabout (21296901658).jpg | CC BY 2.0 | Sicnag | face None
-3 File:Henry Ford (Keystone) - btv1b53071273q.jpg | Public domain | Agence Rol | face [0.426, 0.235, 0.158]
-7 File:Henry Ford Museum August 2012 21 (1902 Ford '999').jpg | CC BY-SA 4.0 | Michael Barera | face None
-11 File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg | Public domain | Detroit Publishing Company | face None
-12 File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg | Public domain | Detroit Publishing Company | face [0.666, 0.444, 0.136]
-21 File:Henry ford 1919.jpg | Public domain | Fred Hartsook | face [0.472, 0.305, 0.333]
+14 File:1925 Ford Model T touring.jpg | Public domain | ModelTMitch | face [0.742, 0.535, 0.058]
+15 File:Ford assembly line - 1913.jpg | Public domain | Unknown authorUnknown author | face None
+17 File:Highland Park Ford plant.jpg | CC BY-SA 3.0 | Andrew Jameson (talk) at en.wikipedia | face [0.734, 0.309, 0.098]
+18 File:1922 Lincoln Model L Roadster (102).jpg | CC BY 2.0 | Anorak Cline | face None
+20 File:Henry ford 1919.jpg | Public domain | Fred Hartsook | face [0.472, 0.305, 0.333]
