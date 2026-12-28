@@ -1,0 +1,146 @@
+[
+ {
+  "n": 0,
+  "src": "Henry Ford",
+  "file": "File:Henry Ford portrait 1915 cropped.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_portrait_1915_cropped.png",
+  "author": "Ford Motor Company. Photographic Department",
+  "license": "Public domain",
+  "face": [
+   0.571,
+   0.359,
+   0.334
+  ]
+ },
+ {
+  "n": 2,
+  "src": "File:FordQuadricycle.jpg",
+  "file": "File:FordQuadricycle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FordQuadricycle.jpg",
+  "author": "Spooner & Wells, Inc.",
+  "license": "Public domain",
+  "face": [
+   0.493,
+   0.205,
+   0.072
+  ]
+ },
+ {
+  "n": 7,
+  "src": "Alexander Winton",
+  "file": "File:Alexander Winton.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Winton.png",
+  "author": "E. G. Williams & Bro",
+  "license": "Public domain",
+  "face": [
+   0.493,
+   0.294,
+   0.339
+  ]
+ },
+ {
+  "n": 11,
+  "src": "Henry M. Leland",
+  "file": "File:Henry M Leland.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_M_Leland.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": [
+   0.513,
+   0.365,
+   0.518
+  ]
+ },
+ {
+  "n": 12,
+  "src": "Cadillac Runabout 1903",
+  "file": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1903_Cadillac_Model_A_Runabout_(21296901658).jpg",
+  "author": "Sicnag",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 13,
+  "src": "Henry Ford portrait 1904",
+  "file": "File:Henry Ford (Keystone) - btv1b53071273q.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_(Keystone)_-_btv1b53071273q.jpg",
+  "author": "Agence Rol",
+  "license": "Public domain",
+  "face": [
+   0.426,
+   0.235,
+   0.158
+  ]
+ },
+ {
+  "n": 14,
+  "src": "Ford Model A 1903",
+  "file": "File:1928 Model A Ford.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
+  "author": "Richard Smith",
+  "license": "CC BY 2.0",
+  "face": [
+   0.622,
+   0.561,
+   0.051
+  ]
+ },
+ {
+  "n": 15,
+  "src": "Ford Piquette Avenue Plant",
+  "file": "File:Ford Piquette Avenue Plant - Front Exterior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Piquette_Avenue_Plant_-_Front_Exterior.jpg",
+  "author": "Jackdude101",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.323,
+   0.524,
+   0.069
+  ]
+ },
+ {
+  "n": 16,
+  "src": "Ford Model T",
+  "file": "File:1925 Ford Model T touring.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+  "author": "ModelTMitch",
+  "license": "Public domain",
+  "face": [
+   0.742,
+   0.535,
+   0.058
+  ]
+ },
+ {
+  "n": 17,
+  "src": "Ford assembly line 1913",
+  "file": "File:Ford assembly line - 1913.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 20,
+  "src": "Lincoln Model L 1922",
+  "file": "File:1922 Lincoln Model L Roadster (102).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1922_Lincoln_Model_L_Roadster_(102).jpg",
+  "author": "Anorak Cline",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 22,
+  "src": "Henry Ford 1919",
+  "file": "File:Henry ford 1919.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg",
+  "author": "Fred Hartsook",
+  "license": "Public domain",
+  "face": [
+   0.472,
+   0.305,
+   0.333
+  ]
+ }
+]

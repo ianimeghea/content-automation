@@ -1,0 +1,20 @@
+0 File:Henry Ford portrait 1915 cropped.png | Public domain | Ford Motor Company. Photographic Department | face [0.571, 0.359, 0.334]
+2 File:FordQuadricycle.jpg | Public domain | Spooner & Wells, Inc. | face [0.493, 0.205, 0.072]
+7 File:Alexander Winton.png | Public domain | E. G. Williams & Bro | face [0.493, 0.294, 0.339]
+11 File:Henry M Leland.jpg | Public domain | Unknown authorUnknown author | face [0.513, 0.365, 0.518]
+12 File:1903 Cadillac Model A Runabout (21296901658).jpg | CC BY 2.0 | Sicnag | face None
+13 File:Henry Ford (Keystone) - btv1b53071273q.jpg | Public domain | Agence Rol | face [0.426, 0.235, 0.158]
+14 File:1928 Model A Ford.jpg | CC BY 2.0 | Richard Smith | face [0.622, 0.561, 0.051]
+15 File:Ford Piquette Avenue Plant - Front Exterior.jpg | CC BY-SA 4.0 | Jackdude101 | face [0.323, 0.524, 0.069]
+16 File:1925 Ford Model T touring.jpg | Public domain | ModelTMitch | face [0.742, 0.535, 0.058]
+17 File:Ford assembly line - 1913.jpg | Public domain | Unknown authorUnknown author | face None
+20 File:1922 Lincoln Model L Roadster (102).jpg | CC BY 2.0 | Anorak Cline | face None
+22 File:Henry ford 1919.jpg | Public domain | Fred Hartsook | face [0.472, 0.305, 0.333]
+NO USABLE PHOTO for:
+shot 1 (1903 Cadillac Model A): 
+shot 3 (Ford Bagley Avenue workshop Greenfield Village): 
+shot 4 (Detroit Automobile Company): 
+shot 5 (Woodward Avenue Detroit 1900): 
+shot 8 (Henry Ford 1901): 
+shot 9 (Ford 999 race car): 
+shot 19 (Henry Ford Model T 15 millionth 1927): 
