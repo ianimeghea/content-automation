@@ -86,7 +86,7 @@
   ],
   [
    "pound",
-   "And the bank? The Dutch group ING bought it. For one pound.",
+   "And the bank? The Dutch group {I. N. G.|ING} bought it. For one pound.",
    0.3
   ],
   [
@@ -98,7 +98,7 @@
  "shots": [
   {
    "at": "hook",
-   "q": "Nick Leeson",
+   "q": "Downtown Core, Singapore",
    "big": "ONE TRADER",
    "sub": "Singapore · 1995",
    "hit": true
@@ -125,14 +125,14 @@
   },
   {
    "at": "sing",
-   "q": "Raffles Place Singapore 1990s",
+   "q": "Raffles Place",
    "big": "SINGAPORE",
    "sub": "1992"
   },
   {
    "at": "sing",
    "w": "futures",
-   "q": "trading floor futures exchange pit",
+   "q": "Open outcry",
    "big": "FUTURES",
    "sub": "Singapore exchange (SIMEX)"
   },
@@ -144,7 +144,7 @@
   },
   {
    "at": "star",
-   "q": "Nick Leeson",
+   "q": "Trader (finance)",
    "big": "STAR TRADER",
    "sub": "On paper"
   },
@@ -190,12 +190,12 @@
   },
   {
    "at": "crash",
-   "q": "Tokyo Stock Exchange Kabuto-cho",
+   "q": "Kabutochō",
    "big": "CRASH"
   },
   {
    "at": "hole",
-   "q": "pound sterling banknotes",
+   "q": "Pound sterling",
    "big": "£827 M",
    "kick": "LOSSES",
    "count": true
@@ -208,14 +208,14 @@
   },
   {
    "at": "bust",
-   "q": "City of London financial district",
+   "q": "City of London",
    "big": "COLLAPSED",
    "sub": "26 February 1995",
    "hit": true
   },
   {
    "at": "caught",
-   "q": "Frankfurt Airport",
+   "q": "Frankfurt Airport Terminal 1",
    "big": "ARRESTED",
    "sub": "Frankfurt · March 1995"
   },
@@ -228,14 +228,14 @@
   },
   {
    "at": "pound",
-   "q": "ING House Amsterdam",
+   "q": "ING House",
    "big": "ING",
    "sub": "March 1995"
   },
   {
    "at": "pound",
    "w": "one",
-   "q": "one pound coin",
+   "q": "One pound (British coin)",
    "big": "£1",
    "fit": "contain",
    "hit": true
@@ -243,7 +243,7 @@
   {
    "at": "end",
    "w": "trader",
-   "q": "Nick Leeson",
+   "q": "Marina Bay, Singapore",
    "big": "ONE TRADER"
   },
   {
