@@ -1,5 +1,14 @@
 [
  {
+  "n": 0,
+  "src": "Downtown Core, Singapore",
+  "file": "File:Marina Bay Singapore-3499.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+  "author": "Bijay Chaurasia",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
   "n": 1,
   "src": "Francis Baring",
   "file": "File:Portret van Sir Francis Baring met zijn broer en schoonzoon Portret van Francis Baring, zijn broer John Baring en Charles Wall The Baring Family (titel op object), RP-P-1897-A-19404.jpg",
@@ -31,13 +40,26 @@
   "face": null
  },
  {
-  "n": 5,
-  "src": "trading floor futures exchange pit",
-  "file": "File:Winnipeg (6408469941).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Winnipeg_(6408469941).jpg",
-  "author": "Herb Neufeld",
-  "license": "CC BY 2.0",
+  "n": 4,
+  "src": "Raffles Place",
+  "file": "File:Marina Bay Singapore-3499.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+  "author": "Bijay Chaurasia",
+  "license": "CC BY-SA 4.0",
   "face": null
+ },
+ {
+  "n": 5,
+  "src": "Open outcry",
+  "file": "File:St Mary, Woolnoth (36640083551).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:St_Mary,_Woolnoth_(36640083551).jpg",
+  "author": "Amanda Slater from Coventry, West Midlands, UK",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.593,
+   0.146,
+   0.033
+  ]
  },
  {
   "n": 6,
@@ -47,6 +69,19 @@
   "author": "Infrogmation of New Orleans",
   "license": "CC BY-SA 4.0",
   "face": null
+ },
+ {
+  "n": 7,
+  "src": "Trader (finance)",
+  "file": "File:Joseph Ward (15784132417).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Ward_(15784132417).jpg",
+  "author": "Archives New Zealand from New Zealand",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.39,
+   0.32,
+   0.313
+  ]
  },
  {
   "n": 9,
@@ -85,12 +120,48 @@
   "face": null
  },
  {
+  "n": 14,
+  "src": "Kabutochō",
+  "file": "File:Tokyo Stock Exchange Main Building (1988).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building_(1988).jpg",
+  "author": "Kakidai",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 15,
+  "src": "Pound sterling",
+  "file": "File:Pound sterling & Queen Elisabeth II (52387995684).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pound_sterling_%26_Queen_Elisabeth_II_(52387995684).jpg",
+  "author": "Olgierd (Creative Commons licensed only)",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
   "n": 16,
   "src": "Singapore Changi Airport",
   "file": "File:Aerial view of Singapore Changi Airport and Changi Air Base - 20110523.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Singapore_Changi_Airport_and_Changi_Air_Base_-_20110523.jpg",
   "author": "Pulkitsangal.",
   "license": "CC BY 3.0",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "City of London",
+  "file": "File:Bank junction - 2020-09-20 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_junction_-_2020-09-20_(2).jpg",
+  "author": "The wub",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "Frankfurt Airport Terminal 1",
+  "file": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Flughafen,_Terminal_1,_Abflughalle_B.jpg",
+  "author": "Donald24",
+  "license": "CC0",
   "face": null
  },
  {
@@ -103,12 +174,30 @@
   "face": null
  },
  {
-  "n": 21,
-  "src": "one pound coin",
-  "file": "File:AUS-4d-Commonwealth of Australia-One Pound (1918).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:AUS-4d-Commonwealth_of_Australia-One_Pound_(1918).jpg",
-  "author": "National Museum of American History",
+  "n": 20,
+  "src": "ING House",
+  "file": "File:INGHouse1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:INGHouse1.jpg",
+  "author": "unknown",
   "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 21,
+  "src": "One pound (British coin)",
+  "file": "File:British-raj-coins.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:British-raj-coins.jpg",
+  "author": "Paper Jewels",
+  "license": "CC BY 4.0",
+  "face": null
+ },
+ {
+  "n": 22,
+  "src": "Marina Bay, Singapore",
+  "file": "File:Marina Bay Singapore-3499.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+  "author": "Bijay Chaurasia",
+  "license": "CC BY-SA 4.0",
   "face": null
  }
 ]
