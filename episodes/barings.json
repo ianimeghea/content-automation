@@ -127,14 +127,22 @@
    "at": "sing",
    "q": "Raffles Place skyscrapers",
    "big": "SINGAPORE",
-   "sub": "1992"
+   "sub": "1992",
+   "focus": [
+    0.78,
+    0.72
+   ]
   },
   {
    "at": "sing",
    "w": "futures",
-   "img": "File:Chicago Board of Trade traders cph.3d02368.jpg",
+   "same": true,
    "big": "FUTURES",
-   "sub": "Bets on Japan's stock market"
+   "sub": "Bets on Japan's stock market",
+   "focus": [
+    0.78,
+    0.72
+   ]
   },
   {
    "at": "books",
