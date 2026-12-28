@@ -101,9 +101,9 @@
   {
    "at": "hook",
    "w": "Cadillac",
-   "q": "Cadillac Model A",
    "big": "CADILLAC",
-   "fit": "contain"
+   "img": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
+   "sub": "Founded 1902"
   },
   {
    "at": "shed",
@@ -114,8 +114,8 @@
   {
    "at": "first",
    "big": "COMPANY #1",
-   "sub": "Detroit",
-   "img": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg"
+   "sub": "Detroit Automobile Co. · 1899",
+   "img": "File:Henry Ford (Keystone) - btv1b53071273q.jpg"
   },
   {
    "at": "folded",
@@ -138,14 +138,14 @@
   },
   {
    "at": "second",
-   "q": "Henry Ford Company",
    "big": "COMPANY #2",
-   "sub": "The Henry Ford Company"
+   "sub": "The Henry Ford Company · 1901",
+   "img": "File:Henry Ford Museum August 2012 21 (1902 Ford '999').jpg"
   },
   {
    "at": "out",
-   "q": "Ford 999",
-   "big": "KEPT RACING"
+   "big": "KEPT RACING",
+   "same": true
   },
   {
    "at": "out",
@@ -164,16 +164,16 @@
   {
    "at": "cadillac",
    "w": "Cadillac",
-   "q": "Cadillac Runabout 1903",
    "big": "CADILLAC",
    "sub": "Same company · new name",
-   "fit": "contain",
-   "hit": true
+   "hit": true,
+   "img": "File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg"
   },
   {
    "at": "broke",
-   "q": "Henry Ford portrait 1904",
-   "big": "AGE 38"
+   "big": "AGE 38",
+   "img": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
+   "sub": "Two companies · two failures"
   },
   {
    "at": "third",
@@ -188,7 +188,7 @@
    "w": "Motor",
    "q": "Ford Piquette Avenue Plant",
    "big": "FORD MOTOR CO.",
-   "sub": "June 1903"
+   "sub": "Detroit · 1903"
   },
   {
    "at": "modelt",
@@ -233,9 +233,9 @@
   },
   {
    "at": "end",
-   "q": "Henry Ford 1919",
    "big": "WALKED OUT",
-   "kick": "CADILLAC"
+   "kick": "CADILLAC",
+   "img": "File:Henry ford 1919.jpg"
   },
   {
    "at": "end",
