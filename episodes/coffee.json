@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    45,
+    49,
+    52
+   ],
+   [
+    50,
+    54,
+    57
+   ],
+   [
+    47,
+    50,
+    54
+   ],
+   [
+    52,
+    56,
+    59
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "A Swedish king tried to prove that coffee kills. With twins.",
+   0.3
+  ],
+  [
+   "hate",
+   "King Gustav the Third was sure coffee was poison.",
+   0.15
+  ],
+  [
+   "gus",
+   "This bean is the devil's soup!",
+   0.3,
+   "gus"
+  ],
+  [
+   "twins",
+   "The story goes, he found twins sentenced to death.",
+   0.15
+  ],
+  [
+   "deal",
+   "And made them a deal. Their lives, for science.",
+   0.25
+  ],
+  [
+   "coffee",
+   "One twin had to drink three pots of coffee a day.",
+   0.15
+  ],
+  [
+   "tea",
+   "His brother, three pots of tea. For life.",
+   0.25
+  ],
+  [
+   "docs",
+   "Two doctors watched, to see who died first.",
+   0.25
+  ],
+  [
+   "buzz",
+   "Morning, doctor! Is it tomorrow yet?",
+   0.3,
+   "twin"
+  ],
+  [
+   "first",
+   "The doctors died first.",
+   0.35
+  ],
+  [
+   "ball",
+   "The king was shot at a masked ball, in {seventeen ninety-two|1792}.",
+   0.15
+  ],
+  [
+   "never",
+   "He never saw the results.",
+   0.3
+  ],
+  [
+   "old",
+   "At last, the tea twin died. Aged eighty-three.",
+   0.2
+  ],
+  [
+   "win",
+   "The coffee twin outlived them all.",
+   0.3
+  ],
+  [
+   "ban",
+   "Sweden banned coffee five times. People drank it anyway.",
+   0.25
+  ],
+  [
+   "today",
+   "Today, Swedes drink more coffee than almost anyone.",
+   0.3
+  ],
+  [
+   "end",
+   "Nice try, Your Majesty.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "gus": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "twin": {
+   "ref": "eager",
+   "tempo": 1.05
+  }
+ }
+}
