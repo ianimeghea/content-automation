@@ -16,13 +16,8 @@
   ],
   [
    "shed",
-   "In {eighteen ninety-six|1896}, Ford, a Detroit engineer, built a car in his backyard shed. The Quadricycle.",
+   "In {eighteen ninety-six|1896}, Ford built his first car in a backyard shed. The Quadricycle.",
    0.15
-  ],
-  [
-   "wall",
-   "The story goes, it was too wide for the door. So he knocked down the wall.",
-   0.2
   ],
   [
    "first",
@@ -46,7 +41,7 @@
   ],
   [
    "out",
-   "But Ford kept racing, investors lost patience, and in {nineteen oh two|1902} he walked out.",
+   "But Ford kept racing. In {nineteen oh two|1902}, he walked out.",
    0.2
   ],
   [
@@ -76,7 +71,7 @@
   ],
   [
    "line",
-   "Then the moving assembly line. Building a chassis went from twelve hours to about ninety minutes.",
+   "Then the moving assembly line. A chassis went from twelve hours to about ninety minutes.",
    0.2
   ],
   [
@@ -86,7 +81,7 @@
   ],
   [
    "lincoln",
-   "And Henry Leland? He later founded Lincoln. When it ran out of money, Ford bought it.",
+   "And Leland? He later founded Lincoln. When it ran out of money, Ford bought it.",
    0.3
   ],
   [
@@ -106,7 +101,7 @@
   {
    "at": "hook",
    "w": "Cadillac",
-   "q": "1903 Cadillac Model A",
+   "q": "Cadillac Model A",
    "big": "CADILLAC",
    "fit": "contain"
   },
@@ -117,20 +112,15 @@
    "sub": "Detroit · 1896"
   },
   {
-   "at": "wall",
-   "q": "Ford Bagley Avenue workshop Greenfield Village",
-   "big": "TOO WIDE"
-  },
-  {
    "at": "first",
-   "q": "Detroit Automobile Company",
    "big": "COMPANY #1",
-   "sub": "Detroit · 1899"
+   "sub": "Detroit",
+   "img": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg"
   },
   {
    "at": "folded",
-   "q": "Woodward Avenue Detroit 1900",
-   "big": "~20 VEHICLES"
+   "big": "~20 VEHICLES",
+   "same": true
   },
   {
    "at": "folded",
@@ -148,13 +138,13 @@
   },
   {
    "at": "second",
-   "q": "Henry Ford 1901",
+   "q": "Henry Ford Company",
    "big": "COMPANY #2",
    "sub": "The Henry Ford Company"
   },
   {
    "at": "out",
-   "q": "Ford 999 race car",
+   "q": "Ford 999",
    "big": "KEPT RACING"
   },
   {
@@ -187,7 +177,7 @@
   },
   {
    "at": "third",
-   "q": "Ford Model A 1903",
+   "q": "Ford Model A (1903)",
    "big": "$28,000",
    "kick": "ONE LAST TRY",
    "count": true,
@@ -223,7 +213,7 @@
   },
   {
    "at": "millions",
-   "q": "Henry Ford Model T 15 millionth 1927",
+   "q": "Highland Park Ford Plant",
    "big": "15,000,000",
    "kick": "MODEL Ts",
    "count": true
