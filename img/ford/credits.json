@@ -14,10 +14,10 @@
  },
  {
   "n": 1,
-  "src": "Cadillac Model A",
-  "file": "File:Cadillac Model A 1902 (6829587611).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cadillac_Model_A_1902_(6829587611).jpg",
-  "author": "Iwao from Tokyo, Japan",
+  "src": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
+  "file": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1903_Cadillac_Model_A_Runabout_(21296901658).jpg",
+  "author": "Sicnag",
   "license": "CC BY 2.0",
   "face": null
  },
@@ -36,15 +36,15 @@
  },
  {
   "n": 3,
-  "src": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
-  "file": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Woodward_Avenue_Grand_Circus_Park_1910_-_Detroit_Michigan.jpg",
-  "author": "Detroit Publishing Company",
+  "src": "File:Henry Ford (Keystone) - btv1b53071273q.jpg",
+  "file": "File:Henry Ford (Keystone) - btv1b53071273q.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_(Keystone)_-_btv1b53071273q.jpg",
+  "author": "Agence Rol",
   "license": "Public domain",
   "face": [
-   0.666,
-   0.444,
-   0.136
+   0.426,
+   0.235,
+   0.158
   ]
  },
  {
@@ -62,16 +62,7 @@
  },
  {
   "n": 7,
-  "src": "Henry Ford Company",
-  "file": "File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cadillac_Assembly_Plant_Amsterdam_Street_historic_-_Detroit_Michigan.jpg",
-  "author": "Detroit Publishing Company",
-  "license": "Public domain",
-  "face": null
- },
- {
-  "n": 8,
-  "src": "Ford 999",
+  "src": "File:Henry Ford Museum August 2012 21 (1902 Ford '999').jpg",
   "file": "File:Henry Ford Museum August 2012 21 (1902 Ford '999').jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_Museum_August_2012_21_(1902_Ford_%27999%27).jpg",
   "author": "Michael Barera",
@@ -93,12 +84,25 @@
  },
  {
   "n": 11,
-  "src": "Cadillac Runabout 1903",
-  "file": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1903_Cadillac_Model_A_Runabout_(21296901658).jpg",
-  "author": "Sicnag",
-  "license": "CC BY 2.0",
+  "src": "File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg",
+  "file": "File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadillac_Assembly_Plant_Amsterdam_Street_historic_-_Detroit_Michigan.jpg",
+  "author": "Detroit Publishing Company",
+  "license": "Public domain",
   "face": null
+ },
+ {
+  "n": 12,
+  "src": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
+  "file": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woodward_Avenue_Grand_Circus_Park_1910_-_Detroit_Michigan.jpg",
+  "author": "Detroit Publishing Company",
+  "license": "Public domain",
+  "face": [
+   0.666,
+   0.444,
+   0.136
+  ]
  },
  {
   "n": 13,
@@ -168,11 +172,15 @@
  },
  {
   "n": 21,
-  "src": "Henry Ford 1919",
-  "file": "File:Ford Motor Company of Canada 1908.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_of_Canada_1908.jpg",
-  "author": "Julie Ceccaldi",
-  "license": "CC0",
-  "face": null
+  "src": "File:Henry ford 1919.jpg",
+  "file": "File:Henry ford 1919.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg",
+  "author": "Fred Hartsook",
+  "license": "Public domain",
+  "face": [
+   0.472,
+   0.305,
+   0.333
+  ]
  }
 ]
