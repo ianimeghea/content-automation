@@ -1,0 +1,17 @@
+chicken hook 0.12 3.66 |  In 1945, a chicken lost his head, and kept living.
+chicken farm 4.08 2.88 |  A Colorado farmer, Lloyd Olson, was making dinner.
+chicken neck 7.11 3.22 |  His mother-in-law loved the neck, so he aimed high. I
+chicken gran 10.53 1.7 |  Leave me plenty of neck, Lloyd.
+chicken axe 12.53 2.34 |  The axe came down, the chicken got up.
+chicken walk 15.08 2.38 |  Next morning he was still pecking with no head.
+chicken lloyd 17.76 3.0 |  Dinner is running a little late.
+chicken name 21.11 2.55 |  Lloyd named him Mike and fed him with an eyedropper.
+chicken utah 23.86 2.43 |  Scientists said the axe had missed his brain stem.
+chicken tour 26.53 2.47 |  So Mike went on tour, crowds paid to see him.
+chicken barker 29.21 3.12 |  Step right up, no head better manners than you.
+chicken months 32.63 1.74 |  He lived like that for 18 months.
+chicken choke 34.61 2.41 |  Then one night in Phoenix Mike started choking.
+chicken dropper 37.22 2.97 |  The story goes, his eyedropper was left at the last show.
+chicken fest 40.49 2.5 |  Today his town throws him a festival every year.
+chicken end 43.24 2.24 |  Lloyd's mother-in-law never did get that neck.
+== chicken 46.28
