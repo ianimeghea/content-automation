@@ -125,16 +125,16 @@
   },
   {
    "at": "sing",
-   "q": "Raffles Place",
+   "q": "Raffles Place skyscrapers",
    "big": "SINGAPORE",
    "sub": "1992"
   },
   {
    "at": "sing",
    "w": "futures",
-   "q": "Open outcry",
+   "img": "File:Chicago Board of Trade traders cph.3d02368.jpg",
    "big": "FUTURES",
-   "sub": "Singapore exchange (SIMEX)"
+   "sub": "Bets on Japan's stock market"
   },
   {
    "at": "books",
@@ -144,7 +144,7 @@
   },
   {
    "at": "star",
-   "q": "Trader (finance)",
+   "q": "Boat Quay Singapore",
    "big": "STAR TRADER",
    "sub": "On paper"
   },
@@ -190,7 +190,7 @@
   },
   {
    "at": "crash",
-   "q": "Kabutochō",
+   "q": "Kabutocho Tokyo",
    "big": "CRASH"
   },
   {
@@ -235,9 +235,8 @@
   {
    "at": "pound",
    "w": "one",
-   "q": "One pound (British coin)",
+   "same": true,
    "big": "£1",
-   "fit": "contain",
    "hit": true
   },
   {
