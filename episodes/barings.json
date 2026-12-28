@@ -11,7 +11,7 @@
  "lines": [
   [
    "hook",
-   "In {nineteen ninety-five|1995}, one trader in Singapore broke a bank that was over two hundred years old.",
+   "In {nineteen ninety-five|1995}, one trader in Singapore broke a bank that was over {two hundred|200} years old.",
    0.2
   ],
   [
@@ -36,7 +36,7 @@
   ],
   [
    "star",
-   "On paper, he was a star. In {ninety-three|1993}, he made about ten percent of the bank's profit.",
+   "On paper, he was a star. In {ninety-three|1993}, he made about {ten percent|10%} of the bank's profit.",
    0.2
   ],
   [
@@ -56,7 +56,7 @@
   ],
   [
    "kobe",
-   "Then, on January seventeenth, {nineteen ninety-five|1995}, an earthquake hit Kobe.",
+   "Then, on January {seventeenth|17}, {nineteen ninety-five|1995}, an earthquake hit Kobe.",
    0.25
   ],
   [
@@ -91,7 +91,7 @@
   ],
   [
    "end",
-   "Over two hundred years to build. One trader to make it worth a pound.",
+   "Over {two hundred|200} years to build. One trader to make it worth a pound.",
    0.6
   ]
  ],
