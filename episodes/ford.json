@@ -179,16 +179,9 @@
    "at": "third",
    "q": "Ford Model A (1903)",
    "big": "$28,000",
-   "kick": "ONE LAST TRY",
+   "kick": "FORD MOTOR CO. · 1903",
    "count": true,
    "fit": "contain"
-  },
-  {
-   "at": "third",
-   "w": "Motor",
-   "q": "Ford Piquette Avenue Plant",
-   "big": "FORD MOTOR CO.",
-   "sub": "Detroit · 1903"
   },
   {
    "at": "modelt",
