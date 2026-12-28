@@ -1,0 +1,17 @@
+ford hook 0.12 4.04 |  Henry Ford's first two car companies failed, one of them became Cadillac.
+ford shed 4.36 5.64 |  In 1896 Ford built his first car in a backyard shed. The quadricycle.
+ford first 10.15 4.55 |  In 1899, investors backed his first company, the Detroit automobile company.
+ford folded 14.8 2.11 |  It built about 20 vehicles then folded.
+ford race 17.16 4.97 |  So Ford went racing and beat one of America's top car makers, Alexander Wynton.
+ford second 22.28 2.84 |  The win bought him a second company with his name on it.
+ford out 25.28 3.78 |  But Ford kept racing in 1902, he walked out.
+ford leland 29.26 3.38 |  They called in an expert, Henry Leeland, to sell off the factory.
+ford cadillac 32.78 3.48 |  Leland had a better idea, keep building under a new name, Cadillac.
+ford broke 36.56 3.5 |  Ford was 38, two companies, two failures.
+ford third 40.36 5.42 |  In 1903, he tried once more with $28,000. Ford Motor Company.
+ford modelt 45.99 3.89 |  In 1908 came the Model T Simple Tough and Cheap.
+ford line 50.03 5.27 |  Then the moving assembly line. A chassis went from 12 hours to about 90 minutes.
+ford millions 55.49 4.66 |  By 1927, Ford had built 15 million Model T's.
+ford lincoln 60.41 4.66 |  And Leland, he later founded Lincoln when it ran out of money, Ford bought it,
+ford end 65.37 3.69 |  He walked out of Cadillac, 20 years later he bought Lincoln.
+== ford 69.66
