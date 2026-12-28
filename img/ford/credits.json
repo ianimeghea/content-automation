@@ -13,6 +13,15 @@
   ]
  },
  {
+  "n": 1,
+  "src": "Cadillac Model A",
+  "file": "File:Cadillac Model A 1902 (6829587611).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadillac_Model_A_1902_(6829587611).jpg",
+  "author": "Iwao from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
   "n": 2,
   "src": "File:FordQuadricycle.jpg",
   "file": "File:FordQuadricycle.jpg",
@@ -26,7 +35,20 @@
   ]
  },
  {
-  "n": 7,
+  "n": 3,
+  "src": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
+  "file": "File:Woodward Avenue Grand Circus Park 1910 - Detroit Michigan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woodward_Avenue_Grand_Circus_Park_1910_-_Detroit_Michigan.jpg",
+  "author": "Detroit Publishing Company",
+  "license": "Public domain",
+  "face": [
+   0.666,
+   0.444,
+   0.136
+  ]
+ },
+ {
+  "n": 6,
   "src": "Alexander Winton",
   "file": "File:Alexander Winton.png",
   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Winton.png",
@@ -39,20 +61,38 @@
   ]
  },
  {
-  "n": 11,
+  "n": 7,
+  "src": "Henry Ford Company",
+  "file": "File:Cadillac Assembly Plant Amsterdam Street historic - Detroit Michigan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadillac_Assembly_Plant_Amsterdam_Street_historic_-_Detroit_Michigan.jpg",
+  "author": "Detroit Publishing Company",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 8,
+  "src": "Ford 999",
+  "file": "File:Henry Ford Museum August 2012 21 (1902 Ford '999').jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_Museum_August_2012_21_(1902_Ford_%27999%27).jpg",
+  "author": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 10,
   "src": "Henry M. Leland",
-  "file": "File:Henry M Leland.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Henry_M_Leland.jpg",
-  "author": "Unknown authorUnknown author",
+  "file": "File:Henry M. Leland (Pacific) - btv1b53191527g.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_M._Leland_(Pacific)_-_btv1b53191527g.jpg",
+  "author": "Pacific and Atlantic (Agence photographique). Agence photographique pour le document reproduit (commanditaire) Agence Ro",
   "license": "Public domain",
   "face": [
-   0.513,
-   0.365,
-   0.518
+   0.546,
+   0.343,
+   0.503
   ]
  },
  {
-  "n": 12,
+  "n": 11,
   "src": "Cadillac Runabout 1903",
   "file": "File:1903 Cadillac Model A Runabout (21296901658).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1903_Cadillac_Model_A_Runabout_(21296901658).jpg",
@@ -62,32 +102,15 @@
  },
  {
   "n": 13,
-  "src": "Henry Ford portrait 1904",
-  "file": "File:Henry Ford (Keystone) - btv1b53071273q.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_(Keystone)_-_btv1b53071273q.jpg",
-  "author": "Agence Rol",
-  "license": "Public domain",
-  "face": [
-   0.426,
-   0.235,
-   0.158
-  ]
+  "src": "Ford Model A (1903)",
+  "file": "File:1903 Ford A pic5.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:1903_Ford_A_pic5.JPG",
+  "author": "Alf van Beem",
+  "license": "CC0",
+  "face": null
  },
  {
   "n": 14,
-  "src": "Ford Model A 1903",
-  "file": "File:1928 Model A Ford.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
-  "author": "Richard Smith",
-  "license": "CC BY 2.0",
-  "face": [
-   0.622,
-   0.561,
-   0.051
-  ]
- },
- {
-  "n": 15,
   "src": "Ford Piquette Avenue Plant",
   "file": "File:Ford Piquette Avenue Plant - Front Exterior.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Ford_Piquette_Avenue_Plant_-_Front_Exterior.jpg",
@@ -100,7 +123,7 @@
   ]
  },
  {
-  "n": 16,
+  "n": 15,
   "src": "Ford Model T",
   "file": "File:1925 Ford Model T touring.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
@@ -113,7 +136,7 @@
   ]
  },
  {
-  "n": 17,
+  "n": 16,
   "src": "Ford assembly line 1913",
   "file": "File:Ford assembly line - 1913.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
@@ -122,7 +145,20 @@
   "face": null
  },
  {
-  "n": 20,
+  "n": 18,
+  "src": "Highland Park Ford Plant",
+  "file": "File:Highland Park Ford plant.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Highland_Park_Ford_plant.jpg",
+  "author": "Andrew Jameson (talk) at en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.734,
+   0.309,
+   0.098
+  ]
+ },
+ {
+  "n": 19,
   "src": "Lincoln Model L 1922",
   "file": "File:1922 Lincoln Model L Roadster (102).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1922_Lincoln_Model_L_Roadster_(102).jpg",
@@ -131,16 +167,12 @@
   "face": null
  },
  {
-  "n": 22,
+  "n": 21,
   "src": "Henry Ford 1919",
-  "file": "File:Henry ford 1919.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg",
-  "author": "Fred Hartsook",
-  "license": "Public domain",
-  "face": [
-   0.472,
-   0.305,
-   0.333
-  ]
+  "file": "File:Ford Motor Company of Canada 1908.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_of_Canada_1908.jpg",
+  "author": "Julie Ceccaldi",
+  "license": "CC0",
+  "face": null
  }
 ]
