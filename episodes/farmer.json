@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Isaac Newton nearly spent his life as a sheep farmer. A really bad one.",
+   0.3
+  ],
+  [
+   "home",
+   "As a teenager, his mother pulled him out of school to run the family farm.",
+   0.15
+  ],
+  [
+   "books",
+   "The story goes, he read books and built little machines while the sheep wandered off.",
+   0.2
+  ],
+  [
+   "begged",
+   "His old schoolmaster and his uncle begged her to send him back.",
+   0.15
+  ],
+  [
+   "cambridge",
+   "She gave in. By {sixteen sixty-one|1661}, he was at Cambridge.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "stays",
+   "This time, his mother says no. Isaac keeps the farm.",
+   0.15
+  ],
+  [
+   "apple",
+   "In {sixteen sixty-six|1666}, an apple falls in his orchard. He sells it.",
+   0.2
+  ],
+  [
+   "tuppence",
+   "Gravity? It's an apple. Tuppence.",
+   0.3,
+   "newton"
+  ],
+  [
+   "hooke",
+   "Robert Hooke gets the credit for gravity instead. Kids learn Hooke's laws.",
+   0.15
+  ],
+  [
+   "leibniz",
+   "Leibniz invents calculus alone. Nobody fights about it.",
+   0.15
+  ],
+  [
+   "mint",
+   "The Royal Mint never gets its counterfeiter hunter. Fake coins everywhere.",
+   0.15
+  ],
+  [
+   "pulleys",
+   "By {seventeen hundred|1700}, the farm runs on pulleys and sundials.",
+   0.15
+  ],
+  [
+   "escape",
+   "The sheep still escape.",
+   0.35
+  ],
+  [
+   "end",
+   "In our timeline, science got a genius. And the sheep got a better farmer.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "newton": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
