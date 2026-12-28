@@ -41,24 +41,24 @@
  },
  {
   "n": 4,
-  "src": "Raffles Place",
-  "file": "File:Marina Bay Singapore-3499.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
-  "author": "Bijay Chaurasia",
-  "license": "CC BY-SA 4.0",
+  "src": "Raffles Place skyscrapers",
+  "file": "File:Raffles Place Skyscrapers.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Raffles_Place_Skyscrapers.JPG",
+  "author": "Terence Ong",
+  "license": "CC BY 2.5",
   "face": null
  },
  {
   "n": 5,
-  "src": "Open outcry",
-  "file": "File:St Mary, Woolnoth (36640083551).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:St_Mary,_Woolnoth_(36640083551).jpg",
-  "author": "Amanda Slater from Coventry, West Midlands, UK",
-  "license": "CC BY-SA 2.0",
+  "src": "File:Chicago Board of Trade traders cph.3d02368.jpg",
+  "file": "File:Chicago Board of Trade traders cph.3d02368.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicago_Board_of_Trade_traders_cph.3d02368.jpg",
+  "author": "Stanley Kubrick",
+  "license": "Public domain",
   "face": [
-   0.593,
-   0.146,
-   0.033
+   0.657,
+   0.38,
+   0.109
   ]
  },
  {
@@ -72,15 +72,15 @@
  },
  {
   "n": 7,
-  "src": "Trader (finance)",
-  "file": "File:Joseph Ward (15784132417).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Ward_(15784132417).jpg",
-  "author": "Archives New Zealand from New Zealand",
-  "license": "CC BY-SA 2.0",
+  "src": "Boat Quay Singapore",
+  "file": "File:Alley behind Boat Quay, Singapore-L1003686.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alley_behind_Boat_Quay,_Singapore-L1003686.jpg",
+  "author": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
   "face": [
-   0.39,
-   0.32,
-   0.313
+   0.275,
+   0.339,
+   0.043
   ]
  },
  {
@@ -121,12 +121,16 @@
  },
  {
   "n": 14,
-  "src": "Kabutochō",
-  "file": "File:Tokyo Stock Exchange Main Building (1988).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building_(1988).jpg",
-  "author": "Kakidai",
+  "src": "Kabutocho Tokyo",
+  "file": "File:Mita Securities headquarters, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mita_Securities_headquarters,_at_Nihonbashi-Kabutocho,_Chuo,_Tokyo_(2019-01-02).jpg",
+  "author": "Lombroso",
   "license": "CC BY-SA 4.0",
-  "face": null
+  "face": [
+   0.521,
+   0.417,
+   0.044
+  ]
  },
  {
   "n": 15,
@@ -180,15 +184,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:INGHouse1.jpg",
   "author": "unknown",
   "license": "Public domain",
-  "face": null
- },
- {
-  "n": 21,
-  "src": "One pound (British coin)",
-  "file": "File:British-raj-coins.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:British-raj-coins.jpg",
-  "author": "Paper Jewels",
-  "license": "CC BY 4.0",
   "face": null
  },
  {

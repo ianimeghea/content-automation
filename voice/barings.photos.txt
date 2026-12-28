@@ -1,11 +1,4 @@
-0 File:Marina Bay Singapore-3499.jpg | CC BY-SA 4.0 | Bijay Chaurasia | face None
-4 File:Marina Bay Singapore-3499.jpg | CC BY-SA 4.0 | Bijay Chaurasia | face None
-5 File:St Mary, Woolnoth (36640083551).jpg | CC BY-SA 2.0 | Amanda Slater from Coventry, West Midlands, UK | face [0.593, 0.146, 0.033]
-7 File:Joseph Ward (15784132417).jpg | CC BY-SA 2.0 | Archives New Zealand from New Zealand | face [0.39, 0.32, 0.313]
-14 File:Tokyo Stock Exchange Main Building (1988).jpg | CC BY-SA 4.0 | Kakidai | face None
-15 File:Pound sterling & Queen Elisabeth II (52387995684).jpg | CC BY 2.0 | Olgierd (Creative Commons licensed only) | face None
-17 File:Bank junction - 2020-09-20 (2).jpg | CC BY-SA 4.0 | The wub | face None
-18 File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg | CC0 | Donald24 | face None
-20 File:INGHouse1.jpg | Public domain | unknown | face None
-21 File:British-raj-coins.jpg | CC BY 4.0 | Paper Jewels | face None
-22 File:Marina Bay Singapore-3499.jpg | CC BY-SA 4.0 | Bijay Chaurasia | face None
+4 File:Raffles Place Skyscrapers.JPG | CC BY 2.5 | Terence Ong | face None
+5 File:Chicago Board of Trade traders cph.3d02368.jpg | Public domain | Stanley Kubrick | face [0.657, 0.38, 0.109]
+7 File:Alley behind Boat Quay, Singapore-L1003686.jpg | CC BY-SA 4.0 | Frank Schulenburg | face [0.275, 0.339, 0.043]
+14 File:Mita Securities headquarters, at Nihonbashi-Kabutocho, Chuo, Tokyo (2019-01-02).jpg | CC BY-SA 4.0 | Lombroso | face [0.521, 0.417, 0.044]
