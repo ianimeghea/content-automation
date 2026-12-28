@@ -1,0 +1,16 @@
+farmer hook 0.12 4.07 |  Isaac Newton nearly spent his life as a sheep farmer, a really bad one.
+farmer home 4.49 3.5 |  As a teenager, his mother pulled him out of school to run the family farm.
+farmer books 8.14 4.01 |  The story goes, he read books and built little machines while the sheep wandered off.
+farmer begged 12.35 3.3 |  His old school master and his uncle begged her to send him back.
+farmer cambridge 15.8 3.32 |  She gave in by 1661 he was at Cambridge.
+farmer reroll 19.46 1.13 |  So let's reroll.
+farmer stays 21.09 3.12 |  This time, his mother says no, Isaac keeps the farm.
+farmer apple 24.36 3.79 |  In 1666 and Apple falls in his orchard, he sells it.
+farmer tuppence 28.36 2.8 |  Gravity. It's an apple. Toppins.
+farmer hooke 31.45 3.9 |  Robert Hoek gets the credit for gravity instead. Kids learn Hoek's laws.
+farmer leibniz 35.5 3.08 |  Leibniz invents calculus alone, nobody fights about it.
+farmer mint 38.73 3.82 |  The Royal Mint never gets its counter-fader hunter. Fake coins everywhere.
+farmer pulleys 42.7 3.28 |  By 1700, the farm runs on pulleys and sundials.
+farmer escape 46.13 1.09 |  The sheep still escape.
+farmer end 47.57 4.43 |  In our timeline, science got a genius and the sheep got a better farmer.
+== farmer 52.7
