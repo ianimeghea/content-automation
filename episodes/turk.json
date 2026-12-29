@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    44,
+    47,
+    50
+   ],
+   [
+    45,
+    48,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {seventeen seventy|1770}, a chess robot toured Europe. It was a man in a box.",
+   0.3
+  ],
+  [
+   "who",
+   "Wolfgang von Kempelen built it to impress Austria's Empress.",
+   0.15
+  ],
+  [
+   "look",
+   "A wooden Turk, on a cabinet full of gears.",
+   0.15
+  ],
+  [
+   "doors",
+   "He'd open the doors. See? Just machinery.",
+   0.2
+  ],
+  [
+   "kemp",
+   "No tricks, Your Majesty. Only science!",
+   0.3,
+   "kemp"
+  ],
+  [
+   "won",
+   "Then it played. And won.",
+   0.2
+  ],
+  [
+   "tour",
+   "It toured for eighty-four years, and reportedly beat Benjamin Franklin.",
+   0.25
+  ],
+  [
+   "napoleon",
+   "In {eighteen oh nine|1809}, Napoleon played it, and reportedly cheated.",
+   0.2
+  ],
+  [
+   "back",
+   "The Turk put the piece back. He cheated again.",
+   0.2
+  ],
+  [
+   "sweep",
+   "So it swept every piece off the board.",
+   0.25
+  ],
+  [
+   "nap",
+   "How dare you! I am Napoleon!",
+   0.3,
+   "nap"
+  ],
+  [
+   "secret",
+   "The secret? A chess master hid inside, by candlelight.",
+   0.2
+  ],
+  [
+   "inside",
+   "It is very hot in here.",
+   0.3,
+   "guy"
+  ],
+  [
+   "fire",
+   "It burned in {eighteen fifty-four|1854}. Only then did the secret come out.",
+   0.25
+  ],
+  [
+   "today",
+   "Today, Amazon runs a site where hidden humans do jobs for computers.",
+   0.25
+  ],
+  [
+   "end",
+   "Its name? Mechanical Turk.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "kemp": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "nap": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "guy": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
