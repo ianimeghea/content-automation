@@ -133,7 +133,11 @@
    "w": "David",
    "big": "DAVID FILO",
    "sub": "Co-founder",
-   "q": "David Filo"
+   "q": "David Filo",
+   "focus": [
+    0.73,
+    0.36
+   ]
   },
   {
    "at": "name",
@@ -202,7 +206,8 @@
    "big": "WALKS AWAY",
    "sub": "Steve Ballmer · May 2008",
    "hit": true,
-   "q": "Steve Ballmer"
+   "q": "Steve Ballmer",
+   "fit": "contain"
   },
   {
    "at": "icahn",
@@ -220,14 +225,16 @@
    "at": "mayer",
    "big": "MARISSA MAYER",
    "sub": "From Google · 2012",
-   "q": "Marissa Mayer"
+   "q": "Marissa Mayer",
+   "fit": "contain"
   },
   {
    "at": "tumblr",
    "big": "$1.1 BILLION",
    "kick": "TUMBLR",
    "count": true,
-   "same": true
+   "same": true,
+   "fit": "contain"
   },
   {
    "at": "hack",
