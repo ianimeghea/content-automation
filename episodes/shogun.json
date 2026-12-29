@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    43,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "A Japanese shogun made his city feed fifty thousand stray dogs.",
+   0.3
+  ],
+  [
+   "who",
+   "Meet Tsunayoshi. Ruler of Japan from {sixteen eighty|1680}.",
+   0.15
+  ],
+  [
+   "born",
+   "He was born in the Year of the Dog.",
+   0.25
+  ],
+  [
+   "heir",
+   "The story goes, his son died, and a monk blamed bad karma.",
+   0.2
+  ],
+  [
+   "monk",
+   "Simple! Be kind to animals. Especially dogs!",
+   0.3,
+   "monk"
+  ],
+  [
+   "laws",
+   "So he passed law after law protecting animals.",
+   0.15
+  ],
+  [
+   "punish",
+   "Hurt a dog, and you could be harshly punished.",
+   0.25
+  ],
+  [
+   "streets",
+   "Soon, Edo was full of dogs nobody dared touch.",
+   0.2
+  ],
+  [
+   "sorry",
+   "So sorry, sir. Could you possibly move?",
+   0.3,
+   "guy"
+  ],
+  [
+   "kennels",
+   "So he built giant kennels.",
+   0.15
+  ],
+  [
+   "food",
+   "Tens of thousands of dogs, fed rice and fish. Paid for by the townspeople.",
+   0.25
+  ],
+  [
+   "nick",
+   "They called him the Dog Shogun.",
+   0.2
+  ],
+  [
+   "shogun",
+   "Nobody. Touches. The dogs.",
+   0.3,
+   "boss"
+  ],
+  [
+   "died",
+   "He died in {seventeen oh nine|1709}.",
+   0.15
+  ],
+  [
+   "scrap",
+   "His successor scrapped the dog laws. Reportedly, before the funeral.",
+   0.3
+  ],
+  [
+   "end",
+   "He never did get another son. But fifty thousand dogs got dinner.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "monk": {
+   "ref": "doctor",
+   "tempo": 1.05
+  },
+  "guy": {
+   "ref": "nervous",
+   "tempo": 1.05
+  },
+  "boss": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ }
+}
