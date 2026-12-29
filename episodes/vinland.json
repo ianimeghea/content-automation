@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    41,
+    48,
+    53
+   ],
+   [
+    40,
+    47,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Vikings reached America nearly five hundred years before Columbus. So why did they leave?",
+   0.3
+  ],
+  [
+   "leif",
+   "Leif Erikson sailed west from Greenland.",
+   0.15
+  ],
+  [
+   "vinland",
+   "He called the new land Vinland. The story goes, for its wild grapes.",
+   0.2
+  ],
+  [
+   "camp",
+   "In Newfoundland, they built sod halls. Tree rings date their axe cuts to {ten twenty-one|1021}.",
+   0.2
+  ],
+  [
+   "locals",
+   "But the sagas say trade with the locals turned into fights.",
+   0.15
+  ],
+  [
+   "left",
+   "Greenland had just a few thousand people. Within a few years, they left.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "stay",
+   "This time, they stay. And they pick trading over fighting.",
+   0.15
+  ],
+  [
+   "syrup",
+   "Vikings swap iron axes for maple syrup. Mead is never the same.",
+   0.2
+  ],
+  [
+   "town",
+   "By {eleven hundred|1100}, longships row up the Saint Lawrence.",
+   0.2
+  ],
+  [
+   "horns",
+   "Horns? On a helmet? Who would wear that?",
+   0.3,
+   "chief"
+  ],
+  [
+   "fish",
+   "Thanksgiving dinner is lutefisk. Nobody is thankful.",
+   0.2
+  ],
+  [
+   "flat",
+   "Flat-pack longhouses go coast to coast. Instructions in runes.",
+   0.2
+  ],
+  [
+   "columbus",
+   "In {fourteen ninety-two|1492}, Columbus lands. A Viking asks for his paperwork.",
+   0.35
+  ],
+  [
+   "end",
+   "In our timeline, they went home. Leif got a day in October. Columbus got the long weekend.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "chief": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
