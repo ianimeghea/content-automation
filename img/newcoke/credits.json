@@ -9,11 +9,33 @@
   "face": null
  },
  {
+  "n": 1,
+  "src": "protesters holding placards",
+  "file": "File:Elderly woman holding a placard at a peaceful protest for the safety of Jain temples.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_woman_holding_a_placard_at_a_peaceful_protest_for_the_safety_of_Jain_temples.jpg",
+  "author": "Hiten Jain (Glory of Jainism)",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.608,
+   0.89,
+   0.181
+  ]
+ },
+ {
   "n": 2,
   "src": "Pepsi-Cola bottle vintage",
   "file": "File:PepsiBottle2.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:PepsiBottle2.jpg",
   "author": "The Legacy",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 3,
+  "src": "paper cups",
+  "file": "File:Paper cup DS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paper_cup_DS.jpg",
+  "author": "Augustus Binu : flickr",
   "license": "CC BY-SA 3.0",
   "face": null
  },
@@ -94,11 +116,11 @@
  },
  {
   "n": 11,
-  "src": "pile of letters mail",
-  "file": "File:SS Canonbar 'rocket mail' special cover (1934).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:SS_Canonbar_%27rocket_mail%27_special_cover_(1934).jpg",
-  "author": "TrimmerinWiki",
-  "license": "CC BY-SA 4.0",
+  "src": "stack of envelopes letters",
+  "file": "File:Stack of Envelopes by Martin Vorel.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stack_of_Envelopes_by_Martin_Vorel.jpeg",
+  "author": "Martin Vorel",
+  "license": "Public Domain",
   "face": null
  },
  {
@@ -120,6 +142,15 @@
   "face": null
  },
  {
+  "n": 14,
+  "src": "File:Camion-Peterbilt-Coca-Cola.JPG",
+  "file": "File:Camion-Peterbilt-Coca-Cola.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Camion-Peterbilt-Coca-Cola.JPG",
+  "author": "Rundvald",
+  "license": "Public domain",
+  "face": null
+ },
+ {
   "n": 15,
   "src": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
   "file": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
@@ -130,6 +161,55 @@
    0.466,
    0.513,
    0.572
+  ]
+ },
+ {
+  "n": 16,
+  "src": "File:1987 RCA Dimenisa console TV set.JPG",
+  "file": "File:1987 RCA Dimenisa console TV set.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:1987_RCA_Dimenisa_console_TV_set.JPG",
+  "author": "Daniel Christensen",
+  "license": "CC BY 3.0",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "File:Coca-Cola bottles.jpg",
+  "file": "File:Coca-Cola bottles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_bottles.jpg",
+  "author": "DeusXFlorida",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "File:Can of Coca Cola (26899145485).jpg",
+  "file": "File:Can of Coca Cola (26899145485).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_of_Coca_Cola_(26899145485).jpg",
+  "author": "Willis Lam",
+  "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
+  "n": 19,
+  "src": "File:World of Coke - Atlanta, GA.jpg",
+  "file": "File:World of Coke - Atlanta, GA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:World_of_Coke_-_Atlanta,_GA.jpg",
+  "author": "Josh Hallett",
+  "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
+  "n": 20,
+  "src": "File:Coca-Cola World Headquarters.jpg",
+  "file": "File:Coca-Cola World Headquarters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_World_Headquarters.jpg",
+  "author": "JJonahJackalope",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.657,
+   0.673,
+   0.041
   ]
  },
  {

@@ -1,23 +1,9 @@
-0 File:Coca-Cola glass bottle.png | CC BY-SA 4.0 | Oleg Yunakov | face None
-2 File:PepsiBottle2.jpg | CC BY-SA 3.0 | The Legacy | face None
-4 File:Atlanta Dixie Coca-Cola Bottling Company Plant 2012 09 15 06 6270.JPG | CC BY-SA 3.0 | Ganeshk | face None
-5 File:COCA-COLA CAN CHINESE VERSION.jpg | CC BY-SA 4.0 | Dinkun Chen | face None
-6 File:Lincoln Center Twilight.jpg | CC BY-SA 4.0 | Nils Olander from Panoramio | face [0.596, 0.32, 0.076]
-7 File:Cocacola-5cents-1900 edit1.jpg | Public domain | Artist not credited. derivative work (restoration): Victorrocha (talk) Cocacola-5cents-1900.jpg: ' | face [0.458, 0.436, 0.211]
-8 File:RIAN archive 360268 Printing Pravda.jpg | CC BY-SA 3.0 | A. Cheprunov / А. Чепрунов | face None
-9 File:Vintage Pepsi Can Novelty Radio, AM-FM Bands, A Newer Version Of This Radio, Made In China (49430989576).jpg | CC BY-SA 2.0 | Joe Haupt from USA | face None
-10 File:Wisconsin Bell Telephone Company Switchboard.jpg | CC BY-SA 4.0 | ID#: Gary Langebartels / FortepanIowa | face [0.566, 0.379, 0.093]
-11 File:SS Canonbar 'rocket mail' special cover (1934).jpg | CC BY-SA 4.0 | TrimmerinWiki | face None
-12 File:Seattle skyline from Gas Works Park, circa 1980s.jpg | CC BY 4.0 | Seattle Municipal Archives from Seattle, WA | face None
-13 File:2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg | CC BY-SA 4.0 | Maksym Kozlenko | face None
-15 File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg | Public domain | ABC News | face [0.466, 0.513, 0.572]
-22 File:Coca Cola Flasche - Original Taste.jpg | CC BY-SA 4.0 | DYVER | face [0.482, 0.76, 0.092]
-NO USABLE PHOTO for:
-shot 1 (protest crowd signs 1980s): 
-shot 3 (soda taste test cups): 
-shot 14 (Coca-Cola delivery truck vintage): 
-shot 16 (vintage television set 1980s): 
-shot 17 (Coca-Cola Classic can): 
-shot 18 (Coca-Cola bottles crates): 
-shot 19 (Coca-Cola headquarters Atlanta): 
-shot 20 (Coca-Cola North Avenue tower Atlanta): 
+1 File:Elderly woman holding a placard at a peaceful protest for the safety of Jain temples.jpg | CC BY-SA 4.0 | Hiten Jain (Glory of Jainism) | face [0.608, 0.89, 0.181]
+3 File:Paper cup DS.jpg | CC BY-SA 3.0 | Augustus Binu : flickr | face None
+11 File:Stack of Envelopes by Martin Vorel.jpeg | Public Domain | Martin Vorel | face None
+14 File:Camion-Peterbilt-Coca-Cola.JPG | Public domain | Rundvald | face None
+16 File:1987 RCA Dimenisa console TV set.JPG | CC BY 3.0 | Daniel Christensen | face None
+17 File:Coca-Cola bottles.jpg | CC BY 2.0 | DeusXFlorida | face None
+18 File:Can of Coca Cola (26899145485).jpg | CC BY-SA 2.0 | Willis Lam | face None
+19 File:World of Coke - Atlanta, GA.jpg | CC BY-SA 2.0 | Josh Hallett | face None
+20 File:Coca-Cola World Headquarters.jpg | CC BY-SA 4.0 | JJonahJackalope | face [0.657, 0.673, 0.041]
