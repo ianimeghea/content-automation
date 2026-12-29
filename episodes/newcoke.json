@@ -103,39 +103,39 @@
  "shots": [
   {
    "at": "hook",
-   "q": "Coca-Cola glass bottle",
+   "img": "File:Coca-Cola glass bottle.png",
    "big": "NEW FORMULA",
    "sub": "Coca-Cola · 1985",
    "hit": true
   },
   {
    "at": "hook",
-   "w": "revolted",
-   "big": "REVOLT",
-   "q": "protesters holding placards"
+   "w": "America",
+   "q": "American flag waving",
+   "big": "REVOLTED"
   },
   {
    "at": "pepsi",
-   "q": "Pepsi-Cola bottle vintage",
+   "img": "File:PepsiBottle2.jpg",
    "big": "PEPSI",
    "sub": "Catching up"
   },
   {
    "at": "pepsi",
    "w": "blind",
-   "big": "BLIND TEST",
-   "q": "paper cups"
+   "img": "File:Paper cup DS.jpg",
+   "big": "BLIND TEST"
   },
   {
    "at": "tests",
-   "q": "Coca-Cola bottles",
+   "img": "File:Atlanta Dixie Coca-Cola Bottling Company Plant 2012 09 15 06 6270.JPG",
    "big": "200,000",
    "kick": "SECRET TASTE TESTS",
    "count": true
   },
   {
    "at": "won",
-   "q": "Coca-Cola can",
+   "img": "File:Coca-Cola can top.jpg",
    "big": "IT WON",
    "hit": true
   },
@@ -147,54 +147,61 @@
   },
   {
    "at": "change",
-   "q": "Coca-Cola 1900 advertisement",
+   "img": "File:Cocacola-5cents-1900 edit1.jpg",
    "big": "99 YEARS",
    "kick": "FIRST CHANGE IN",
    "count": true
   },
   {
    "at": "blinked",
-   "q": "newspaper printing press",
-   "big": "\"THE OTHER GUY BLINKED\"",
-   "sub": "Pepsi's full-page ad"
+   "q": "stack of newspapers",
+   "big": "FULL-PAGE AD",
+   "sub": "Pepsi · April 1985"
   },
   {
    "at": "blinked",
-   "w": "day",
-   "q": "Pepsi cans",
-   "big": "DAY OFF",
-   "sub": "for Pepsi's staff"
+   "w": "other",
+   "big": "\"THE OTHER GUY BLINKED\"",
+   "sub": "Then a day off for Pepsi's staff",
+   "same": true
   },
   {
    "at": "calls",
-   "q": "telephone switchboard operators",
+   "img": "File:Wisconsin Bell Telephone Company Switchboard.jpg",
    "big": "RING RING",
    "hit": true
   },
   {
    "at": "letters",
+   "img": "File:Stack of Envelopes by Martin Vorel.jpeg",
    "big": "40,000",
    "kick": "LETTERS",
-   "count": true,
-   "q": "stack of envelopes letters"
+   "count": true
   },
   {
    "at": "mullins",
-   "q": "Seattle skyline 1980s",
+   "img": "File:Seattle skyline from Gas Works Park, circa 1980s.jpg",
+   "big": "SEATTLE",
+   "sub": "A retired man · 1985"
+  },
+  {
+   "at": "mullins",
+   "w": "Old",
+   "q": "United States courthouse",
    "big": "OLD COLA DRINKERS",
-   "sub": "Seattle · 1985"
+   "sub": "Then: a lawsuit"
   },
   {
    "at": "flop",
-   "q": "empty supermarket shelves",
+   "img": "File:2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg",
    "big": "FLOP"
   },
   {
    "at": "back",
+   "img": "File:Camion-Peterbilt-Coca-Cola.JPG",
    "big": "79 DAYS",
    "count": true,
-   "hit": true,
-   "img": "File:Camion-Peterbilt-Coca-Cola.JPG"
+   "hit": true
   },
   {
    "at": "tv",
@@ -203,43 +210,38 @@
    "sub": "ABC's Peter Jennings · July 1985"
   },
   {
-   "at": "tv",
-   "w": "coming",
-   "big": "IT'S BACK",
-   "img": "File:1987 RCA Dimenisa console TV set.JPG"
-  },
-  {
    "at": "classic",
+   "img": "File:Coca-Cola bottles.jpg",
    "big": "CLASSIC",
-   "hit": true,
-   "img": "File:Coca-Cola bottles.jpg"
+   "hit": true
   },
   {
    "at": "sales",
    "big": "#1 AGAIN",
    "sub": "Ahead of New Coke and Pepsi",
-   "img": "File:Can of Coca Cola (26899145485).jpg"
+   "img": "File:CocaCola miniatura.jpg"
   },
   {
    "at": "stunt",
-   "big": "A STUNT?",
-   "img": "File:World of Coke - Atlanta, GA.jpg"
+   "img": "File:World of Coke - Atlanta, GA.jpg",
+   "big": "A STUNT?"
   },
   {
    "at": "keough",
+   "img": "File:Coca-Cola World Headquarters.jpg",
+   "big": "COKE'S ANSWER",
+   "sub": "Donald Keough, Coke's president"
+  },
+  {
+   "at": "keough",
+   "w": "dumb",
    "big": "\"NOT THAT DUMB\"",
-   "sub": "Donald Keough, Coke's president",
-   "img": "File:Coca-Cola World Headquarters.jpg"
-  },
-  {
-   "at": "keough",
-   "w": "smart",
-   "big": "\"NOT THAT SMART\"",
+   "sub": "\"...and we're not that smart\"",
    "same": true
   },
   {
    "at": "end",
-   "q": "Coca-Cola bottle",
+   "img": "File:Coca Cola Flasche - Original Taste.jpg",
    "big": "200,000 TESTS",
    "hit": true
   },
