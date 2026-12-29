@@ -1,0 +1,19 @@
+newcoke hook 0.12 5.48 |  In 1985, Coca-Cola changed its secret formula, and America revolted.
+newcoke pepsi 5.8 4.85 |  Pepsi was catching up. In blind taste tests, people kept picking the sweeter Pepsi.
+newcoke tests 10.79 4.56 |  So Coke quietly tested a sweeter recipe on nearly 200,000 people.
+newcoke won 15.51 3.56 |  It beat Pepsi, it beat the old Coke. The numbers were clear.
+newcoke launch 19.27 3.65 |  And April boss Roberto goes way to unveiled new coke in New York.
+newcoke change 23.07 2.88 |  The first change to the formula in 99 years.
+newcoke blinked 26.15 4.33 |  Pepsi ran a full-page ad, the other guy blinked and gave its staff a day off.
+newcoke calls 30.73 2.99 |  Then the phones exploded. Thousands of angry calls a day.
+newcoke letters 33.87 1.8 |  around 40,000 letters.
+newcoke mullins 35.87 5.66 |  A retired man in Seattle started a group called Old Cola Drinkers of America, then he sued
+newcoke flop 41.73 3.62 |  New Coke was turning into one of the most famous flops in business history.
+newcoke back 45.65 2.87 |  79 days after launch, Koch gave up.
+newcoke tv 48.67 4.24 |  ABC interrupted a soap opera to break the news. The old coke was coming back.
+newcoke classic 53.12 1.48 |  Renamed Coca-Cola Classic.
+newcoke sales 54.79 3.72 |  Within months, Classic was outselling New Coke and Pepsi.
+newcoke stunt 58.71 2.26 |  Some said the whole thing was a genius stunt.
+newcoke keough 61.08 3.84 |  Coke's president answered, we're not that dumb, and we're not that smart.
+newcoke end 65.22 3.7 |  200,000 taste tests, and America just wanted the old one back.
+== newcoke 69.52

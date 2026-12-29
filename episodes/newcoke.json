@@ -1,0 +1,263 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "calls",
+   "back"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen eighty-five|1985}, Coca-Cola changed its secret formula. And America revolted.",
+   0.2
+  ],
+  [
+   "pepsi",
+   "Pepsi was catching up. In blind taste tests, people kept picking the sweeter Pepsi.",
+   0.15
+  ],
+  [
+   "tests",
+   "So Coke quietly tested a sweeter recipe, on nearly two hundred thousand people.",
+   0.15
+  ],
+  [
+   "won",
+   "It beat Pepsi. It beat the old Coke. The numbers were clear.",
+   0.2
+  ],
+  [
+   "launch",
+   "In April, boss Roberto Goizueta unveiled New Coke, in New York.",
+   0.15
+  ],
+  [
+   "change",
+   "The first change to the formula in ninety-nine years.",
+   0.2
+  ],
+  [
+   "blinked",
+   "Pepsi ran a full-page ad: the other guy blinked. And gave its staff a day off.",
+   0.25
+  ],
+  [
+   "calls",
+   "Then the phones exploded. Thousands of angry calls a day.",
+   0.15
+  ],
+  [
+   "letters",
+   "Around forty thousand letters.",
+   0.2
+  ],
+  [
+   "mullins",
+   "A retired man in Seattle started a group called Old Cola Drinkers of America. Then he sued.",
+   0.2
+  ],
+  [
+   "flop",
+   "New Coke was turning into one of the most famous flops in business history.",
+   0.3
+  ],
+  [
+   "back",
+   "Seventy-nine days after launch, Coke gave up.",
+   0.15
+  ],
+  [
+   "tv",
+   "ABC interrupted a soap opera to break the news. The old Coke was coming back.",
+   0.2
+  ],
+  [
+   "classic",
+   "Renamed Coca-Cola Classic.",
+   0.2
+  ],
+  [
+   "sales",
+   "Within months, Classic was outselling New Coke. And Pepsi.",
+   0.2
+  ],
+  [
+   "stunt",
+   "Some said the whole thing was a genius stunt.",
+   0.1
+  ],
+  [
+   "keough",
+   "Coke's president answered: we're not that dumb. And we're not that smart.",
+   0.3
+  ],
+  [
+   "end",
+   "Two hundred thousand taste tests. And America just wanted the old one back.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "img": "File:Coca-Cola glass bottle.png",
+   "big": "NEW FORMULA",
+   "sub": "Coca-Cola · 1985",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "America",
+   "q": "American flag waving",
+   "big": "REVOLTED"
+  },
+  {
+   "at": "pepsi",
+   "img": "File:PepsiBottle2.jpg",
+   "big": "PEPSI",
+   "sub": "Catching up"
+  },
+  {
+   "at": "pepsi",
+   "w": "blind",
+   "img": "File:Paper cup DS.jpg",
+   "big": "BLIND TEST"
+  },
+  {
+   "at": "tests",
+   "img": "File:Atlanta Dixie Coca-Cola Bottling Company Plant 2012 09 15 06 6270.JPG",
+   "big": "200,000",
+   "kick": "SECRET TASTE TESTS",
+   "count": true
+  },
+  {
+   "at": "won",
+   "img": "File:Coca-Cola can top.jpg",
+   "big": "IT WON",
+   "hit": true
+  },
+  {
+   "at": "launch",
+   "img": "File:Lincoln Center Twilight.jpg",
+   "big": "NEW COKE",
+   "sub": "Lincoln Center, New York · April 23, 1985"
+  },
+  {
+   "at": "change",
+   "img": "File:Cocacola-5cents-1900 edit1.jpg",
+   "big": "99 YEARS",
+   "kick": "FIRST CHANGE IN",
+   "count": true
+  },
+  {
+   "at": "blinked",
+   "big": "FULL-PAGE AD",
+   "sub": "Pepsi · April 1985",
+   "img": "File:A stack of newspapers.jpg",
+   "focus": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "at": "blinked",
+   "w": "other",
+   "big": "\"THE OTHER GUY BLINKED\"",
+   "sub": "Then a day off for Pepsi's staff",
+   "same": true,
+   "focus": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "at": "calls",
+   "img": "File:Wisconsin Bell Telephone Company Switchboard.jpg",
+   "big": "RING RING",
+   "hit": true
+  },
+  {
+   "at": "letters",
+   "img": "File:Stack of Envelopes by Martin Vorel.jpeg",
+   "big": "40,000",
+   "kick": "LETTERS",
+   "count": true
+  },
+  {
+   "at": "mullins",
+   "img": "File:Seattle skyline from Gas Works Park, circa 1980s.jpg",
+   "big": "SEATTLE",
+   "sub": "A retired man · 1985"
+  },
+  {
+   "at": "mullins",
+   "w": "Old",
+   "q": "United States courthouse",
+   "big": "OLD COLA DRINKERS",
+   "sub": "Then: a lawsuit"
+  },
+  {
+   "at": "flop",
+   "img": "File:2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg",
+   "big": "FLOP"
+  },
+  {
+   "at": "back",
+   "img": "File:Camion-Peterbilt-Coca-Cola.JPG",
+   "big": "79 DAYS",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "tv",
+   "img": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
+   "big": "BREAKING NEWS",
+   "sub": "ABC's Peter Jennings · July 1985"
+  },
+  {
+   "at": "classic",
+   "img": "File:Coca-Cola bottles.jpg",
+   "big": "CLASSIC",
+   "hit": true
+  },
+  {
+   "at": "sales",
+   "big": "#1 AGAIN",
+   "sub": "Ahead of New Coke and Pepsi",
+   "img": "File:CocaCola miniatura.jpg"
+  },
+  {
+   "at": "stunt",
+   "img": "File:World of Coke - Atlanta, GA.jpg",
+   "big": "A STUNT?"
+  },
+  {
+   "at": "keough",
+   "img": "File:Coca-Cola World Headquarters.jpg",
+   "big": "COKE'S ANSWER",
+   "sub": "Donald Keough, Coke's president"
+  },
+  {
+   "at": "keough",
+   "w": "dumb",
+   "big": "\"NOT THAT DUMB\"",
+   "sub": "\"...and we're not that smart\"",
+   "same": true
+  },
+  {
+   "at": "end",
+   "img": "File:Coca Cola Flasche - Original Taste.jpg",
+   "big": "200,000 TESTS",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "w": "old",
+   "big": "OLD COKE WINS",
+   "same": true
+  }
+ ]
+}
