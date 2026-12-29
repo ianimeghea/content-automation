@@ -111,8 +111,8 @@
   {
    "at": "hook",
    "w": "revolted",
-   "q": "protest crowd signs 1980s",
-   "big": "REVOLT"
+   "big": "REVOLT",
+   "q": "protesters holding placards"
   },
   {
    "at": "pepsi",
@@ -123,8 +123,8 @@
   {
    "at": "pepsi",
    "w": "blind",
-   "q": "soda taste test cups",
-   "big": "BLIND TEST"
+   "big": "BLIND TEST",
+   "q": "paper cups"
   },
   {
    "at": "tests",
@@ -173,10 +173,10 @@
   },
   {
    "at": "letters",
-   "q": "pile of letters mail",
    "big": "40,000",
    "kick": "LETTERS",
-   "count": true
+   "count": true,
+   "q": "stack of envelopes letters"
   },
   {
    "at": "mullins",
@@ -191,10 +191,10 @@
   },
   {
    "at": "back",
-   "q": "Coca-Cola delivery truck vintage",
    "big": "79 DAYS",
    "count": true,
-   "hit": true
+   "hit": true,
+   "img": "File:Camion-Peterbilt-Coca-Cola.JPG"
   },
   {
    "at": "tv",
@@ -205,31 +205,31 @@
   {
    "at": "tv",
    "w": "coming",
-   "q": "vintage television set 1980s",
-   "big": "IT'S BACK"
+   "big": "IT'S BACK",
+   "img": "File:1987 RCA Dimenisa console TV set.JPG"
   },
   {
    "at": "classic",
-   "q": "Coca-Cola Classic can",
    "big": "CLASSIC",
-   "hit": true
+   "hit": true,
+   "img": "File:Coca-Cola bottles.jpg"
   },
   {
    "at": "sales",
-   "q": "Coca-Cola bottles crates",
    "big": "#1 AGAIN",
-   "sub": "Ahead of New Coke and Pepsi"
+   "sub": "Ahead of New Coke and Pepsi",
+   "img": "File:Can of Coca Cola (26899145485).jpg"
   },
   {
    "at": "stunt",
-   "q": "Coca-Cola headquarters Atlanta",
-   "big": "A STUNT?"
+   "big": "A STUNT?",
+   "img": "File:World of Coke - Atlanta, GA.jpg"
   },
   {
    "at": "keough",
-   "q": "Coca-Cola North Avenue tower Atlanta",
    "big": "\"NOT THAT DUMB\"",
-   "sub": "Donald Keough, Coke's president"
+   "sub": "Donald Keough, Coke's president",
+   "img": "File:Coca-Cola World Headquarters.jpg"
   },
   {
    "at": "keough",
