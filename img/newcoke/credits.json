@@ -1,7 +1,7 @@
 [
  {
   "n": 0,
-  "src": "Coca-Cola glass bottle",
+  "src": "File:Coca-Cola glass bottle.png",
   "file": "File:Coca-Cola glass bottle.png",
   "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_glass_bottle.png",
   "author": "Oleg Yunakov",
@@ -10,20 +10,16 @@
  },
  {
   "n": 1,
-  "src": "protesters holding placards",
-  "file": "File:Elderly woman holding a placard at a peaceful protest for the safety of Jain temples.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Elderly_woman_holding_a_placard_at_a_peaceful_protest_for_the_safety_of_Jain_temples.jpg",
-  "author": "Hiten Jain (Glory of Jainism)",
+  "src": "American flag waving",
+  "file": "File:American Flag Waving on a Flag Pole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:American_Flag_Waving_on_a_Flag_Pole.jpg",
+  "author": "Noah Wulf",
   "license": "CC BY-SA 4.0",
-  "face": [
-   0.608,
-   0.89,
-   0.181
-  ]
+  "face": null
  },
  {
   "n": 2,
-  "src": "Pepsi-Cola bottle vintage",
+  "src": "File:PepsiBottle2.jpg",
   "file": "File:PepsiBottle2.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:PepsiBottle2.jpg",
   "author": "The Legacy",
@@ -32,7 +28,7 @@
  },
  {
   "n": 3,
-  "src": "paper cups",
+  "src": "File:Paper cup DS.jpg",
   "file": "File:Paper cup DS.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Paper_cup_DS.jpg",
   "author": "Augustus Binu : flickr",
@@ -41,7 +37,7 @@
  },
  {
   "n": 4,
-  "src": "Coca-Cola bottles",
+  "src": "File:Atlanta Dixie Coca-Cola Bottling Company Plant 2012 09 15 06 6270.JPG",
   "file": "File:Atlanta Dixie Coca-Cola Bottling Company Plant 2012 09 15 06 6270.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Atlanta_Dixie_Coca-Cola_Bottling_Company_Plant_2012_09_15_06_6270.JPG",
   "author": "Ganeshk",
@@ -50,11 +46,11 @@
  },
  {
   "n": 5,
-  "src": "Coca-Cola can",
-  "file": "File:COCA-COLA CAN CHINESE VERSION.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:COCA-COLA_CAN_CHINESE_VERSION.jpg",
-  "author": "Dinkun Chen",
-  "license": "CC BY-SA 4.0",
+  "src": "File:Coca-Cola can top.jpg",
+  "file": "File:Coca-Cola can top.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_can_top.jpg",
+  "author": "ZooFari",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -72,7 +68,7 @@
  },
  {
   "n": 7,
-  "src": "Coca-Cola 1900 advertisement",
+  "src": "File:Cocacola-5cents-1900 edit1.jpg",
   "file": "File:Cocacola-5cents-1900 edit1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900_edit1.jpg",
   "author": "Artist not credited. derivative work (restoration): Victorrocha (talk) Cocacola-5cents-1900.jpg: '",
@@ -84,26 +80,8 @@
   ]
  },
  {
-  "n": 8,
-  "src": "newspaper printing press",
-  "file": "File:RIAN archive 360268 Printing Pravda.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_360268_Printing_Pravda.jpg",
-  "author": "A. Cheprunov / А. Чепрунов",
-  "license": "CC BY-SA 3.0",
-  "face": null
- },
- {
-  "n": 9,
-  "src": "Pepsi cans",
-  "file": "File:Vintage Pepsi Can Novelty Radio, AM-FM Bands, A Newer Version Of This Radio, Made In China (49430989576).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Vintage_Pepsi_Can_Novelty_Radio,_AM-FM_Bands,_A_Newer_Version_Of_This_Radio,_Made_In_China_(49430989576).jpg",
-  "author": "Joe Haupt from USA",
-  "license": "CC BY-SA 2.0",
-  "face": null
- },
- {
   "n": 10,
-  "src": "telephone switchboard operators",
+  "src": "File:Wisconsin Bell Telephone Company Switchboard.jpg",
   "file": "File:Wisconsin Bell Telephone Company Switchboard.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Wisconsin_Bell_Telephone_Company_Switchboard.jpg",
   "author": "ID#: Gary Langebartels / FortepanIowa",
@@ -116,7 +94,7 @@
  },
  {
   "n": 11,
-  "src": "stack of envelopes letters",
+  "src": "File:Stack of Envelopes by Martin Vorel.jpeg",
   "file": "File:Stack of Envelopes by Martin Vorel.jpeg",
   "page": "https://commons.wikimedia.org/wiki/File:Stack_of_Envelopes_by_Martin_Vorel.jpeg",
   "author": "Martin Vorel",
@@ -125,7 +103,7 @@
  },
  {
   "n": 12,
-  "src": "Seattle skyline 1980s",
+  "src": "File:Seattle skyline from Gas Works Park, circa 1980s.jpg",
   "file": "File:Seattle skyline from Gas Works Park, circa 1980s.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Seattle_skyline_from_Gas_Works_Park,_circa_1980s.jpg",
   "author": "Seattle Municipal Archives from Seattle, WA",
@@ -134,7 +112,16 @@
  },
  {
   "n": 13,
-  "src": "empty supermarket shelves",
+  "src": "United States courthouse",
+  "file": "File:USSupremeCourtWestFacade.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:USSupremeCourtWestFacade.JPG",
+  "author": "UpstateNYer",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 14,
+  "src": "File:2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg",
   "file": "File:2020-03-15 Empty supermarket shelves in Australian supermarket 05.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_05.jpg",
   "author": "Maksym Kozlenko",
@@ -142,7 +129,7 @@
   "face": null
  },
  {
-  "n": 14,
+  "n": 15,
   "src": "File:Camion-Peterbilt-Coca-Cola.JPG",
   "file": "File:Camion-Peterbilt-Coca-Cola.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Camion-Peterbilt-Coca-Cola.JPG",
@@ -151,7 +138,7 @@
   "face": null
  },
  {
-  "n": 15,
+  "n": 16,
   "src": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
   "file": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1968_Journalist_%26_News_Anchor_Peter_Jennings_Press_Photo_-_ABC_News.jpg",
@@ -164,15 +151,6 @@
   ]
  },
  {
-  "n": 16,
-  "src": "File:1987 RCA Dimenisa console TV set.JPG",
-  "file": "File:1987 RCA Dimenisa console TV set.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:1987_RCA_Dimenisa_console_TV_set.JPG",
-  "author": "Daniel Christensen",
-  "license": "CC BY 3.0",
-  "face": null
- },
- {
   "n": 17,
   "src": "File:Coca-Cola bottles.jpg",
   "file": "File:Coca-Cola bottles.jpg",
@@ -183,11 +161,11 @@
  },
  {
   "n": 18,
-  "src": "File:Can of Coca Cola (26899145485).jpg",
-  "file": "File:Can of Coca Cola (26899145485).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Can_of_Coca_Cola_(26899145485).jpg",
-  "author": "Willis Lam",
-  "license": "CC BY-SA 2.0",
+  "src": "File:CocaCola miniatura.jpg",
+  "file": "File:CocaCola miniatura.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CocaCola_miniatura.jpg",
+  "author": "Jorge Barrios",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -214,7 +192,7 @@
  },
  {
   "n": 22,
-  "src": "Coca-Cola bottle",
+  "src": "File:Coca Cola Flasche - Original Taste.jpg",
   "file": "File:Coca Cola Flasche - Original Taste.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg",
   "author": "DYVER",
