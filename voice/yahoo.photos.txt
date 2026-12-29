@@ -1,22 +1,9 @@
-0 File:Microsoft Redmond Campus redevelopment aerial view, Sept. 2021.jpg | CC BY-SA 2.0 | Atomic Taco | face None
-2 File:Stanford University Main Quad - 7 June 2009.jpg | CC BY 2.0 | Steve Jurvetson from Menlo Park, USA | face None
-3 File:Jerry Yang and David Filo.jpg | CC BY 2.0 | Mitchell Aidelbaum from San Francisco, CA, USA | face [0.398, 0.47, 0.396]
-4 File:Jerry Yang and David Filo.jpg | CC BY 2.0 | Mitchell Aidelbaum from San Francisco, CA, USA | face [0.398, 0.47, 0.396]
-5 File:Yahoo! Sunnyvale HQ (2018) (43714753101).jpg | CC BY-SA 2.0 | Scott Schiller | face None
-6 File:Conde Nast Building, Manhattan, New York (7237735828).jpg | CC BY-SA 2.0 | Ken Lund from Reno, Nevada, USA | face None
-7 File:Google Campus, Mountain View, CA.jpg | CC BY 3.0 | Austin McKinley | face [0.275, 0.51, 0.09]
-8 File:Rudbeckia hirta flower closeup.jpg | CC0 | Dcoetzee | face None
-9 File:New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif | Public domain | Carol M. Highsmith | face None
-10 File:Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg | CC BY-SA 2.0 | James Petts from London, England | face None
-14 File:Steve ballmer 2007 outdoors2-2.jpg | CC BY-SA 3.0 | Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se). de | face [0.364, 0.448, 0.365]
-16 File:Carl Icahn, 1980s.jpg | CC0 | AviateHistory | face [0.409, 0.267, 0.242]
-17 File:Jerry Yang and David Filo.jpg | CC BY 2.0 | Mitchell Aidelbaum from San Francisco, CA, USA | face [0.398, 0.47, 0.396]
-18 File:Marissa Mayer, World Economic Forum 2013 III.jpg | CC BY-SA 2.0 | World Economic Forum | face [0.362, 0.438, 0.396]
-21 File:FEMA - 5399 - Photograph by Andrea Booher taken on 09-28-2001 in New York.jpg | Public domain | Andrea Booher | face None
-NO USABLE PHOTO for:
-shot 1 (Yahoo! headquarters Sunnyvale): File:Yahoo Headquarters.jpg: too small; File:Entrance To Yahoo Headquarters 2.jpg: too small
-shot 12 (Microsoft Building 92): 
-shot 15 (stock market crash board): 
-shot 19 (Tumblr headquarters New York): 
-shot 20 (laptop keyboard dark): 
-shot 23 (Yahoo! headquarters Sunnyvale): File:Yahoo Headquarters.jpg: too small; File:Entrance To Yahoo Headquarters 2.jpg: too small
+1 File:Yahoo! Sunnyvale HQ (2018) (43714753101).jpg | CC BY-SA 2.0 | Scott Schiller | face None
+8 File:Microsoft sign closeup.jpg | Public domain | unknown | face None
+12 File:Microsoft building 17 front door.jpg | Public domain | Derrick Coetzee | face None
+15 File:Carl Icahn, 1980s.jpg | CC0 | AviateHistory | face [0.409, 0.267, 0.242]
+16 File:Jerry Yang and David Filo.jpg | CC BY 2.0 | Mitchell Aidelbaum from San Francisco, CA, USA | face [0.398, 0.47, 0.396]
+17 File:Marissa Mayer, World Economic Forum 2013 III.jpg | CC BY-SA 2.0 | World Economic Forum | face [0.362, 0.438, 0.396]
+19 File:Rear of rack at NERSC data center - closeup.jpg | CC0 | Derrick Coetzee from Berkeley, CA, USA | face [0.119, 0.348, 0.051]
+20 File:Barclay-Vesey Building 140 West Street.jpg | CC BY-SA 4.0 | Beyond My Ken | face [0.774, 0.224, 0.035]
+22 File:Yahoo! Sunnyvale HQ (2018) (43714753101).jpg | CC BY-SA 2.0 | Scott Schiller | face None
