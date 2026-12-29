@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "A hundred years ago, every school on Earth almost taught a made-up language.",
+   0.3
+  ],
+  [
+   "doctor",
+   "In {eighteen eighty-seven|1887}, a Warsaw eye doctor, Ludwik Zamenhof, published it.",
+   0.15
+  ],
+  [
+   "hope",
+   "His pen name was Doctor Esperanto. It means, one who hopes.",
+   0.2
+  ],
+  [
+   "rules",
+   "Just sixteen grammar rules, so anyone could learn it fast.",
+   0.2
+  ],
+  [
+   "league",
+   "After World War One, League of Nations delegates proposed teaching it in schools everywhere.",
+   0.15
+  ],
+  [
+   "non",
+   "Most liked the idea. France said non.",
+   0.25
+  ],
+  [
+   "why",
+   "Reportedly, it feared a rival to French, the language of diplomacy.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "passes",
+   "This time, France shrugs. The plan passes.",
+   0.15
+  ],
+  [
+   "kids",
+   "By {nineteen thirty|1930}, kids from Tokyo to Texas learn Esperanto.",
+   0.2
+  ],
+  [
+   "coffee",
+   "Order coffee anywhere on Earth in the same words. Unu kafon, mi petas!",
+   0.2
+  ],
+  [
+   "pop",
+   "Pop songs, movies, comics. All in Esperanto.",
+   0.15
+  ],
+  [
+   "english",
+   "English becomes a quaint hobby, like knitting.",
+   0.2
+  ],
+  [
+   "cat",
+   "I teach English. I have one student. It's my cat.",
+   0.3,
+   "teacher"
+  ],
+  [
+   "web",
+   "And when the internet arrives, every comment section argues in perfect grammar.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, Esperanto is still waiting for its big break. Hopefully.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "teacher": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
