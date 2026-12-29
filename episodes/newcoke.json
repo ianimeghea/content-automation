@@ -156,14 +156,22 @@
    "at": "blinked",
    "big": "FULL-PAGE AD",
    "sub": "Pepsi · April 1985",
-   "img": "File:A stack of newspapers.jpg"
+   "img": "File:A stack of newspapers.jpg",
+   "focus": [
+    0.0,
+    0.5
+   ]
   },
   {
    "at": "blinked",
    "w": "other",
    "big": "\"THE OTHER GUY BLINKED\"",
    "sub": "Then a day off for Pepsi's staff",
-   "same": true
+   "same": true,
+   "focus": [
+    0.0,
+    0.5
+   ]
   },
   {
    "at": "calls",
