@@ -11,7 +11,7 @@
  "lines": [
   [
    "hook",
-   "Microsoft offered forty-four billion dollars for Yahoo. Yahoo said no.",
+   "Microsoft offered {forty-four billion dollars|$44 billion} for Yahoo. Yahoo said no.",
    0.2
   ],
   [
@@ -26,7 +26,7 @@
   ],
   [
    "king",
-   "By {two thousand|2000}, Yahoo ruled the internet. Worth over a hundred billion.",
+   "By {two thousand|2000}, Yahoo ruled the internet. Worth over {a hundred billion|$100 billion}.",
    0.2
   ],
   [
@@ -36,22 +36,22 @@
   ],
   [
    "offer",
-   "February {two thousand eight|2008}. Microsoft offers thirty-one dollars a share.",
+   "February {two thousand eight|2008}. Microsoft offers {thirty-one dollars|$31} a share.",
    0.15
   ],
   [
    "premium",
-   "Forty-four point six billion. A sixty-two percent premium.",
+   "{Forty-four point six billion|$44.6 billion}. A {sixty-two percent|62%} premium.",
    0.2
   ],
   [
    "no",
-   "Ten days later, Yahoo says no. Far too low.",
+   "{Ten|10} days later, Yahoo says no. Far too low.",
    0.2
   ],
   [
    "raise",
-   "Microsoft goes up to thirty-three dollars. Yahoo reportedly wants thirty-seven.",
+   "Microsoft goes up to {thirty-three dollars|$33}. Yahoo reportedly wants {thirty-seven|$37}.",
    0.2
   ],
   [
@@ -76,12 +76,12 @@
   ],
   [
    "tumblr",
-   "She buys Tumblr, for one point one billion.",
+   "She buys Tumblr, for {one point one billion|$1.1 billion}.",
    0.15
   ],
   [
    "hack",
-   "Then Yahoo reveals hackers hit over a billion accounts.",
+   "Then Yahoo reveals hackers hit over {a billion|1 billion} accounts.",
    0.25
   ],
   [
@@ -91,12 +91,12 @@
   ],
   [
    "price",
-   "Final price: four point four eight billion.",
+   "Final price: {four point four eight billion|$4.48 billion}.",
    0.25
   ],
   [
    "end",
-   "Forty-four billion? No thanks. Then it sold for under five.",
+   "{Forty-four billion|$44 billion}? No thanks. Then it sold for under {five|5}.",
    0.6
   ]
  ],
