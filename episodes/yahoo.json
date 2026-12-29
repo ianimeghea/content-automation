@@ -1,0 +1,276 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "gone",
+   "verizon"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Microsoft offered forty-four billion dollars for Yahoo. Yahoo said no.",
+   0.2
+  ],
+  [
+   "start",
+   "In {nineteen ninety-four|1994}, two Stanford students, Jerry Yang and David Filo, listed their favorite websites.",
+   0.15
+  ],
+  [
+   "name",
+   "Jerry and David's Guide to the World Wide Web. Then, Yahoo.",
+   0.2
+  ],
+  [
+   "king",
+   "By {two thousand|2000}, Yahoo ruled the internet. Worth over a hundred billion dollars.",
+   0.2
+  ],
+  [
+   "google",
+   "But Google was winning search. And Microsoft wanted in.",
+   0.15
+  ],
+  [
+   "offer",
+   "February {two thousand eight|2008}. Microsoft offers thirty-one dollars a share.",
+   0.15
+  ],
+  [
+   "premium",
+   "Forty-four point six billion. A sixty-two percent premium.",
+   0.2
+  ],
+  [
+   "no",
+   "Ten days later, Yahoo's board says no. It substantially undervalues Yahoo.",
+   0.2
+  ],
+  [
+   "raise",
+   "Microsoft goes up to thirty-three dollars. Yahoo reportedly wants thirty-seven.",
+   0.2
+  ],
+  [
+   "gone",
+   "In May, Steve Ballmer walks away.",
+   0.25
+  ],
+  [
+   "drop",
+   "The next trading day, Yahoo's stock falls fifteen percent.",
+   0.15
+  ],
+  [
+   "icahn",
+   "Shareholders revolt. Carl Icahn wins seats on the board.",
+   0.15
+  ],
+  [
+   "yang",
+   "By November, Jerry Yang steps down as CEO.",
+   0.2
+  ],
+  [
+   "mayer",
+   "In {twenty twelve|2012}, Marissa Mayer arrives from Google.",
+   0.15
+  ],
+  [
+   "tumblr",
+   "She buys Tumblr, for one point one billion.",
+   0.15
+  ],
+  [
+   "hack",
+   "Then Yahoo reveals hackers hit over a billion accounts.",
+   0.25
+  ],
+  [
+   "verizon",
+   "In {twenty seventeen|2017}, Verizon buys Yahoo's main business. Then cuts three hundred fifty million off the price.",
+   0.15
+  ],
+  [
+   "price",
+   "Final price: four point four eight billion.",
+   0.25
+  ],
+  [
+   "end",
+   "Yahoo said no to forty-four billion. Then sold for under five.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "big": "$44.6 BILLION",
+   "kick": "MICROSOFT'S OFFER",
+   "q": "Microsoft Redmond campus",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "Yahoo",
+   "big": "NO.",
+   "q": "Yahoo! headquarters Sunnyvale"
+  },
+  {
+   "at": "start",
+   "big": "STANFORD",
+   "sub": "1994",
+   "q": "Stanford University Main Quad"
+  },
+  {
+   "at": "start",
+   "w": "Jerry",
+   "big": "JERRY YANG",
+   "sub": "Co-founder",
+   "q": "Jerry Yang"
+  },
+  {
+   "at": "start",
+   "w": "David",
+   "big": "DAVID FILO",
+   "sub": "Co-founder",
+   "q": "David Filo"
+  },
+  {
+   "at": "name",
+   "big": "YAHOO!",
+   "kick": "JERRY AND DAVID'S GUIDE",
+   "q": "Yahoo! sign Sunnyvale"
+  },
+  {
+   "at": "king",
+   "big": "$100 BILLION+",
+   "kick": "KING OF THE INTERNET",
+   "sub": "2000",
+   "count": true,
+   "hit": true,
+   "q": "Nasdaq MarketSite Times Square"
+  },
+  {
+   "at": "google",
+   "big": "GOOGLE",
+   "sub": "Taking over search",
+   "q": "Googleplex"
+  },
+  {
+   "at": "offer",
+   "big": "$31 A SHARE",
+   "sub": "Microsoft · February 2008",
+   "count": true,
+   "q": "Microsoft Redmond campus building"
+  },
+  {
+   "at": "premium",
+   "big": "+62%",
+   "kick": "$44.6 BILLION",
+   "count": true,
+   "q": "New York Stock Exchange trading floor"
+  },
+  {
+   "at": "no",
+   "big": "NO",
+   "kick": "YAHOO'S BOARD",
+   "hit": true,
+   "q": "boardroom table"
+  },
+  {
+   "at": "no",
+   "w": "undervalues",
+   "big": "\"UNDERVALUES\"",
+   "same": true
+  },
+  {
+   "at": "raise",
+   "big": "$33",
+   "kick": "MICROSOFT RAISES",
+   "count": true,
+   "q": "Microsoft Building 92"
+  },
+  {
+   "at": "raise",
+   "w": "wants",
+   "big": "$37?",
+   "kick": "YAHOO WANTS",
+   "same": true
+  },
+  {
+   "at": "gone",
+   "big": "WALKS AWAY",
+   "sub": "Steve Ballmer · May 2008",
+   "hit": true,
+   "q": "Steve Ballmer"
+  },
+  {
+   "at": "drop",
+   "big": "-15%",
+   "count": true,
+   "q": "stock market crash board"
+  },
+  {
+   "at": "icahn",
+   "big": "CARL ICAHN",
+   "sub": "Investor",
+   "q": "Carl Icahn"
+  },
+  {
+   "at": "yang",
+   "big": "STEPS DOWN",
+   "sub": "Jerry Yang · November 2008",
+   "q": "Jerry Yang"
+  },
+  {
+   "at": "mayer",
+   "big": "MARISSA MAYER",
+   "sub": "From Google · 2012",
+   "q": "Marissa Mayer"
+  },
+  {
+   "at": "tumblr",
+   "big": "$1.1 BILLION",
+   "kick": "TUMBLR",
+   "count": true,
+   "q": "Tumblr headquarters New York"
+  },
+  {
+   "at": "hack",
+   "big": "HACKED",
+   "kick": "OVER 1 BILLION ACCOUNTS",
+   "hit": true,
+   "q": "laptop keyboard dark"
+  },
+  {
+   "at": "verizon",
+   "big": "VERIZON",
+   "sub": "2017",
+   "q": "Verizon Building New York"
+  },
+  {
+   "at": "verizon",
+   "w": "cuts",
+   "big": "-$350 MILLION",
+   "same": true
+  },
+  {
+   "at": "price",
+   "big": "$4.48 BILLION",
+   "kick": "FINAL PRICE",
+   "hit": true,
+   "q": "Yahoo! headquarters Sunnyvale"
+  },
+  {
+   "at": "end",
+   "big": "UNDER $5B",
+   "kick": "SAID NO TO $44.6B",
+   "same": true
+  }
+ ]
+}
