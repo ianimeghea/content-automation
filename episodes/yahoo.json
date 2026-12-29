@@ -16,7 +16,7 @@
   ],
   [
    "start",
-   "In {nineteen ninety-four|1994}, two Stanford students, Jerry Yang and David Filo, listed their favorite websites.",
+   "In {nineteen ninety-four|1994}, Stanford students Jerry Yang and David Filo listed their favorite websites.",
    0.15
   ],
   [
@@ -26,7 +26,7 @@
   ],
   [
    "king",
-   "By {two thousand|2000}, Yahoo ruled the internet. Worth over a hundred billion dollars.",
+   "By {two thousand|2000}, Yahoo ruled the internet. Worth over a hundred billion.",
    0.2
   ],
   [
@@ -46,7 +46,7 @@
   ],
   [
    "no",
-   "Ten days later, Yahoo's board says no. It substantially undervalues Yahoo.",
+   "Ten days later, Yahoo says no. Far too low.",
    0.2
   ],
   [
@@ -60,13 +60,8 @@
    0.25
   ],
   [
-   "drop",
-   "The next trading day, Yahoo's stock falls fifteen percent.",
-   0.15
-  ],
-  [
    "icahn",
-   "Shareholders revolt. Carl Icahn wins seats on the board.",
+   "Shareholders revolt. Carl Icahn joins the board.",
    0.15
   ],
   [
@@ -91,7 +86,7 @@
   ],
   [
    "verizon",
-   "In {twenty seventeen|2017}, Verizon buys Yahoo's main business. Then cuts three hundred fifty million off the price.",
+   "In {twenty seventeen|2017}, Verizon buys Yahoo's main business. After the hacks, it cuts the price.",
    0.15
   ],
   [
@@ -101,7 +96,7 @@
   ],
   [
    "end",
-   "Yahoo said no to forty-four billion. Then sold for under five.",
+   "Forty-four billion? No thanks. Then it sold for under five.",
    0.6
   ]
  ],
@@ -178,14 +173,14 @@
   {
    "at": "no",
    "big": "NO",
-   "kick": "YAHOO'S BOARD",
+   "kick": "YAHOO SAYS",
    "hit": true,
    "q": "boardroom table"
   },
   {
    "at": "no",
-   "w": "undervalues",
-   "big": "\"UNDERVALUES\"",
+   "w": "low",
+   "big": "TOO LOW",
    "same": true
   },
   {
@@ -208,12 +203,6 @@
    "sub": "Steve Ballmer · May 2008",
    "hit": true,
    "q": "Steve Ballmer"
-  },
-  {
-   "at": "drop",
-   "big": "-15%",
-   "count": true,
-   "q": "stock market crash board"
   },
   {
    "at": "icahn",
@@ -257,7 +246,8 @@
    "at": "verizon",
    "w": "cuts",
    "big": "-$350 MILLION",
-   "same": true
+   "same": true,
+   "sub": "After the hacks"
   },
   {
    "at": "price",
@@ -270,7 +260,8 @@
    "at": "end",
    "big": "UNDER $5B",
    "kick": "SAID NO TO $44.6B",
-   "same": true
+   "same": true,
+   "w": "five"
   }
  ]
 }
