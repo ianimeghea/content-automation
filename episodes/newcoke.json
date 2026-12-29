@@ -1,0 +1,253 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "calls",
+   "back"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen eighty-five|1985}, Coca-Cola changed its secret formula. And America revolted.",
+   0.2
+  ],
+  [
+   "pepsi",
+   "Pepsi was catching up. In blind taste tests, people kept picking the sweeter Pepsi.",
+   0.15
+  ],
+  [
+   "tests",
+   "So Coke quietly tested a sweeter recipe, on nearly two hundred thousand people.",
+   0.15
+  ],
+  [
+   "won",
+   "It beat Pepsi. It beat the old Coke. The numbers were clear.",
+   0.2
+  ],
+  [
+   "launch",
+   "In April, boss Roberto Goizueta unveiled New Coke, in New York.",
+   0.15
+  ],
+  [
+   "change",
+   "The first change to the formula in ninety-nine years.",
+   0.2
+  ],
+  [
+   "blinked",
+   "Pepsi ran a full-page ad: the other guy blinked. And gave its staff a day off.",
+   0.25
+  ],
+  [
+   "calls",
+   "Then the phones exploded. Thousands of angry calls a day.",
+   0.15
+  ],
+  [
+   "letters",
+   "Around forty thousand letters.",
+   0.2
+  ],
+  [
+   "mullins",
+   "A retired man in Seattle started a group called Old Cola Drinkers of America. Then he sued.",
+   0.2
+  ],
+  [
+   "flop",
+   "New Coke was turning into one of the most famous flops in business history.",
+   0.3
+  ],
+  [
+   "back",
+   "Seventy-nine days after launch, Coke gave up.",
+   0.15
+  ],
+  [
+   "tv",
+   "ABC interrupted a soap opera to break the news. The old Coke was coming back.",
+   0.2
+  ],
+  [
+   "classic",
+   "Renamed Coca-Cola Classic.",
+   0.2
+  ],
+  [
+   "sales",
+   "Within months, Classic was outselling New Coke. And Pepsi.",
+   0.2
+  ],
+  [
+   "stunt",
+   "Some said the whole thing was a genius stunt.",
+   0.1
+  ],
+  [
+   "keough",
+   "Coke's president answered: we're not that dumb. And we're not that smart.",
+   0.3
+  ],
+  [
+   "end",
+   "Two hundred thousand taste tests. And America just wanted the old one back.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Coca-Cola glass bottle",
+   "big": "NEW FORMULA",
+   "sub": "Coca-Cola · 1985",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "revolted",
+   "q": "protest crowd signs 1980s",
+   "big": "REVOLT"
+  },
+  {
+   "at": "pepsi",
+   "q": "Pepsi-Cola bottle vintage",
+   "big": "PEPSI",
+   "sub": "Catching up"
+  },
+  {
+   "at": "pepsi",
+   "w": "blind",
+   "q": "soda taste test cups",
+   "big": "BLIND TEST"
+  },
+  {
+   "at": "tests",
+   "q": "Coca-Cola bottles",
+   "big": "200,000",
+   "kick": "SECRET TASTE TESTS",
+   "count": true
+  },
+  {
+   "at": "won",
+   "q": "Coca-Cola can",
+   "big": "IT WON",
+   "hit": true
+  },
+  {
+   "at": "launch",
+   "img": "File:Lincoln Center Twilight.jpg",
+   "big": "NEW COKE",
+   "sub": "Lincoln Center, New York · April 23, 1985"
+  },
+  {
+   "at": "change",
+   "q": "Coca-Cola 1900 advertisement",
+   "big": "99 YEARS",
+   "kick": "FIRST CHANGE IN",
+   "count": true
+  },
+  {
+   "at": "blinked",
+   "q": "newspaper printing press",
+   "big": "\"THE OTHER GUY BLINKED\"",
+   "sub": "Pepsi's full-page ad"
+  },
+  {
+   "at": "blinked",
+   "w": "day",
+   "q": "Pepsi cans",
+   "big": "DAY OFF",
+   "sub": "for Pepsi's staff"
+  },
+  {
+   "at": "calls",
+   "q": "telephone switchboard operators",
+   "big": "RING RING",
+   "hit": true
+  },
+  {
+   "at": "letters",
+   "q": "pile of letters mail",
+   "big": "40,000",
+   "kick": "LETTERS",
+   "count": true
+  },
+  {
+   "at": "mullins",
+   "q": "Seattle skyline 1980s",
+   "big": "OLD COLA DRINKERS",
+   "sub": "Seattle · 1985"
+  },
+  {
+   "at": "flop",
+   "q": "empty supermarket shelves",
+   "big": "FLOP"
+  },
+  {
+   "at": "back",
+   "q": "Coca-Cola delivery truck vintage",
+   "big": "79 DAYS",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "tv",
+   "img": "File:1968 Journalist & News Anchor Peter Jennings Press Photo - ABC News.jpg",
+   "big": "BREAKING NEWS",
+   "sub": "ABC's Peter Jennings · July 1985"
+  },
+  {
+   "at": "tv",
+   "w": "coming",
+   "q": "vintage television set 1980s",
+   "big": "IT'S BACK"
+  },
+  {
+   "at": "classic",
+   "q": "Coca-Cola Classic can",
+   "big": "CLASSIC",
+   "hit": true
+  },
+  {
+   "at": "sales",
+   "q": "Coca-Cola bottles crates",
+   "big": "#1 AGAIN",
+   "sub": "Ahead of New Coke and Pepsi"
+  },
+  {
+   "at": "stunt",
+   "q": "Coca-Cola headquarters Atlanta",
+   "big": "A STUNT?"
+  },
+  {
+   "at": "keough",
+   "q": "Coca-Cola North Avenue tower Atlanta",
+   "big": "\"NOT THAT DUMB\"",
+   "sub": "Donald Keough, Coke's president"
+  },
+  {
+   "at": "keough",
+   "w": "smart",
+   "big": "\"NOT THAT SMART\"",
+   "same": true
+  },
+  {
+   "at": "end",
+   "q": "Coca-Cola bottle",
+   "big": "200,000 TESTS",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "w": "old",
+   "big": "OLD COKE WINS",
+   "same": true
+  }
+ ]
+}
