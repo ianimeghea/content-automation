@@ -1,0 +1,16 @@
+vinland hook 0.12 4.62 |  Vikings reached America nearly 500 years before Columbus. So why did they leave?
+vinland leif 5.04 2.39 |  Leaf Erickson sailed west from Greenland.
+vinland vinland 7.59 3.26 |  He called the new land, Vinland. The story goes for its wild grapes.
+vinland camp 11.04 4.55 |  In Newfoundland, they built salt halls. Tree rings date their axe cuts to 10-21.
+vinland locals 15.79 2.78 |  But the sagas say trade with the locals turned into fights.
+vinland left 18.72 3.83 |  Greenland had just a few thousand people. Within a few years they left.
+vinland reroll 22.9 1.13 |  So let's reroll.
+vinland stay 24.52 3.11 |  This time, they stay, and they pick trading over fighting.
+vinland syrup 27.78 3.89 |  Viking swap iron axes for maple syrup, meat is never the same.
+vinland town 31.87 3.03 |  By 1100, long ships row up the St. Lawrence.
+vinland horns 35.1 2.63 |  horns on a helmet, who would wear that?
+vinland fish 38.03 2.54 |  Thanksgiving dinner is loot-fisk, nobody is thankful.
+vinland flat 40.77 3.8 |  Flat pack long houses go coast to coast, instructions in ruins.
+vinland columbus 44.77 3.96 |  In 1492, Columbus lands a Viking asks for his paperwork.
+vinland end 49.08 5.36 |  In our timeline, they went home. Leaf got a day in October. Columbus got the long weekend.
+== vinland 55.14
