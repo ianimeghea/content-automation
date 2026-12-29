@@ -1,0 +1,17 @@
+turk hook 0.12 4.32 |  In 1770, a chess robot toured Europe. It was a man in a box.
+turk who 4.74 3.28 |  Wolfgang von Kempelen built it to impress Austria's Empress.
+turk look 8.18 2.53 |  A wooden tirk on a cabinet full of gears.
+turk doors 10.86 2.99 |  He'd open the doors. See? Just machinery. machinery.
+turk kemp 14.05 2.94 |  No tricks, your majesty, only science.
+turk won 17.28 1.33 |  Then it played and won.
+turk tour 18.81 3.2 |  It toured for 84 years and reportedly beat Benjamin Franklin.
+turk napoleon 22.26 3.0 |  In 1809 Napoleon played it and reportedly cheated.
+turk back 25.46 2.15 |  The Turk put the piece back, he cheated again.
+turk sweep 27.81 2.01 |  So it swept every piece off the board.
+turk nap 30.07 2.37 |  How dare you? I am Napoleon!
+turk secret 32.74 3.02 |  The secret? A chess master hit inside by candlelight.
+turk inside 35.96 1.22 |  It is very hot in here.
+turk fire 37.48 3.24 |  It burned in 1854, only then did the secret come out.
+turk today 40.97 3.49 |  Today, Amazon runs a site where hidden humans do jobs for computers.
+turk end 44.71 1.74 |  It's name, Mechanical Turk.
+== turk 47.25
