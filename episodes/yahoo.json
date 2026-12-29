@@ -113,7 +113,7 @@
    "at": "hook",
    "w": "Yahoo",
    "big": "NO.",
-   "q": "Yahoo! headquarters Sunnyvale"
+   "img": "File:Yahoo! Sunnyvale HQ (2018) (43714753101).jpg"
   },
   {
    "at": "start",
@@ -161,7 +161,7 @@
    "big": "$31 A SHARE",
    "sub": "Microsoft · February 2008",
    "count": true,
-   "q": "Microsoft Redmond campus building"
+   "img": "File:Microsoft sign closeup.jpg"
   },
   {
    "at": "premium",
@@ -188,7 +188,7 @@
    "big": "$33",
    "kick": "MICROSOFT RAISES",
    "count": true,
-   "q": "Microsoft Building 92"
+   "img": "File:Microsoft building 17 front door.jpg"
   },
   {
    "at": "raise",
@@ -227,20 +227,20 @@
    "big": "$1.1 BILLION",
    "kick": "TUMBLR",
    "count": true,
-   "q": "Tumblr headquarters New York"
+   "same": true
   },
   {
    "at": "hack",
    "big": "HACKED",
    "kick": "OVER 1 BILLION ACCOUNTS",
    "hit": true,
-   "q": "laptop keyboard dark"
+   "q": "data center servers"
   },
   {
    "at": "verizon",
    "big": "VERIZON",
    "sub": "2017",
-   "q": "Verizon Building New York"
+   "img": "File:Barclay-Vesey Building 140 West Street.jpg"
   },
   {
    "at": "verizon",
@@ -254,7 +254,7 @@
    "big": "$4.48 BILLION",
    "kick": "FINAL PRICE",
    "hit": true,
-   "q": "Yahoo! headquarters Sunnyvale"
+   "img": "File:Yahoo! Sunnyvale HQ (2018) (43714753101).jpg"
   },
   {
    "at": "end",
