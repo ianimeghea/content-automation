@@ -1,0 +1,4 @@
+# wayne: Ronald Wayne sold 10% of Apple for $800 (Bet It All)
+Sources: Wikipedia (Ronald Wayne), Snopes "Third Apple co-founder" fact check, Fortune (June 2025, Dec 2025, Apr 2026 interviews), Inc. (Jeff Haden), Cult of Mac "Ron Wayne quits Apple", AOL/Yahoo Finance reprints, Marketplace "Poor Ronald Wayne" (2011, $2,300 total), Computerworld and Fox Business (Sotheby's sale Dec 13 2011, $1,594,500), SlashGear, Notebookcheck.
+Facts: founded April 1 1976; 45/45/10 with Wayne as tie-breaker; wrote the agreement, drew Newton logo; Byte Shop order of 50; Jobs's $15,000 credit for parts; partnership liability; failed slot machine business; removed his name April 12 1976; $800 + $1,500; sold his contract copy for $500 in the 1990s; Sotheby's 2011 ~$1.6M; regrets only selling the paper.
+Uncertain: 11 vs 12 days (said "less than two weeks"); Wozniak says months; stake's value today ($75B to $500B estimates, dilution) said as "some estimate hundreds of billions".

@@ -1,0 +1,269 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "quit",
+   "auction"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen seventy-six|1976}, a man sold ten percent of Apple. For eight hundred dollars.",
+   0.2
+  ],
+  [
+   "who",
+   "Ronald Wayne. He worked at Atari, with a young Steve Jobs.",
+   0.15
+  ],
+  [
+   "start",
+   "April first, {seventy-six|1976}. Jobs, Steve Wozniak and Wayne start Apple.",
+   0.15
+  ],
+  [
+   "split",
+   "Jobs and Woz get forty-five percent each. Wayne gets ten, to break ties.",
+   0.2
+  ],
+  [
+   "work",
+   "He writes the contract. He even draws the first logo.",
+   0.1
+  ],
+  [
+   "logo",
+   "Isaac Newton, under an apple tree.",
+   0.2
+  ],
+  [
+   "order",
+   "Then a store, the Byte Shop, orders fifty computers.",
+   0.1
+  ],
+  [
+   "loan",
+   "Jobs borrows fifteen thousand dollars for parts.",
+   0.2
+  ],
+  [
+   "fear",
+   "Wayne gets nervous. In a partnership, every partner owns the debts.",
+   0.15
+  ],
+  [
+   "burned",
+   "And his own slot machine business had already failed.",
+   0.2
+  ],
+  [
+   "quit",
+   "Less than two weeks in, he takes his name off.",
+   0.2
+  ],
+  [
+   "paid",
+   "His payout: eight hundred dollars. Later, fifteen hundred more.",
+   0.25
+  ],
+  [
+   "rich",
+   "In {nineteen eighty|1980}, Apple goes public. Jobs and Woz get rich.",
+   0.2
+  ],
+  [
+   "paper",
+   "Wayne kept his copy of the contract. In the nineties, he sold it for five hundred.",
+   0.25
+  ],
+  [
+   "auction",
+   "In {twenty eleven|2011}, it sold at Sotheby's. For one point six million.",
+   0.25
+  ],
+  [
+   "worth",
+   "His ten percent? Some estimate hundreds of billions today.",
+   0.2
+  ],
+  [
+   "regret",
+   "Wayne says he only regrets selling the paper.",
+   0.25
+  ],
+  [
+   "end",
+   "Ten percent of Apple. Gone for eight hundred dollars.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Apple Park Cupertino aerial",
+   "big": "10% OF APPLE",
+   "kick": "1976",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "eight",
+   "big": "$800",
+   "count": true,
+   "q": "United States one hundred dollar bills"
+  },
+  {
+   "at": "who",
+   "q": "Ronald Wayne",
+   "big": "RONALD WAYNE",
+   "sub": "The third co-founder"
+  },
+  {
+   "at": "who",
+   "w": "Atari",
+   "q": "Atari Pong arcade cabinet",
+   "big": "ATARI",
+   "sub": "Where he knew Steve Jobs"
+  },
+  {
+   "at": "start",
+   "q": "Steve Jobs 1977 West Coast Computer Faire",
+   "big": "APRIL 1, 1976",
+   "sub": "Apple is founded"
+  },
+  {
+   "at": "start",
+   "w": "Wozniak",
+   "q": "Steve Wozniak",
+   "big": "WOZ",
+   "sub": "Co-founder"
+  },
+  {
+   "at": "split",
+   "q": "Apple I computer",
+   "big": "45% + 45%",
+   "kick": "JOBS AND WOZ"
+  },
+  {
+   "at": "split",
+   "w": "ten",
+   "big": "10%",
+   "kick": "WAYNE",
+   "sub": "The tie-breaker",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "work",
+   "q": "vintage typewriter document",
+   "big": "THE CONTRACT",
+   "sub": "Written by Wayne"
+  },
+  {
+   "at": "logo",
+   "q": "Newton's apple tree Woolsthorpe Manor",
+   "big": "THE FIRST LOGO",
+   "sub": "Newton under an apple tree"
+  },
+  {
+   "at": "order",
+   "q": "Apple I computer Smithsonian",
+   "big": "50 COMPUTERS",
+   "kick": "FIRST BIG ORDER",
+   "sub": "The Byte Shop · 1976",
+   "count": true
+  },
+  {
+   "at": "loan",
+   "q": "1970s circuit board electronic components",
+   "big": "$15,000",
+   "kick": "BORROWED",
+   "sub": "For parts",
+   "count": true
+  },
+  {
+   "at": "fear",
+   "q": "Ronald Wayne",
+   "big": "ON THE HOOK",
+   "sub": "Partners share the debts"
+  },
+  {
+   "at": "burned",
+   "q": "vintage slot machine",
+   "big": "BURNED BEFORE",
+   "sub": "His slot machine business failed"
+  },
+  {
+   "at": "quit",
+   "q": "fountain pen signature paper",
+   "big": "OUT",
+   "sub": "April 12, 1976",
+   "hit": true
+  },
+  {
+   "at": "paid",
+   "q": "United States one dollar bills",
+   "big": "$800",
+   "kick": "HIS PAYOUT",
+   "count": true,
+   "sub": "Later +$1,500 to drop any claim"
+  },
+  {
+   "at": "rich",
+   "q": "Apple II computer",
+   "big": "APPLE GOES PUBLIC",
+   "sub": "December 1980"
+  },
+  {
+   "at": "rich",
+   "w": "rich",
+   "q": "Steve Jobs and Steve Wozniak",
+   "big": "RICH",
+   "hit": true
+  },
+  {
+   "at": "paper",
+   "q": "old paper documents filing cabinet",
+   "big": "$500",
+   "kick": "HE SOLD THE CONTRACT",
+   "sub": "1990s",
+   "count": true
+  },
+  {
+   "at": "auction",
+   "q": "Sotheby's New York York Avenue",
+   "big": "$1.6 MILLION",
+   "kick": "SOTHEBY'S · 2011",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "worth",
+   "q": "Apple Store Fifth Avenue cube",
+   "big": "BILLIONS",
+   "kick": "HIS 10% TODAY",
+   "sub": "Some estimates: hundreds of billions"
+  },
+  {
+   "at": "regret",
+   "q": "Ronald Wayne",
+   "big": "NO REGRETS",
+   "sub": "Only for selling the paper"
+  },
+  {
+   "at": "end",
+   "q": "Apple Park Cupertino",
+   "big": "10% OF APPLE"
+  },
+  {
+   "at": "end",
+   "w": "eight",
+   "big": "$800",
+   "same": true,
+   "hit": true
+  }
+ ]
+}
