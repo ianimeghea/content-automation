@@ -1,0 +1,17 @@
+swan hook 0.12 4.35 |  This king's fairy tale castles left him broke. What if nobody had stopped him? No, no, no, no, no, no.
+swan ludwig 4.77 3.81 |  Ludwig, the second of Bavaria, loved swans, operas and towers.
+swan built 8.73 3.13 |  He built Nochwan Stein on a cliff and sank millions into debt.
+swan next 12.01 2.38 |  He'd sketched an even wilder one, Falkenstein.
+swan mad 14.59 4.7 |  In 1886, doctors who never examined him declared him unfit to rule.
+swan reroll 19.64 1.13 |  So let's reroll.
+swan mail 21.27 2.36 |  This time, their report gets lost in the mail.
+swan falk 23.78 2.81 |  by 1890 Falkenstein towers over the Alps.
+swan tickets 26.74 1.84 |  To pay the debts, castle tickets.
+swan every 28.73 2.6 |  Every mountain gets a castle and a gift shop.
+swan out 31.52 2.16 |  Your Majesty, we're out of mountains!
+swan more 33.88 1.92 |  then build more mountains.
+swan swans 36.1 2.16 |  Swan boats replace Munich's trams.
+swan park 38.4 2.93 |  By 1900, Bavaria is one giant theme park.
+swan end 41.53 6.39 |  Back in our timeline, his castle opened to tourists weeks after he died. Now over a million come every year.
+swan plan 48.12 2.39 |  Turns out the Mad King had a business plan.
+== swan 51.21
