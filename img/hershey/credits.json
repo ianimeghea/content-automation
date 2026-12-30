@@ -1,29 +1,61 @@
 [
  {
-  "n": 2,
-  "src": "Philadelphia 1876 Centennial Exposition",
-  "file": "File:Religious Liberty Philly 1876.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Religious_Liberty_Philly_1876.JPG",
-  "author": "Smallbones",
+  "n": 0,
+  "src": "File:Milton S. Hershey c1905.jpg",
+  "file": "File:Milton S. Hershey c1905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_S._Hershey_c1905.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 1,
+  "src": "Lancaster, Pennsylvania",
+  "file": "File:Lancaster Pennsylvania downtown.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lancaster_Pennsylvania_downtown.jpg",
+  "author": "Randolph Carney",
   "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 2,
+  "src": "Centennial Exposition",
+  "file": "File:Centennial Exhibition, Opening Day.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Centennial_Exhibition,_Opening_Day.jpg",
+  "author": "James D. McCabe",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 3,
+  "src": "Candy",
+  "file": "File:Candy in Damascus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Candy_in_Damascus.jpg",
+  "author": "Elisa Azzali",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 4,
+  "src": "File:Milton Hershey apprentice.jpg",
+  "file": "File:Milton Hershey apprentice.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_Hershey_apprentice.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
   "face": [
-   0.468,
-   0.207,
-   0.058
+   0.522,
+   0.111,
+   0.102
   ]
  },
  {
   "n": 5,
-  "src": "New York City 1880s street",
-  "file": "File:St. John the Baptist Ukrainian Catholic Church, Syracuse, New York - 20220419.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:St._John_the_Baptist_Ukrainian_Catholic_Church,_Syracuse,_New_York_-_20220419.jpg",
-  "author": "Andre Carrotflower",
-  "license": "CC BY-SA 4.0",
-  "face": [
-   0.344,
-   0.635,
-   0.043
-  ]
+  "src": "File:Broadway-1885-APL.jpeg",
+  "file": "File:Broadway-1885-APL.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Broadway-1885-APL.jpeg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": null
  },
  {
   "n": 7,
@@ -36,7 +68,16 @@
  },
  {
   "n": 8,
-  "src": "Lancaster Caramel Company",
+  "src": "Milk",
+  "file": "File:Glass of Milk (33657535532).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg",
+  "author": "NIAID",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 9,
+  "src": "File:Lancaster Caramel Hershsey.jpg",
   "file": "File:Lancaster Caramel Hershsey.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lancaster_Caramel_Hershsey.jpg",
   "author": "Unknown authorUnknown author",
@@ -48,20 +89,20 @@
   ]
  },
  {
-  "n": 9,
-  "src": "Milton Hershey 1890s",
-  "file": "File:Peter Hershey House, Amherst, New York - 20200630.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Peter_Hershey_House,_Amherst,_New_York_-_20200630.jpg",
-  "author": "Andre Carrotflower",
-  "license": "CC BY-SA 4.0",
-  "face": null
- },
- {
   "n": 10,
   "src": "World's Columbian Exposition 1893 Court of Honor",
   "file": "File:Gezicht op de machinehal en het administratiegebouw van de World's Columbian Exposition in Chicago Machinery Hall, Administration Building and Court of Honor, Columbian Expostition (titel op object), RP-F-2001-7-996-21.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_machinehal_en_het_administratiegebouw_van_de_World%27s_Columbian_Exposition_in_Chicago_Machinery_Hall,_Administration_Building_and_Court_of_Honor,_Columbian_Expostition_(titel_op_object),_RP-F-2001-7-996-21.jpg",
   "author": "Rijksmuseum",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 11,
+  "src": "Conche",
+  "file": "File:Machine à conchage (conche) au MUSCO 2022.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Machine_%C3%A0_conchage_(conche)_au_MUSCO_2022.JPG",
+  "author": "Benoît Prieur",
   "license": "CC0",
   "face": null
  },
@@ -80,6 +121,82 @@
   "file": "File:Hershey-bar-open.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG",
   "author": "Evan-Amos",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 14,
+  "src": "File:Hershey Factory.jpg",
+  "file": "File:Hershey Factory.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_Factory.jpg",
+  "author": "Antarctic96",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 15,
+  "src": "Hershey, Pennsylvania",
+  "file": "File:Hershey, Pennsylvania (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey,_Pennsylvania_(cropped).JPG",
+  "author": "Bronayur at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 16,
+  "src": "RMS Titanic",
+  "file": "File:RMS Titanic 3 (cropped to ship).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+  "author": "Francis Godolphin Osbourne Stuart",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "File:SS Amerika.jpg",
+  "file": "File:SS Amerika.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SS_Amerika.jpg",
+  "author": "Bain Photo Service",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "File:Milton and Catherine Hershey group.jpg",
+  "file": "File:Milton and Catherine Hershey group.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_and_Catherine_Hershey_group.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": [
+   0.319,
+   0.683,
+   0.091
+  ]
+ },
+ {
+  "n": 19,
+  "src": "Milton Hershey School",
+  "file": "File:Peter Hershey House, Amherst, New York - 20200630.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Hershey_House,_Amherst,_New_York_-_20200630.jpg",
+  "author": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 21,
+  "src": "Hershey Trust Company",
+  "file": "File:International Tour Bus (Hershey Trolley Works) (46078779884).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:International_Tour_Bus_(Hershey_Trolley_Works)_(46078779884).jpg",
+  "author": "Greg Gjerdingen from Willmar, USA",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 22,
+  "src": "File:Milton S. Hershey c1905.jpg",
+  "file": "File:Milton S. Hershey c1905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_S._Hershey_c1905.jpg",
+  "author": "Unknown authorUnknown author",
   "license": "Public domain",
   "face": null
  }
