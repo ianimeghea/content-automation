@@ -1,0 +1,18 @@
+stink hook 0.12 4.4 |  In 1858, London stanks so badly, Parliament talked about leaving.
+stink river 4.82 2.29 |  The city's toilets drain straight into the Thames.
+stink drink 7.26 1.34 |  the river people drank from.
+stink hot 8.85 1.53 |  Then came a scorching summer.
+stink cook 10.53 1.22 |  and the river began to cook.
+stink mp 11.99 1.59 |  Is it supposed to smell like that?
+stink curtains 13.88 3.52 |  Parliament sat right on the river, so they soaked the curtains in lime.
+stink nope 17.6 0.7 |  It didn't help.
+stink fled 18.55 3.44 |  Disraeli reportedly fled a committee room, handkerchief to his nose.
+stink dis 22.2 3.11 |  This river is a pool of unbearable horror.
+stink move 25.61 2.57 |  MPs even floated moving Parliament out of town.
+stink fast 28.42 3.24 |  Instead, in 18 days, they passed a law for new sewers.
+stink baz 31.87 2.52 |  Joseph Basiljet built over a thousand miles of them.
+stink why 34.64 3.94 |  The goal? Kill the smell. Doctors thought smells caused cholera.
+stink wrong 38.78 2.33 |  they don't. Dirty water does.
+stink work 41.42 3.76 |  But the sewers kept sewage out of the water. Kalera mostly vanished.
+stink end 45.43 3.71 |  Wrong reason, right sewers. London still flushes into them.
+== stink 49.94
