@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    40,
+    44,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {eighteen fifty-eight|1858}, London stank so badly, Parliament talked about leaving.",
+   0.3
+  ],
+  [
+   "river",
+   "The city's toilets drained straight into the Thames.",
+   0.15
+  ],
+  [
+   "drink",
+   "The river people drank from.",
+   0.25
+  ],
+  [
+   "hot",
+   "Then came a scorching summer.",
+   0.15
+  ],
+  [
+   "cook",
+   "And the river began to cook.",
+   0.25
+  ],
+  [
+   "mp",
+   "Is it supposed to smell like that?",
+   0.3,
+   "mp"
+  ],
+  [
+   "curtains",
+   "Parliament sat right on the river. So they soaked the curtains in lime.",
+   0.2
+  ],
+  [
+   "nope",
+   "It didn't help.",
+   0.25
+  ],
+  [
+   "fled",
+   "Disraeli reportedly fled a committee room, handkerchief to his nose.",
+   0.2
+  ],
+  [
+   "dis",
+   "This river is a pool of unbearable horror!",
+   0.3,
+   "dis"
+  ],
+  [
+   "move",
+   "MPs even floated moving Parliament out of town.",
+   0.25
+  ],
+  [
+   "fast",
+   "Instead, in eighteen days, they passed a law for new sewers.",
+   0.2
+  ],
+  [
+   "baz",
+   "Joseph Bazalgette built over a thousand miles of them.",
+   0.25
+  ],
+  [
+   "why",
+   "The goal? Kill the smell. Doctors thought smells caused cholera.",
+   0.2
+  ],
+  [
+   "wrong",
+   "They don't. Dirty water does.",
+   0.3
+  ],
+  [
+   "work",
+   "But the sewers kept sewage out of the water. Cholera mostly vanished.",
+   0.25
+  ],
+  [
+   "end",
+   "Wrong reason. Right sewers. London still flushes into them.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "mp": {
+   "ref": "gruff",
+   "tempo": 1.05
+  },
+  "dis": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
