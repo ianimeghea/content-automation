@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    53
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "America almost went metric. Then pirates showed up.",
+   0.3
+  ],
+  [
+   "jeff",
+   "Thomas Jefferson wanted the young country to measure everything in tens.",
+   0.15
+  ],
+  [
+   "france",
+   "In {seventeen ninety-four|1794}, France sent scientist Joseph Dombey with a copper meter and kilogram.",
+   0.15
+  ],
+  [
+   "pirates",
+   "But British privateers, basically pirates with a permit, captured his ship.",
+   0.2
+  ],
+  [
+   "lost",
+   "Dombey never reached Philadelphia. And Congress never got around to voting.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "nap",
+   "This time, the pirates oversleep. Dombey sails right past them.",
+   0.15
+  ],
+  [
+   "law",
+   "By {seventeen ninety-five|1795}, Congress makes America metric.",
+   0.15
+  ],
+  [
+   "west",
+   "Lewis and Clark map the West in kilometers.",
+   0.15
+  ],
+  [
+   "burger",
+   "Diners sell the hundred gram cheeseburger.",
+   0.15
+  ],
+  [
+   "field",
+   "Football fields grow to a hundred meters.",
+   0.2
+  ],
+  [
+   "coach",
+   "Nine more meters? I'm a lineman, not a racehorse!",
+   0.3,
+   "lineman"
+  ],
+  [
+   "mars",
+   "In {nineteen ninety-nine|1999}, a Mars probe arrives safely. No unit mix-up.",
+   0.2
+  ],
+  [
+   "world",
+   "And every ruler on Earth needs just one side.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, America still measures in feet. Thanks, pirates.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "lineman": {
+   "ref": "gruff",
+   "tempo": 1.05
+  }
+ }
+}
