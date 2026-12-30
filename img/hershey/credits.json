@@ -1,0 +1,86 @@
+[
+ {
+  "n": 2,
+  "src": "Philadelphia 1876 Centennial Exposition",
+  "file": "File:Religious Liberty Philly 1876.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Religious_Liberty_Philly_1876.JPG",
+  "author": "Smallbones",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.468,
+   0.207,
+   0.058
+  ]
+ },
+ {
+  "n": 5,
+  "src": "New York City 1880s street",
+  "file": "File:St. John the Baptist Ukrainian Catholic Church, Syracuse, New York - 20220419.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:St._John_the_Baptist_Ukrainian_Catholic_Church,_Syracuse,_New_York_-_20220419.jpg",
+  "author": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.344,
+   0.635,
+   0.043
+  ]
+ },
+ {
+  "n": 7,
+  "src": "caramel candies",
+  "file": "File:Caramel-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caramel-2.jpg",
+  "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 8,
+  "src": "Lancaster Caramel Company",
+  "file": "File:Lancaster Caramel Hershsey.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lancaster_Caramel_Hershsey.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": [
+   0.848,
+   0.754,
+   0.146
+  ]
+ },
+ {
+  "n": 9,
+  "src": "Milton Hershey 1890s",
+  "file": "File:Peter Hershey House, Amherst, New York - 20200630.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Hershey_House,_Amherst,_New_York_-_20200630.jpg",
+  "author": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 10,
+  "src": "World's Columbian Exposition 1893 Court of Honor",
+  "file": "File:Gezicht op de machinehal en het administratiegebouw van de World's Columbian Exposition in Chicago Machinery Hall, Administration Building and Court of Honor, Columbian Expostition (titel op object), RP-F-2001-7-996-21.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_machinehal_en_het_administratiegebouw_van_de_World%27s_Columbian_Exposition_in_Chicago_Machinery_Hall,_Administration_Building_and_Court_of_Honor,_Columbian_Expostition_(titel_op_object),_RP-F-2001-7-996-21.jpg",
+  "author": "Rijksmuseum",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 12,
+  "src": "Milton Hershey",
+  "file": "File:Milton S. Hershey c1905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_S._Hershey_c1905.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 13,
+  "src": "Hershey chocolate bar",
+  "file": "File:Hershey-bar-open.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG",
+  "author": "Evan-Amos",
+  "license": "Public domain",
+  "face": null
+ }
+]
