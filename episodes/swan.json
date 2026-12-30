@@ -30,7 +30,7 @@
  "lines": [
   [
    "hook",
-   "A king ran up huge debts building fairy-tale castles. What if nobody stopped him?",
+   "This king's fairy-tale castles left him broke. What if nobody had stopped him?",
    0.3
   ],
   [
@@ -45,12 +45,12 @@
   ],
   [
    "next",
-   "And he'd already sketched an even wilder castle, Falkenstein.",
+   "He'd sketched an even wilder one, Falkenstein.",
    0.2
   ],
   [
    "mad",
-   "In {eighteen eighty-six|1886}, doctors who never examined him declared him insane. He lost the throne.",
+   "In {eighteen eighty-six|1886}, doctors who never examined him declared him unfit to rule.",
    0.35
   ],
   [
@@ -60,7 +60,7 @@
   ],
   [
    "mail",
-   "This time, the doctors' report gets lost in the mail.",
+   "This time, their report gets lost in the mail.",
    0.15
   ],
   [
@@ -70,17 +70,17 @@
   ],
   [
    "tickets",
-   "To pay the debts, Bavaria sells castle tickets.",
+   "To pay the debts: castle tickets.",
    0.15
   ],
   [
    "every",
-   "Every mountain gets a castle. Every castle gets a gift shop.",
+   "Every mountain gets a castle. And a gift shop.",
    0.2
   ],
   [
    "out",
-   "Your Majesty, we've run out of mountains!",
+   "Your Majesty, we're out of mountains!",
    0.2,
    "minister"
   ],
@@ -92,17 +92,17 @@
   ],
   [
    "swans",
-   "Swan boats replace the trams in Munich.",
+   "Swan boats replace Munich's trams.",
    0.15
   ],
   [
    "park",
-   "By {nineteen hundred|1900}, Bavaria is the world's first theme-park kingdom.",
+   "By {nineteen hundred|1900}, Bavaria is one giant theme park.",
    0.2
   ],
   [
    "end",
-   "Back in our timeline, his castle opened to tourists weeks after he died. Now over a million visit a year.",
+   "Back in our timeline, his castle opened to tourists weeks after he died. Now over a million come every year.",
    0.2
   ],
   [
