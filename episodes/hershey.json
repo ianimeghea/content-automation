@@ -1,51 +1,264 @@
 {
  "channel": "rb",
  "format": "photo",
- "music": {"style": "library", "break": ["fail", "caramel"]},
+ "music": {
+  "style": "library",
+  "break": [
+   "fail",
+   "caramel"
+  ]
+ },
  "lines": [
-  ["hook", "The man behind Hershey's chocolate failed at the candy business. Twice.", 0.2],
-  ["teen", "As a teenager, Milton Hershey learned to make candy in Lancaster, Pennsylvania.", 0.15],
-  ["philly", "In {eighteen seventy-six|1876}, he opened his own candy shop in Philadelphia.", 0.15],
-  ["fail", "Six years later, he gave it up. It never really made money.", 0.25],
-  ["york", "So he moved to New York, and tried again. That failed too.", 0.3],
-  ["home", "He went back to Lancaster, and started over. This time, with caramels.", 0.15],
-  ["caramel", "His secret was fresh milk. And the Lancaster Caramel Company took off.", 0.2],
-  ["fair", "At the Chicago World's Fair in {eighteen ninety-three|1893}, he saw German chocolate machines.", 0.1],
-  ["bought", "He bought them, and shipped them home.", 0.2],
-  ["sold", "In {nineteen hundred|1900}, he sold his caramel company for one million dollars.", 0.15],
-  ["bet", "And bet his future on chocolate.", 0.25],
-  ["town", "He built a giant factory in farm country, and a whole town around it, called Hershey.", 0.2],
-  ["titanic", "He even paid a deposit for a cabin on the Titanic.", 0.15],
-  ["amerika", "But business called him home early, on another ship.", 0.25],
-  ["school", "He and his wife Catherine had no children. So they founded a school for orphan boys.", 0.15],
-  ["gift", "In {nineteen eighteen|1918}, he gave it his company stock, worth about sixty million dollars.", 0.2],
-  ["today", "Today, that school's trust still controls the Hershey Company.", 0.25],
-  ["end", "Failed twice at candy. Then he made America's chocolate.", 0.6]
+  [
+   "hook",
+   "The man behind Hershey's chocolate failed at the candy business. Twice.",
+   0.2
+  ],
+  [
+   "teen",
+   "As a teenager, Milton Hershey learned to make candy in Lancaster, Pennsylvania.",
+   0.15
+  ],
+  [
+   "philly",
+   "In {eighteen seventy-six|1876}, he opened his own candy shop in Philadelphia.",
+   0.15
+  ],
+  [
+   "fail",
+   "Six years later, he gave it up. It never really made money.",
+   0.25
+  ],
+  [
+   "york",
+   "So he moved to New York, and tried again. That failed too.",
+   0.3
+  ],
+  [
+   "home",
+   "He went back to Lancaster, and started over. This time, with caramels.",
+   0.15
+  ],
+  [
+   "caramel",
+   "His secret was fresh milk. And the Lancaster Caramel Company took off.",
+   0.2
+  ],
+  [
+   "fair",
+   "At the Chicago World's Fair in {eighteen ninety-three|1893}, he saw German chocolate machines.",
+   0.1
+  ],
+  [
+   "bought",
+   "He bought them, and shipped them home.",
+   0.2
+  ],
+  [
+   "sold",
+   "In {nineteen hundred|1900}, he sold his caramel company for one million dollars.",
+   0.15
+  ],
+  [
+   "bet",
+   "And bet his future on chocolate.",
+   0.25
+  ],
+  [
+   "town",
+   "He built a giant factory in farm country, and a whole town around it, called Hershey.",
+   0.2
+  ],
+  [
+   "titanic",
+   "He even paid a deposit for a cabin on the Titanic.",
+   0.15
+  ],
+  [
+   "amerika",
+   "But business called him home early, on another ship.",
+   0.25
+  ],
+  [
+   "school",
+   "He and his wife Catherine had no children. So they founded a school for orphan boys.",
+   0.15
+  ],
+  [
+   "gift",
+   "In {nineteen eighteen|1918}, he gave it his company stock, worth about sixty million dollars.",
+   0.2
+  ],
+  [
+   "today",
+   "Today, that school's trust still controls the Hershey Company.",
+   0.25
+  ],
+  [
+   "end",
+   "Failed twice at candy. Then he made America's chocolate.",
+   0.6
+  ]
  ],
  "shots": [
-  {"at": "hook", "q": "Milton S. Hershey portrait", "big": "FAILED TWICE", "sub": "Milton Hershey", "hit": true},
-  {"at": "teen", "q": "Lancaster Pennsylvania 19th century", "big": "LANCASTER", "sub": "Pennsylvania"},
-  {"at": "philly", "q": "Philadelphia 1876 Centennial Exposition", "big": "1876", "sub": "Philadelphia", "count": true},
-  {"at": "philly", "w": "candy", "q": "antique candy jars confectionery", "big": "CANDY SHOP", "sub": "Business No. 1"},
-  {"at": "fail", "q": "Milton Hershey young", "big": "GAVE UP", "sub": "1882"},
-  {"at": "york", "q": "New York City 1880s street", "big": "NEW YORK", "sub": "Business No. 2"},
-  {"at": "york", "w": "failed", "same": true, "big": "FAILED", "hit": true},
-  {"at": "home", "q": "caramel candies", "big": "CARAMELS", "sub": "Back in Lancaster"},
-  {"at": "caramel", "q": "Lancaster Caramel Company", "big": "FRESH MILK", "kick": "THE SECRET"},
-  {"at": "caramel", "w": "took", "q": "Milton Hershey 1890s", "big": "IT TOOK OFF", "sub": "Lancaster Caramel Company"},
-  {"at": "fair", "q": "World's Columbian Exposition 1893 Court of Honor", "big": "WORLD'S FAIR", "sub": "Chicago · 1893"},
-  {"at": "fair", "w": "German", "q": "antique chocolate melangeur machine", "big": "CHOCOLATE MACHINES", "sub": "From Germany"},
-  {"at": "sold", "q": "Milton Hershey", "big": "$1 MILLION", "sub": "Caramel company sold · 1900", "count": true, "hit": true},
-  {"at": "bet", "q": "Hershey chocolate bar", "big": "ALL IN", "sub": "On chocolate", "fit": "contain"},
-  {"at": "town", "q": "Hershey chocolate factory Pennsylvania historic", "big": "THE FACTORY", "sub": "Opened 1905"},
-  {"at": "town", "w": "town", "q": "Chocolate Avenue Hershey Pennsylvania street lamps", "big": "HERSHEY, PA", "sub": "A town named after him"},
-  {"at": "titanic", "q": "RMS Titanic 1912", "big": "TITANIC", "sub": "Deposit paid · 1911", "hit": true},
-  {"at": "amerika", "q": "SS Amerika 1905 ship", "big": "ANOTHER SHIP", "sub": "Sailed home early · 1912"},
-  {"at": "school", "q": "Catherine Hershey", "big": "CATHERINE", "sub": "Milton's wife"},
-  {"at": "school", "w": "school", "q": "Milton Hershey School", "big": "A SCHOOL", "sub": "For orphan boys · 1909"},
-  {"at": "gift", "q": "Milton Hershey 1920s", "big": "$60 MILLION", "kick": "GIVEN AWAY", "sub": "In company stock · 1918", "count": true, "hit": true},
-  {"at": "today", "q": "Hershey Company headquarters Pennsylvania", "big": "IN CONTROL", "sub": "The school's trust, today"},
-  {"at": "end", "q": "Milton S. Hershey portrait photograph", "big": "FAILED TWICE", "hit": true},
-  {"at": "end", "w": "chocolate", "same": true, "big": "CHOCOLATE KING"}
+  {
+   "at": "hook",
+   "big": "FAILED TWICE",
+   "sub": "Milton Hershey",
+   "hit": true,
+   "img": "File:Milton S. Hershey c1905.jpg"
+  },
+  {
+   "at": "teen",
+   "big": "LANCASTER",
+   "sub": "Pennsylvania",
+   "q": "Lancaster, Pennsylvania"
+  },
+  {
+   "at": "philly",
+   "big": "1876",
+   "sub": "Philadelphia",
+   "count": true,
+   "q": "Centennial Exposition"
+  },
+  {
+   "at": "philly",
+   "w": "candy",
+   "big": "CANDY SHOP",
+   "sub": "Business No. 1",
+   "q": "Candy"
+  },
+  {
+   "at": "fail",
+   "big": "GAVE UP",
+   "sub": "1882",
+   "img": "File:Milton Hershey apprentice.jpg"
+  },
+  {
+   "at": "york",
+   "big": "NEW YORK",
+   "sub": "Business No. 2",
+   "img": "File:Broadway-1885-APL.jpeg"
+  },
+  {
+   "at": "york",
+   "w": "failed",
+   "same": true,
+   "big": "FAILED",
+   "hit": true
+  },
+  {
+   "at": "home",
+   "q": "caramel candies",
+   "big": "CARAMELS",
+   "sub": "Back in Lancaster"
+  },
+  {
+   "at": "caramel",
+   "big": "FRESH MILK",
+   "kick": "THE SECRET",
+   "q": "Milk"
+  },
+  {
+   "at": "caramel",
+   "w": "took",
+   "big": "IT TOOK OFF",
+   "sub": "Lancaster Caramel Company",
+   "img": "File:Lancaster Caramel Hershsey.jpg"
+  },
+  {
+   "at": "fair",
+   "q": "World's Columbian Exposition 1893 Court of Honor",
+   "big": "WORLD'S FAIR",
+   "sub": "Chicago · 1893"
+  },
+  {
+   "at": "fair",
+   "w": "German",
+   "big": "CHOCOLATE MACHINES",
+   "sub": "From Germany",
+   "q": "Conche"
+  },
+  {
+   "at": "sold",
+   "q": "Milton Hershey",
+   "big": "$1 MILLION",
+   "sub": "Caramel company sold · 1900",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "bet",
+   "q": "Hershey chocolate bar",
+   "big": "ALL IN",
+   "sub": "On chocolate",
+   "fit": "contain"
+  },
+  {
+   "at": "town",
+   "big": "THE FACTORY",
+   "sub": "Hershey, Pennsylvania",
+   "img": "File:Hershey Factory.jpg"
+  },
+  {
+   "at": "town",
+   "w": "town",
+   "big": "HERSHEY, PA",
+   "sub": "A town named after him",
+   "q": "Hershey, Pennsylvania"
+  },
+  {
+   "at": "titanic",
+   "big": "TITANIC",
+   "sub": "Deposit paid · 1911",
+   "hit": true,
+   "q": "RMS Titanic"
+  },
+  {
+   "at": "amerika",
+   "big": "ANOTHER SHIP",
+   "sub": "Sailed home early · 1912",
+   "img": "File:SS Amerika.jpg"
+  },
+  {
+   "at": "school",
+   "big": "CATHERINE",
+   "sub": "Milton's wife",
+   "img": "File:Milton and Catherine Hershey group.jpg"
+  },
+  {
+   "at": "school",
+   "w": "school",
+   "big": "A SCHOOL",
+   "sub": "For orphan boys · 1909",
+   "q": "Milton Hershey School"
+  },
+  {
+   "at": "gift",
+   "big": "$60 MILLION",
+   "kick": "GIVEN AWAY",
+   "sub": "In company stock · 1918",
+   "count": true,
+   "hit": true,
+   "img": "File:Milton Hershey table.jpg"
+  },
+  {
+   "at": "today",
+   "big": "IN CONTROL",
+   "sub": "The school's trust, today",
+   "q": "Hershey Trust Company"
+  },
+  {
+   "at": "end",
+   "big": "FAILED TWICE",
+   "hit": true,
+   "img": "File:Milton S. Hershey c1905.jpg"
+  },
+  {
+   "at": "end",
+   "w": "chocolate",
+   "same": true,
+   "big": "CHOCOLATE KING"
+  }
  ]
 }
