@@ -1,23 +1,9 @@
-0 File:Aerial view of Apple Park dllu.jpg | CC BY-SA 4.0 | Daniel L. Lu (user:dllu) | face None
-1 File:United States one-hundred-dollar bill.jpg | CC BY 4.0 | عکاس: محمدمهدی دورانی | face None
-2 File:Ron Wayne (2026-03-21) (cropped).webp | CC BY 4.0 | Logg Tandy | face [0.598, 0.401, 0.37]
-3 File:Atari Pong arcade game cabinet.jpg | CC BY 2.0 | Four_Arcade_Games.jpg: Rob Boudon derivative work: Ubcule | face None
-5 File:Steve Wozniak by Gage Skidmore 3 (cropped).jpg | CC BY-SA 3.0 | Gage Skidmore | face None
-6 File:2019-08-04 Apple I computer.jpg | CC BY-SA 4.0 | Maksym Kozlenko | face None
-9 File:LEO3122 2022 04 0002.jpg | CC BY-SA 4.0 | Bs0u10e01 | face None
-10 File:Apple Computer 1 (Apple I) from Smithsonian National Museum of American History.png | CC0 | Blakespot | face None
-11 File:229ТК1Б, 137 серия.jpg | CC BY 4.0 | Клапауций (155LA3) | face None
-12 File:Ron Wayne (2026-03-21) (cropped).webp | CC BY 4.0 | Logg Tandy | face [0.598, 0.401, 0.37]
-13 File:Vintage slot machines, Wirral Transport Museum, Birkenhead (geograph 4533878).jpg | CC BY-SA 2.0 | El Pollock | face [0.415, 0.228, 0.085]
-15 File:United States one-hundred-dollar bill.jpg | CC BY 4.0 | عکاس: محمدمهدی دورانی | face None
-20 File:Apple store fifth avenue.jpg | CC BY-SA 2.5 | Ed Uthman, MD | face [0.504, 0.054, 0.077]
-21 File:Ron Wayne (2026-03-21) (cropped).webp | CC BY 4.0 | Logg Tandy | face [0.598, 0.401, 0.37]
+4 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart | face [0.448, 0.218, 0.131]
+8 File:MEK II-371.jpg | CC BY-SA 4.0 | GodeNehler | face [0.482, 0.272, 0.084]
+14 File:Fountain pen writing (literacy).jpg | CC BY-SA 4.0 | Petar Milošević | face None
+16 File:Apple II IMG 4212.jpg | CC BY-SA 2.0 fr | Rama & Musée Bolo | face None
+17 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe | face [0.411, 0.526, 0.438]
+19 File:Sotheby York Av jeh.JPG | Public domain | Jim.henderson | face [0.632, 0.754, 0.063]
+22 File:Aerial view of Apple Park dllu.jpg | CC BY-SA 4.0 | Daniel L. Lu (user:dllu) | face None
 NO USABLE PHOTO for:
-shot 4 (Steve Jobs 1977 West Coast Computer Faire): 
-shot 8 (vintage typewriter document): 
-shot 14 (fountain pen signature paper): 
-shot 16 (Apple II computer): 
-shot 17 (Steve Jobs and Steve Wozniak): 
-shot 18 (old paper documents filing cabinet): 
-shot 19 (Sotheby's New York York Avenue): 
-shot 22 (Apple Park Cupertino): 
+shot 18 (Filing cabinet): File:Metal File Cabinet.jpg: too small

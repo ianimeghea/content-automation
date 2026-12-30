@@ -40,6 +40,19 @@
   "face": null
  },
  {
+  "n": 4,
+  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg",
+  "author": "Bernard Gotfryd - Edited from tif by Cart",
+  "license": "Public domain",
+  "face": [
+   0.448,
+   0.218,
+   0.131
+  ]
+ },
+ {
   "n": 5,
   "src": "Steve Wozniak",
   "file": "File:Steve Wozniak by Gage Skidmore 3 (cropped).jpg",
@@ -56,6 +69,19 @@
   "author": "Maksym Kozlenko",
   "license": "CC BY-SA 4.0",
   "face": null
+ },
+ {
+  "n": 8,
+  "src": "Typewriter",
+  "file": "File:MEK II-371.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg",
+  "author": "GodeNehler",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.482,
+   0.272,
+   0.084
+  ]
  },
  {
   "n": 9,
@@ -111,6 +137,15 @@
   ]
  },
  {
+  "n": 14,
+  "src": "Fountain pen",
+  "file": "File:Fountain pen writing (literacy).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
   "n": 15,
   "src": "United States one dollar bills",
   "file": "File:United States one-hundred-dollar bill.jpg",
@@ -118,6 +153,41 @@
   "author": "عکاس: محمدمهدی دورانی",
   "license": "CC BY 4.0",
   "face": null
+ },
+ {
+  "n": 16,
+  "src": "File:Apple II IMG 4212.jpg",
+  "file": "File:Apple II IMG 4212.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_II_IMG_4212.jpg",
+  "author": "Rama & Musée Bolo",
+  "license": "CC BY-SA 2.0 fr",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
+  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-cropped.jpg",
+  "author": "Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe",
+  "license": "Public domain",
+  "face": [
+   0.411,
+   0.526,
+   0.438
+  ]
+ },
+ {
+  "n": 19,
+  "src": "File:Sotheby York Av jeh.JPG",
+  "file": "File:Sotheby York Av jeh.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sotheby_York_Av_jeh.JPG",
+  "author": "Jim.henderson",
+  "license": "Public domain",
+  "face": [
+   0.632,
+   0.754,
+   0.063
+  ]
  },
  {
   "n": 20,
@@ -144,5 +214,14 @@
    0.401,
    0.37
   ]
+ },
+ {
+  "n": 22,
+  "src": "File:Aerial view of Apple Park dllu.jpg",
+  "file": "File:Aerial view of Apple Park dllu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+  "author": "Daniel L. Lu (user:dllu)",
+  "license": "CC BY-SA 4.0",
+  "face": null
  }
 ]
