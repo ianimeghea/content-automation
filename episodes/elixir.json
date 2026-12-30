@@ -1,0 +1,137 @@
+{
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    43,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "China's first emperor took mercury pills, hoping to live forever.",
+   0.3
+  ],
+  [
+   "unite",
+   "In {two twenty-one BC|221 BC}, {Chin Shur Hwang|Qin Shi Huang} united China.",
+   0.15
+  ],
+  [
+   "fear",
+   "He had armies, walls and roads. What he wanted, was more time.",
+   0.25
+  ],
+  [
+   "sent",
+   "So he sent a sorcerer, {Shoo Foo|Xu Fu}, to find the island of the immortals.",
+   0.25
+  ],
+  [
+   "xu",
+   "Bad news, Majesty. A giant fish is blocking the way.",
+   0.3,
+   "xu"
+  ],
+  [
+   "shot",
+   "So the emperor reportedly went down to the sea, and shot a big fish with a crossbow.",
+   0.2
+  ],
+  [
+   "emp",
+   "Fish solved. Now go!",
+   0.35,
+   "emp"
+  ],
+  [
+   "fleet",
+   "Xu Fu sailed off again, with thousands of people.",
+   0.15
+  ],
+  [
+   "gone",
+   "He never came back. Legend says he settled in Japan.",
+   0.3
+  ],
+  [
+   "pills",
+   "Meanwhile, court alchemists kept handing the emperor pills.",
+   0.15
+  ],
+  [
+   "died",
+   "In {two ten BC|210 BC}, far from home, he died anyway.",
+   0.3
+  ],
+  [
+   "hid",
+   "His advisers kept it secret, so they could forge his orders.",
+   0.15
+  ],
+  [
+   "hot",
+   "But it was summer. And the body began to smell.",
+   0.25
+  ],
+  [
+   "fish",
+   "So, the story goes, they piled carts of salted fish around his carriage.",
+   0.2
+  ],
+  [
+   "aide",
+   "What smell? That's just the fish.",
+   0.35,
+   "aide"
+  ],
+  [
+   "tomb",
+   "He was buried with rivers of mercury, and about eight thousand clay soldiers.",
+   0.3
+  ],
+  [
+   "end",
+   "He wanted to live forever. He rode home under a pile of fish.",
+   0.8
+  ]
+ ],
+ "cast": {
+  "xu": {
+   "ref": "nervous",
+   "tempo": 1.05
+  },
+  "emp": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "aide": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
