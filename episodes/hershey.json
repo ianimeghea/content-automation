@@ -111,14 +111,17 @@
   {
    "at": "teen",
    "big": "LANCASTER",
-   "sub": "Pennsylvania",
-   "q": "Lancaster, Pennsylvania"
+   "sub": "Candy apprentice · Pennsylvania",
+   "img": "File:Milton Hershey apprentice.jpg",
+   "focus": [
+    0.52,
+    0.25
+   ]
   },
   {
    "at": "philly",
    "big": "1876",
    "sub": "Philadelphia",
-   "count": true,
    "q": "Centennial Exposition"
   },
   {
@@ -132,7 +135,7 @@
    "at": "fail",
    "big": "GAVE UP",
    "sub": "1882",
-   "img": "File:Milton Hershey apprentice.jpg"
+   "same": true
   },
   {
    "at": "york",
@@ -177,7 +180,7 @@
    "w": "German",
    "big": "CHOCOLATE MACHINES",
    "sub": "From Germany",
-   "q": "Conche"
+   "same": true
   },
   {
    "at": "sold",
@@ -189,10 +192,9 @@
   },
   {
    "at": "bet",
-   "q": "Hershey chocolate bar",
    "big": "ALL IN",
    "sub": "On chocolate",
-   "fit": "contain"
+   "img": "File:Hershey-bar-open.JPG"
   },
   {
    "at": "town",
@@ -224,14 +226,18 @@
    "at": "school",
    "big": "CATHERINE",
    "sub": "Milton's wife",
-   "img": "File:Milton and Catherine Hershey group.jpg"
+   "img": "File:Milton and Catherine Hershey group.jpg",
+   "focus": [
+    0.38,
+    0.72
+   ]
   },
   {
    "at": "school",
    "w": "school",
    "big": "A SCHOOL",
    "sub": "For orphan boys · 1909",
-   "q": "Milton Hershey School"
+   "same": true
   },
   {
    "at": "gift",
@@ -240,13 +246,17 @@
    "sub": "In company stock · 1918",
    "count": true,
    "hit": true,
-   "img": "File:Milton Hershey table.jpg"
+   "img": "File:Hershey Factory.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ]
   },
   {
    "at": "today",
    "big": "IN CONTROL",
    "sub": "The school's trust, today",
-   "q": "Hershey Trust Company"
+   "img": "File:Chocolate and Cocoa Avenues, Hershey PA.jpg"
   },
   {
    "at": "end",
