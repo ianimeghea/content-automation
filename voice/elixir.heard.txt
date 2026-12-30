@@ -1,0 +1,17 @@
+elixir hook 0.12 3.31 |  China's first emperor took Mercury pills, hoping to live forever.
+elixir unite 3.73 3.21 |  In 221 B.C., Chin Shurhuang United, China.
+elixir fear 7.09 2.33 |  He had everything except more time.
+elixir sent 9.66 3.6 |  So he sent a sorcerer, Shufu, to find the elixir of life.
+elixir xu 13.51 3.39 |  Bad news, Majesty, a giant fish is blocking the way.
+elixir shot 17.21 3.29 |  So the emperor reportedly went to the coast and shot a big fish.
+elixir emp 20.7 1.9 |  Fish solved, now go!
+elixir fleet 22.95 2.74 |  Shufu sailed off again, with thousands of people.
+elixir gone 25.83 3.17 |  He never came back. Legends says he settled in Japan.
+elixir died 29.3 3.25 |  In 210 BC, still on the pills he died anyway.
+elixir hid 32.85 2.36 |  His advisors hit it to forge his will.
+elixir hot 35.36 2.2 |  It was summer. The body began to smell.
+elixir fish 37.81 3.07 |  So the story goes, they surrounded him with carts of salted fish.
+elixir aide 41.08 2.25 |  What smell? That's just the fish.
+elixir tomb 43.69 3.67 |  He was buried with rivers of mercury and about 8,000 clay soldiers.
+elixir end 47.66 3.14 |  He wanted to live forever. He rode home under a pile of fish.
+== elixir 51.6
