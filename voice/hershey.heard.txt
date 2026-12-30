@@ -1,0 +1,19 @@
+hershey hook 0.12 4.03 |  The man behind Hershey's chocolate failed at the candy business. Twice.
+hershey teen 4.35 4.74 |  As a teenager, Milton Hershey learned to make candy in Lancaster, Pennsylvania.
+hershey philly 9.24 3.61 |  In 1876, he opened his own candy shop in Philadelphia.
+hershey fail 13.01 3.31 |  Six years later he gave it up and never really made money.
+hershey york 16.57 3.17 |  So he moved to New York and tried again. That failed too.
+hershey home 20.04 3.37 |  He went back to Lancaster and started over this time with caramels.
+hershey caramel 23.56 3.65 |  His secret was fresh milk, and the Lancaster Caramel Company took off.
+hershey fair 27.41 4.83 |  At the Chicago World's Fair in 1893, he saw German chocolate machines.
+hershey bought 32.34 1.83 |  He bought them and shipped them home.
+hershey sold 34.37 4.17 |  In 1900, he sold his caramel company for $1 million.
+hershey bet 38.69 1.77 |  and bet his future on chocolate.
+hershey town 40.71 4.36 |  He built a giant factory and farm country and a whole town around it called Hershey.
+hershey titanic 45.27 2.9 |  He even paid a deposit for a cabin on the Titanic.
+hershey amerika 48.33 2.58 |  but business called him home early on another ship.
+hershey school 51.16 4.46 |  He and his wife, Catherine, had no children, so they founded a school for orphan boys.
+hershey gift 55.77 5.06 |  In 1918, he gave it his company stock worth about $60 million.
+hershey today 61.03 3.07 |  Today, that school's trust still controls the Hershey Company.
+hershey end 64.34 2.92 |  failed twice at candy. Then he made America's chocolate.
+== hershey 67.86
