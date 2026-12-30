@@ -1,19 +1,4 @@
-0 File:Milton S. Hershey c1905.jpg | Public domain | Unknown authorUnknown author | face None
-1 File:Lancaster Pennsylvania downtown.jpg | CC BY-SA 3.0 | Randolph Carney | face None
-2 File:Centennial Exhibition, Opening Day.jpg | Public domain | James D. McCabe | face None
-3 File:Candy in Damascus.jpg | CC BY 2.0 | Elisa Azzali | face None
-4 File:Milton Hershey apprentice.jpg | Public domain | Unknown authorUnknown author | face [0.522, 0.111, 0.102]
-5 File:Broadway-1885-APL.jpeg | Public domain | Unknown authorUnknown author | face None
-8 File:Glass of Milk (33657535532).jpg | CC BY 2.0 | NIAID | face None
-9 File:Lancaster Caramel Hershsey.jpg | Public domain | Unknown authorUnknown author | face [0.848, 0.754, 0.146]
-11 File:Machine à conchage (conche) au MUSCO 2022.JPG | CC0 | Benoît Prieur | face None
-14 File:Hershey Factory.jpg | CC BY-SA 3.0 | Antarctic96 | face None
-15 File:Hershey, Pennsylvania (cropped).JPG | CC BY-SA 3.0 | Bronayur at English Wikipedia | face None
-16 File:RMS Titanic 3 (cropped to ship).jpg | Public domain | Francis Godolphin Osbourne Stuart | face None
-17 File:SS Amerika.jpg | Public domain | Bain Photo Service | face None
-18 File:Milton and Catherine Hershey group.jpg | Public domain | Unknown authorUnknown author | face [0.319, 0.683, 0.091]
-19 File:Peter Hershey House, Amherst, New York - 20200630.jpg | CC BY-SA 4.0 | Andre Carrotflower | face None
-21 File:International Tour Bus (Hershey Trolley Works) (46078779884).jpg | CC BY 2.0 | Greg Gjerdingen from Willmar, USA | face None
-22 File:Milton S. Hershey c1905.jpg | Public domain | Unknown authorUnknown author | face None
-NO USABLE PHOTO for:
-shot 20 (File:Milton Hershey table.jpg): File:Milton Hershey table.jpg: too small
+1 File:Milton Hershey apprentice.jpg | Public domain | Unknown authorUnknown author | face [0.522, 0.111, 0.102]
+13 File:Hershey-bar-open.JPG | Public domain | Evan-Amos | face None
+20 File:Hershey Factory.jpg | CC BY-SA 3.0 | Antarctic96 | face None
+21 File:Chocolate and Cocoa Avenues, Hershey PA.jpg | Public domain | Rlevse | face None

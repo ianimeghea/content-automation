@@ -10,12 +10,16 @@
  },
  {
   "n": 1,
-  "src": "Lancaster, Pennsylvania",
-  "file": "File:Lancaster Pennsylvania downtown.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lancaster_Pennsylvania_downtown.jpg",
-  "author": "Randolph Carney",
-  "license": "CC BY-SA 3.0",
-  "face": null
+  "src": "File:Milton Hershey apprentice.jpg",
+  "file": "File:Milton Hershey apprentice.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milton_Hershey_apprentice.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "face": [
+   0.522,
+   0.111,
+   0.102
+  ]
  },
  {
   "n": 2,
@@ -34,19 +38,6 @@
   "author": "Elisa Azzali",
   "license": "CC BY 2.0",
   "face": null
- },
- {
-  "n": 4,
-  "src": "File:Milton Hershey apprentice.jpg",
-  "file": "File:Milton Hershey apprentice.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Milton_Hershey_apprentice.jpg",
-  "author": "Unknown authorUnknown author",
-  "license": "Public domain",
-  "face": [
-   0.522,
-   0.111,
-   0.102
-  ]
  },
  {
   "n": 5,
@@ -98,15 +89,6 @@
   "face": null
  },
  {
-  "n": 11,
-  "src": "Conche",
-  "file": "File:Machine à conchage (conche) au MUSCO 2022.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Machine_%C3%A0_conchage_(conche)_au_MUSCO_2022.JPG",
-  "author": "Benoît Prieur",
-  "license": "CC0",
-  "face": null
- },
- {
   "n": 12,
   "src": "Milton Hershey",
   "file": "File:Milton S. Hershey c1905.jpg",
@@ -117,7 +99,7 @@
  },
  {
   "n": 13,
-  "src": "Hershey chocolate bar",
+  "src": "File:Hershey-bar-open.JPG",
   "file": "File:Hershey-bar-open.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG",
   "author": "Evan-Amos",
@@ -174,21 +156,21 @@
   ]
  },
  {
-  "n": 19,
-  "src": "Milton Hershey School",
-  "file": "File:Peter Hershey House, Amherst, New York - 20200630.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Peter_Hershey_House,_Amherst,_New_York_-_20200630.jpg",
-  "author": "Andre Carrotflower",
-  "license": "CC BY-SA 4.0",
+  "n": 20,
+  "src": "File:Hershey Factory.jpg",
+  "file": "File:Hershey Factory.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_Factory.jpg",
+  "author": "Antarctic96",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
   "n": 21,
-  "src": "Hershey Trust Company",
-  "file": "File:International Tour Bus (Hershey Trolley Works) (46078779884).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:International_Tour_Bus_(Hershey_Trolley_Works)_(46078779884).jpg",
-  "author": "Greg Gjerdingen from Willmar, USA",
-  "license": "CC BY 2.0",
+  "src": "File:Chocolate and Cocoa Avenues, Hershey PA.jpg",
+  "file": "File:Chocolate and Cocoa Avenues, Hershey PA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_and_Cocoa_Avenues,_Hershey_PA.jpg",
+  "author": "Rlevse",
+  "license": "Public domain",
   "face": null
  },
  {
