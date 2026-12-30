@@ -1,9 +1,3 @@
-4 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart | face [0.448, 0.218, 0.131]
-8 File:MEK II-371.jpg | CC BY-SA 4.0 | GodeNehler | face [0.482, 0.272, 0.084]
-14 File:Fountain pen writing (literacy).jpg | CC BY-SA 4.0 | Petar Milošević | face None
-16 File:Apple II IMG 4212.jpg | CC BY-SA 2.0 fr | Rama & Musée Bolo | face None
-17 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe | face [0.411, 0.526, 0.438]
-19 File:Sotheby York Av jeh.JPG | Public domain | Jim.henderson | face [0.632, 0.754, 0.063]
-22 File:Aerial view of Apple Park dllu.jpg | CC BY-SA 4.0 | Daniel L. Lu (user:dllu) | face None
-NO USABLE PHOTO for:
-shot 18 (Filing cabinet): File:Metal File Cabinet.jpg: too small
+4 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe | face [0.411, 0.526, 0.438]
+17 File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Public domain | Bernard Gotfryd - Edited from tif by Cart | face [0.448, 0.218, 0.131]
+18 File:Fondos archivo.jpg | CC BY-SA 3.0 | Archivo-FSP | face None

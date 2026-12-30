@@ -41,15 +41,15 @@
  },
  {
   "n": 4,
-  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
-  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg",
-  "author": "Bernard Gotfryd - Edited from tif by Cart",
+  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
+  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-cropped.jpg",
+  "author": "Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe",
   "license": "Public domain",
   "face": [
-   0.448,
-   0.218,
-   0.131
+   0.411,
+   0.526,
+   0.438
   ]
  },
  {
@@ -165,16 +165,25 @@
  },
  {
   "n": 17,
-  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
-  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-cropped.jpg",
-  "author": "Bernard Gotfryd - Edited from tif by Cart derivative work: TeKaBe",
+  "src": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+  "file": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg",
+  "author": "Bernard Gotfryd - Edited from tif by Cart",
   "license": "Public domain",
   "face": [
-   0.411,
-   0.526,
-   0.438
+   0.448,
+   0.218,
+   0.131
   ]
+ },
+ {
+  "n": 18,
+  "src": "Archive",
+  "file": "File:Fondos archivo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fondos_archivo.jpg",
+  "author": "Archivo-FSP",
+  "license": "CC BY-SA 3.0",
+  "face": null
  },
  {
   "n": 19,
