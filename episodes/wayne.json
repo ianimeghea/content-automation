@@ -11,7 +11,7 @@
  "lines": [
   [
    "hook",
-   "In {nineteen seventy-six|1976}, a man sold ten percent of Apple. For eight hundred dollars.",
+   "In {nineteen seventy-six|1976}, a man sold {ten percent|10%} of Apple. For {eight hundred dollars|$800}.",
    0.2
   ],
   [
@@ -21,12 +21,12 @@
   ],
   [
    "start",
-   "April first, {seventy-six|1976}. Jobs, Steve Wozniak and Wayne start Apple.",
+   "{April first, seventy-six|April 1, 1976}. Jobs, Steve Wozniak and Wayne start Apple.",
    0.15
   ],
   [
    "split",
-   "Jobs and Woz get forty-five percent each. Wayne gets ten, to break ties.",
+   "Jobs and Woz get {forty-five percent|45%} each. Wayne gets {ten|10}, to break ties.",
    0.2
   ],
   [
@@ -41,12 +41,12 @@
   ],
   [
    "order",
-   "Then a store, the Byte Shop, orders fifty computers.",
+   "Then a store, the Byte Shop, orders {fifty|50} computers.",
    0.1
   ],
   [
    "loan",
-   "Jobs borrows fifteen thousand dollars for parts.",
+   "Jobs borrows {fifteen thousand dollars|$15,000} for parts.",
    0.2
   ],
   [
@@ -66,7 +66,7 @@
   ],
   [
    "paid",
-   "His payout: eight hundred dollars. Later, fifteen hundred more.",
+   "His payout: {eight hundred dollars|$800}. Later, {fifteen hundred|$1,500} more.",
    0.25
   ],
   [
@@ -76,17 +76,17 @@
   ],
   [
    "paper",
-   "Wayne kept his copy of the contract. In the nineties, he sold it for five hundred.",
+   "Wayne kept his copy of the contract. In the {nineties|1990s}, he sold it for {five hundred|$500}.",
    0.25
   ],
   [
    "auction",
-   "In {twenty eleven|2011}, it sold at Sotheby's. For one point six million.",
+   "In {twenty eleven|2011}, it sold at Sotheby's. For {one point six million|$1.6 million}.",
    0.25
   ],
   [
    "worth",
-   "His ten percent? Some estimate hundreds of billions today.",
+   "His {ten percent|10%}? Some estimate hundreds of billions today.",
    0.2
   ],
   [
@@ -96,7 +96,7 @@
   ],
   [
    "end",
-   "Ten percent of Apple. Gone for eight hundred dollars.",
+   "{Ten percent|10%} of Apple. Gone for {eight hundred dollars|$800}.",
    0.6
   ]
  ],
