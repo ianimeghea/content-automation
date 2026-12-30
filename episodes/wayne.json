@@ -130,9 +130,9 @@
   },
   {
    "at": "start",
-   "q": "Steve Jobs 1977 West Coast Computer Faire",
    "big": "APRIL 1, 1976",
-   "sub": "Apple is founded"
+   "sub": "Apple is founded",
+   "img": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg"
   },
   {
    "at": "start",
@@ -158,9 +158,9 @@
   },
   {
    "at": "work",
-   "q": "vintage typewriter document",
    "big": "THE CONTRACT",
-   "sub": "Written by Wayne"
+   "sub": "Written by Wayne",
+   "q": "Typewriter"
   },
   {
    "at": "logo",
@@ -198,10 +198,10 @@
   },
   {
    "at": "quit",
-   "q": "fountain pen signature paper",
    "big": "OUT",
    "sub": "April 12, 1976",
-   "hit": true
+   "hit": true,
+   "q": "Fountain pen"
   },
   {
    "at": "paid",
@@ -213,32 +213,32 @@
   },
   {
    "at": "rich",
-   "q": "Apple II computer",
    "big": "APPLE GOES PUBLIC",
-   "sub": "December 1980"
+   "sub": "December 1980",
+   "img": "File:Apple II IMG 4212.jpg"
   },
   {
    "at": "rich",
    "w": "rich",
-   "q": "Steve Jobs and Steve Wozniak",
    "big": "RICH",
-   "hit": true
+   "hit": true,
+   "img": "File:Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd -cropped.jpg"
   },
   {
    "at": "paper",
-   "q": "old paper documents filing cabinet",
    "big": "$500",
    "kick": "HE SOLD THE CONTRACT",
    "sub": "1990s",
-   "count": true
+   "count": true,
+   "q": "Filing cabinet"
   },
   {
    "at": "auction",
-   "q": "Sotheby's New York York Avenue",
    "big": "$1.6 MILLION",
    "kick": "SOTHEBY'S · 2011",
    "count": true,
-   "hit": true
+   "hit": true,
+   "img": "File:Sotheby York Av jeh.JPG"
   },
   {
    "at": "worth",
@@ -255,8 +255,8 @@
   },
   {
    "at": "end",
-   "q": "Apple Park Cupertino",
-   "big": "10% OF APPLE"
+   "big": "10% OF APPLE",
+   "img": "File:Aerial view of Apple Park dllu.jpg"
   },
   {
    "at": "end",
