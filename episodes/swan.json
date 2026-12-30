@@ -1,0 +1,124 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "A king ran up huge debts building fairy-tale castles. What if nobody stopped him?",
+   0.3
+  ],
+  [
+   "ludwig",
+   "Ludwig the Second of Bavaria loved swans, operas and towers.",
+   0.15
+  ],
+  [
+   "built",
+   "He built Neuschwanstein on a cliff, and sank millions into debt.",
+   0.15
+  ],
+  [
+   "next",
+   "And he'd already sketched an even wilder castle, Falkenstein.",
+   0.2
+  ],
+  [
+   "mad",
+   "In {eighteen eighty-six|1886}, doctors who never examined him declared him insane. He lost the throne.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "mail",
+   "This time, the doctors' report gets lost in the mail.",
+   0.15
+  ],
+  [
+   "falk",
+   "By {eighteen ninety|1890}, Falkenstein towers over the Alps.",
+   0.15
+  ],
+  [
+   "tickets",
+   "To pay the debts, Bavaria sells castle tickets.",
+   0.15
+  ],
+  [
+   "every",
+   "Every mountain gets a castle. Every castle gets a gift shop.",
+   0.2
+  ],
+  [
+   "out",
+   "Your Majesty, we've run out of mountains!",
+   0.2,
+   "minister"
+  ],
+  [
+   "more",
+   "Then build more mountains!",
+   0.3,
+   "king"
+  ],
+  [
+   "swans",
+   "Swan boats replace the trams in Munich.",
+   0.15
+  ],
+  [
+   "park",
+   "By {nineteen hundred|1900}, Bavaria is the world's first theme-park kingdom.",
+   0.2
+  ],
+  [
+   "end",
+   "Back in our timeline, his castle opened to tourists weeks after he died. Now over a million visit a year.",
+   0.2
+  ],
+  [
+   "plan",
+   "Turns out the mad king had a business plan.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "minister": {
+   "ref": "nervous",
+   "tempo": 1.05
+  },
+  "king": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
