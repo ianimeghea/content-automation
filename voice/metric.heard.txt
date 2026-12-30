@@ -1,0 +1,16 @@
+metric hook 0.12 3.41 |  America almost went metric, then pirates showed up.
+metric jeff 3.83 3.45 |  Thomas Jefferson wanted the young country to measure everything in tens.
+metric france 7.44 4.9 |  In 1794, France sent scientist Joseph Domby with a copper meter and kilogram.
+metric pirates 12.49 3.88 |  But British privateers basically pirates with a permit captured his ship.
+metric lost 16.57 3.75 |  Zombie never reached Philadelphia, and Congress never got around to voting.
+metric reroll 20.67 1.13 |  So let's reroll.
+metric nap 22.3 4.27 |  This time, the pirates oversleep. Zombie sales right past them.
+metric law 26.72 3.08 |  By 1795, Congress makes America metric.
+metric west 29.95 2.34 |  Lewis and Clark map the west in kilometers.
+metric burger 32.44 2.16 |  Diners sell the 100 gram cheeseburger.
+metric field 34.75 2.29 |  Football fields grow to 100 meters.
+metric coach 37.23 2.92 |  9 more meters, I'm a lineman, not a racehorse.
+metric mars 40.46 4.09 |  In 1999, a Mars probe arrives safely. No unit mix-up.
+metric world 44.75 2.51 |  And every ruler on Earth needs just one side.
+metric end 47.61 4.05 |  Back in our timeline, America still measures in feet. Thanks, pirates!
+== metric 52.36
