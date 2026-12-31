@@ -1,0 +1,17 @@
+kettle hook 0.12 4.29 |  In 1784, a cannonball hit a soup kettle and an emperor declared war.
+kettle emp 4.71 2.78 |  Emperor Joseph II ruled the port city of Antwerp.
+kettle river 7.64 3.42 |  But for about 200 years, the Dutch had kept its river closed.
+kettle none 11.21 2.35 |  No ships in, no ships out, no money.
+kettle dare 13.86 2.94 |  Enough, sail out, they wouldn't dare shoot.
+kettle sent 17.15 3.17 |  So he sent a merchant ship down the river flying his Imperial flag.
+kettle dutch 20.53 1.48 |  The Dutch sent one warship.
+kettle one 22.21 1.12 |  One shot should do it.
+kettle shot 23.63 1.68 |  It fired exactly one shot.
+kettle kettle 25.46 2.62 |  and the story goes that shot hit the soup kettle.
+kettle soup 28.38 2.07 |  Not the soup, we surrender!
+kettle war 30.85 2.91 |  The emperor was furious and declared war anyway.
+kettle talks 33.96 2.31 |  A year later, the two sides signed a peace treaty.
+kettle closed 36.42 1.17 |  The river stayed closed.
+kettle paid 37.8 3.71 |  But the Dutch, who had won, agreed to pay the emperor millions of gilders.
+kettle end 41.8 2.68 |  Millions of gilders and nobody ever got their soup.
+== kettle 45.18
