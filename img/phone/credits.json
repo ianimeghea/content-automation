@@ -1,11 +1,11 @@
 [
  {
   "n": 0,
-  "src": "Alexander Graham Bell telephone 1876",
-  "file": "File:First long distance call2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:First_long_distance_call2.jpg",
-  "author": "Misty De Meo",
-  "license": "CC BY-SA 3.0",
+  "src": "File:Bell box telephone with thumper 1877.jpg",
+  "file": "File:Bell box telephone with thumper 1877.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bell_box_telephone_with_thumper_1877.jpg",
+  "author": "Bancroft Gherardi, Frederick L. Rhodes",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -27,12 +27,34 @@
   "face": null
  },
  {
-  "n": 5,
-  "src": "Bell telephone 1877 box telephone",
-  "file": "File:Bell box telephone with thumper 1877.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bell_box_telephone_with_thumper_1877.jpg",
-  "author": "Bancroft Gherardi, Frederick L. Rhodes",
-  "license": "Public domain",
+  "n": 3,
+  "src": "Western Union Building New York",
+  "file": "File:Postal Telegraph and Home Life Insurance Buildings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Postal_Telegraph_and_Home_Life_Insurance_Buildings.jpg",
+  "author": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.42,
+   0.651,
+   0.083
+  ]
+ },
+ {
+  "n": 4,
+  "src": "William Orton",
+  "file": "File:1914 H.T. Gussow, W.A. Orton, O. Appple (25410012485).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1914_H.T._Gussow,_W.A._Orton,_O._Appple_(25410012485).jpg",
+  "author": "University of Minnesota Department of Plant Pathology from St. Paul, MN, USA",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
+  "n": 6,
+  "src": "Bell telephone",
+  "file": "File:Bell Labs Holmdel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bell_Labs_Holmdel.jpg",
+  "author": "derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval2.png: *derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Ov",
+  "license": "CC BY-SA 2.0",
   "face": null
  },
  {
@@ -46,20 +68,33 @@
  },
  {
   "n": 8,
-  "src": "Thomas Edison 1878",
-  "file": "File:1877 Events Collage V 1.0.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1877_Events_Collage_V_1.0.jpg",
-  "author": "From a variety of images credited above.",
-  "license": "CC0",
+  "src": "File:Edison and phonograph edit1.jpg",
+  "file": "File:Edison and phonograph edit1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+  "author": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326)",
+  "license": "Public domain",
   "face": [
-   0.239,
-   0.038,
-   0.049
+   0.713,
+   0.271,
+   0.089
+  ]
+ },
+ {
+  "n": 9,
+  "src": "Elisha Gray",
+  "file": "File:Grave of Elisha Gray (1835–1901) at Rosehill Cemetery, Chicago.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Elisha_Gray_(1835%E2%80%931901)_at_Rosehill_Cemetery,_Chicago.jpg",
+  "author": "Nick Number",
+  "license": "CC BY 4.0",
+  "face": [
+   0.675,
+   0.261,
+   0.086
   ]
  },
  {
   "n": 10,
-  "src": "telephone switchboard 1880s operators",
+  "src": "telephone exchange 1880s",
   "file": "File:Warren Historic District - 20220726 - 06 - Bell Telephone Building.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Warren_Historic_District_-_20220726_-_06_-_Bell_Telephone_Building.jpg",
   "author": "Andre Carrotflower",
@@ -67,11 +102,11 @@
   "face": null
  },
  {
-  "n": 11,
-  "src": "Alexander Graham Bell 1876",
-  "file": "File:First long distance call2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:First_long_distance_call2.jpg",
-  "author": "Misty De Meo",
+  "n": 12,
+  "src": "telephone patent Bell",
+  "file": "File:Alexander Graham Bell in Brantford, Ontario, Canada -the Henderson Home, Canada's first telephone buisiness office.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_in_Brantford,_Ontario,_Canada_-the_Henderson_Home,_Canada%27s_first_telephone_buisiness_office.JPG",
+  "author": "Harry Zilber",
   "license": "CC BY-SA 3.0",
   "face": null
  },
@@ -89,6 +124,55 @@
   ]
  },
  {
+  "n": 14,
+  "src": "telephone switchboard",
+  "file": "File:Siemens & Halske telephone switchboard Elisa Telephone Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Siemens_%26_Halske_telephone_switchboard_Elisa_Telephone_Museum.jpg",
+  "author": "Antti Leppänen",
+  "license": "CC BY 4.0",
+  "face": [
+   0.351,
+   0.69,
+   0.072
+  ]
+ },
+ {
+  "n": 15,
+  "src": "Bell wooden telephone",
+  "file": "File:Ordinary Bell telephone (1880).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ordinary_Bell_telephone_(1880).jpg",
+  "author": "Benoît Bonnafoux",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 16,
+  "src": "195 Broadway",
+  "file": "File:195 Broadway (55312936447).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:195_Broadway_(55312936447).jpg",
+  "author": "Ajay Suresh",
+  "license": "CC BY 4.0",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "Western Union telegraph office",
+  "file": "File:Stovall's Railroad station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stovall%27s_Railroad_station.jpg",
+  "author": "W. Pressley Davis",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "stock certificate",
+  "file": "File:Kennet and Avon Canal Navigation 1808.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kennet_and_Avon_Canal_Navigation_1808.jpg",
+  "author": "Edhac-Edham",
+  "license": "Public domain",
+  "face": null
+ },
+ {
   "n": 19,
   "src": "Theodore Newton Vail",
   "file": "File:Theodore Newton Vail circa 1918 cropped (cropped).png",
@@ -103,11 +187,24 @@
  },
  {
   "n": 20,
-  "src": "United States Department of Justice building",
-  "file": "File:Robert F. Kennedy Department of Justice Building.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
-  "author": "APK",
-  "license": "CC BY 4.0",
+  "src": "James Clark McReynolds",
+  "file": "File:McREYNOLDS, J.C. JUSTICE LCCN2016857877 – unframed.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:McREYNOLDS,_J.C._JUSTICE_LCCN2016857877_%E2%80%93_unframed.jpg",
+  "author": "Harris & Ewing, photographer derivative work: Robertus Pius",
+  "license": "Public domain",
+  "face": [
+   0.47,
+   0.288,
+   0.325
+  ]
+ },
+ {
+  "n": 21,
+  "src": "Alexander Graham Bell",
+  "file": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "CC0",
   "face": null
  }
 ]
