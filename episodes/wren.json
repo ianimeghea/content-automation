@@ -1,0 +1,124 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    45,
+    52,
+    60
+   ],
+   [
+    40,
+    47,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "In {sixteen sixty-six|1666}, London burned down, and got offered a perfect new map.",
+   0.3
+  ],
+  [
+   "fire",
+   "The Great Fire destroyed over {thirteen thousand|13,000} houses.",
+   0.15
+  ],
+  [
+   "wren",
+   "Days later, Christopher Wren showed the king a brand new London.",
+   0.15
+  ],
+  [
+   "plan",
+   "Straight avenues. Grand piazzas. A riverside quay.",
+   0.15
+  ],
+  [
+   "king",
+   "The king reportedly loved it.",
+   0.25
+  ],
+  [
+   "money",
+   "But nobody could pay off every landowner.",
+   0.15
+  ],
+  [
+   "maze",
+   "So London rebuilt on its crooked old streets.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "buy",
+   "This time, the king finds the cash and buys every plot.",
+   0.15
+  ],
+  [
+   "wide",
+   "By {sixteen eighty|1680}, London has the widest avenues in Europe.",
+   0.15
+  ],
+  [
+   "paris",
+   "Paris gets jealous, and copies London.",
+   0.2
+  ],
+  [
+   "test",
+   "By {eighteen sixty-five|1865}, the cab driver's test takes ten minutes.",
+   0.15
+  ],
+  [
+   "guv",
+   "Straight on, guv. It's always straight on.",
+   0.3,
+   "cabbie"
+  ],
+  [
+   "cars",
+   "Motorcars arrive. The roads are already wide enough.",
+   0.15
+  ],
+  [
+   "atlas",
+   "London's street atlas is one page long.",
+   0.3
+  ],
+  [
+   "end",
+   "Back in our timeline, cabbies still spend about three years memorising the maze.",
+   0.2
+  ],
+  [
+   "churches",
+   "And Wren? He had to settle for over fifty churches. And St Paul's.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "cabbie": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
