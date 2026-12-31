@@ -1,0 +1,17 @@
+bear hook 0.12 2.89 |  The Polish Army once enlisted a bear. Rank, private.
+bear cub 3.31 4.17 |  In 1942, Polish soldiers in Iran bought an orphaned bear cub.
+bear name 7.62 1.13 |  They named him boy tech.
+bear grew 8.96 2.86 |  Reportedly, he drank beer and wrestled the troops.
+bear wins 12.07 2.83 |  He's winning again, somebody else wrestle him.
+bear sail 15.25 3.97 |  Then the unit had to sail to Italy, but British rules said, no animals.
+bear rules 19.42 2.48 |  No pets aboard, rules are rules.
+bear enlist 22.25 1.7 |  So the soldiers enlisted him.
+bear paper 24.11 3.04 |  a rank, a serial number, his own paybook.
+bear board 27.39 2.94 |  Not a pet. A private. He walked right onto the ship.
+bear cassino 30.64 3.39 |  At Monte Cassino, the story goes he carried crates of artillery shells.
+bear badge 34.28 2.59 |  His company's badge became a bear carrying a shell.
+bear promo 37.07 1.7 |  He was promoted to corporal.
+bear zoo 39.07 2.38 |  After the war, he retired to Edinburgh Zoo.
+bear visit 41.6 3.91 |  Old comrades reportedly visited, and through him cigarettes, he ate them.
+bear end 45.81 4.18 |  So the rule held, no pets sailed to Italy, just one very hairy private.
+== bear 50.69
