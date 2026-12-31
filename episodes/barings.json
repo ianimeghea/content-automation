@@ -36,12 +36,12 @@
   ],
   [
    "account",
-   "But in secret, he hid his losing trades in an error account. Number eight eight eight eight eight.",
+   "But in secret, he hid his losing trades in an error account. Its number? Five eights.",
    0.2
   ],
   [
    "lucky",
-   "Eight is a lucky number in China. Not here.",
+   "Eight is a lucky number in China. It wasn't lucky here.",
    0.25
   ],
   [
@@ -86,7 +86,7 @@
   ],
   [
    "sold",
-   "A Dutch bank, ING, bought what was left. For one pound.",
+   "A Dutch bank, {I N G|ING}, bought what was left. For one pound.",
    0.25
   ],
   [
@@ -103,7 +103,7 @@
  "shots": [
   {
    "at": "hook",
-   "q": "Nick Leeson",
+   "img": "File:Singapore Skyline Raffles Place.jpg",
    "big": "ONE TRADER",
    "sub": "Singapore · 1995",
    "hit": true
@@ -111,70 +111,72 @@
   {
    "at": "hook",
    "w": "oldest",
-   "q": "Barings Bank",
+   "img": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
    "big": "BARINGS",
    "sub": "Britain's oldest merchant bank"
   },
   {
    "at": "old",
-   "q": "Bishopsgate London",
+   "img": "File:St Botolph-without-Bishopsgate, London.JPG",
    "big": "1762",
    "kick": "SINCE",
+   "sub": "Bishopsgate, London",
    "count": true
   },
   {
    "at": "louisiana",
    "q": "Louisiana Purchase",
    "big": "LOUISIANA",
-   "sub": "The Louisiana Purchase · 1803"
+   "sub": "The Louisiana Purchase · 1803",
+   "fit": "contain"
   },
   {
    "at": "leeson",
-   "q": "Raffles Place Singapore",
+   "img": "File:Aerial view of the Civic District, Singapore - 20110224.jpg",
    "big": "SINGAPORE",
    "sub": "1992"
   },
   {
    "at": "leeson",
    "w": "Nick",
-   "q": "Nick Leeson",
    "big": "NICK LEESON",
-   "sub": "Futures trader"
+   "sub": "Barings' futures trader",
+   "same": true
   },
   {
    "at": "star",
-   "q": "Osaka Exchange",
+   "img": "File:Osaka-Securities-Exchange-01.jpg",
    "big": "FUTURES",
    "sub": "Japanese stock market"
   },
   {
    "at": "star",
    "w": "millions",
-   "q": "City of London skyline",
+   "img": "File:Commodities futures trading (2535018248).jpg",
    "big": "MILLIONS",
    "sub": "On paper"
   },
   {
    "at": "account",
-   "q": "accounting ledger book",
+   "img": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
    "big": "THE SECRET",
    "sub": "An error account"
   },
   {
    "at": "account",
-   "w": "Number",
+   "w": "Five",
    "big": "88888",
    "hit": true,
    "same": true
   },
   {
    "at": "lucky",
-   "q": "Singapore Chinatown lanterns",
+   "img": "File:Lanterns in Chinatown, Singapore - 20140214.jpg",
    "big": "LUCKY 8?"
   },
   {
    "at": "hidden",
-   "q": "Bank of England pound banknotes",
+   "img": "File:Zwanzig Pounds (Bank of England).jpg",
    "big": "£200 M+",
    "kick": "HIDDEN LOSSES",
    "sub": "End of 1994",
@@ -182,51 +184,55 @@
   },
   {
    "at": "bet",
-   "q": "Tokyo Stock Exchange",
+   "img": "File:Tokyo Stock Exchange Main Building (1988).jpg",
    "big": "BET BIGGER",
    "sub": "Japan stays calm"
   },
   {
    "at": "kobe",
-   "q": "Great Hanshin earthquake",
+   "img": "File:Hanshin-Awaji earthquake 1995 337.jpg",
    "big": "KOBE",
    "sub": "17 January 1995",
    "hit": true
   },
   {
    "at": "plunge",
-   "q": "Hanshin Expressway collapse 1995",
+   "img": "File:Hanshin Expressway Nada b059.jpg",
    "big": "PLUNGE",
    "sub": "Japan's stock market"
   },
   {
    "at": "double",
-   "q": "Nick Leeson",
+   "img": "File:Market centre in Tokyo stock exchange.jpg",
    "big": "DOUBLE DOWN"
   },
   {
    "at": "fled",
-   "q": "Kota Kinabalu",
+   "img": "File:Panoramic view of Kota Kinabalu City.jpg",
    "big": "FLED",
    "sub": "Malaysia · 23 February 1995"
   },
   {
    "at": "total",
-   "q": "pound sterling banknotes",
+   "img": "File:Zwanzig Pounds (Bank of England).jpg",
    "big": "£827 M",
    "kick": "TOTAL LOSS",
    "count": true,
-   "hit": true
+   "hit": true,
+   "focus": [
+    0.3,
+    0.5
+   ]
   },
   {
    "at": "dead",
-   "q": "Bishopsgate London",
+   "q": "Bank of England building",
    "big": "COLLAPSED",
-   "sub": "26 February 1995"
+   "sub": "London · 26 February 1995"
   },
   {
    "at": "sold",
-   "q": "ING House Amsterdam",
+   "img": "File:INGHouse.jpg",
    "big": "£1",
    "kick": "SOLD FOR",
    "sub": "ING buys Barings · March 1995",
@@ -234,26 +240,30 @@
   },
   {
    "at": "jail",
-   "q": "Frankfurt Airport",
+   "img": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
    "big": "ARRESTED",
    "sub": "Frankfurt · 2 March 1995"
   },
   {
    "at": "jail",
    "w": "six",
-   "q": "Singapore Supreme Court old building",
+   "img": "File:Old Supreme Court Building and Parliament House, Singapore, at night - 20091211.jpg",
    "big": "6½ YEARS",
    "sub": "Sentenced in Singapore"
   },
   {
    "at": "end",
-   "q": "Barings Bank",
-   "big": "233 YEARS"
+   "img": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
+   "big": "233 YEARS",
+   "focus": [
+    0.4,
+    0.5
+   ]
   },
   {
    "at": "end",
    "w": "One",
-   "q": "Nick Leeson",
+   "img": "File:Singapore Skyline Raffles Place.jpg",
    "big": "ONE TRADER"
   }
  ]
