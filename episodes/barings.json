@@ -46,7 +46,7 @@
   ],
   [
    "hidden",
-   "By the end of {ninety-four|1994}, the hidden hole was over two hundred million pounds.",
+   "By the end of {ninety-four|1994}, the hidden hole was over {two hundred million|200 million} pounds.",
    0.2
   ],
   [
@@ -56,7 +56,7 @@
   ],
   [
    "kobe",
-   "Then, on January seventeenth, {nineteen ninety-five|1995}, an earthquake hit Kobe.",
+   "Then, on January {seventeenth|17}, {nineteen ninety-five|1995}, an earthquake hit Kobe.",
    0.2
   ],
   [
@@ -71,17 +71,17 @@
   ],
   [
    "fled",
-   "On February twenty-third, Leeson and his wife fled to Malaysia.",
+   "On February {twenty-third|23}, Leeson and his wife fled to Malaysia.",
    0.2
   ],
   [
    "total",
-   "The total loss: eight hundred and twenty-seven million pounds.",
+   "The total loss: {eight hundred and twenty-seven|827} million pounds.",
    0.25
   ],
   [
    "dead",
-   "Three days later, Barings collapsed. After two hundred and thirty-three years.",
+   "Three days later, Barings collapsed. After {two hundred and thirty-three|233} years.",
    0.25
   ],
   [
@@ -96,7 +96,7 @@
   ],
   [
    "end",
-   "Two hundred and thirty-three years to build. One trader to break it.",
+   "{Two hundred and thirty-three|233} years to build. One trader to break it.",
    0.6
   ]
  ],
