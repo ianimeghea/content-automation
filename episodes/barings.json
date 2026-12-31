@@ -1,0 +1,260 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "kobe",
+   "sold"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {nineteen ninety-five|1995}, one young trader broke Britain's oldest merchant bank.",
+   0.2
+  ],
+  [
+   "old",
+   "Barings had been around since {seventeen sixty-two|1762}.",
+   0.15
+  ],
+  [
+   "louisiana",
+   "It had even helped America pay for the Louisiana Purchase.",
+   0.2
+  ],
+  [
+   "leeson",
+   "In {ninety-two|1992}, it sent a young trader named Nick Leeson to Singapore.",
+   0.15
+  ],
+  [
+   "star",
+   "His job: trade Japanese stock futures. On paper, he made millions. London loved him.",
+   0.2
+  ],
+  [
+   "account",
+   "But in secret, he hid his losing trades in an error account. Number eight eight eight eight eight.",
+   0.2
+  ],
+  [
+   "lucky",
+   "Eight is a lucky number in China. Not here.",
+   0.25
+  ],
+  [
+   "hidden",
+   "By the end of {ninety-four|1994}, the hidden hole was over two hundred million pounds.",
+   0.2
+  ],
+  [
+   "bet",
+   "So he bet bigger. That Japan's market would stay calm.",
+   0.2
+  ],
+  [
+   "kobe",
+   "Then, on January seventeenth, {nineteen ninety-five|1995}, an earthquake hit Kobe.",
+   0.2
+  ],
+  [
+   "plunge",
+   "Japan's market plunged.",
+   0.2
+  ],
+  [
+   "double",
+   "Leeson doubled down. He bought even more.",
+   0.25
+  ],
+  [
+   "fled",
+   "On February twenty-third, Leeson and his wife fled to Malaysia.",
+   0.2
+  ],
+  [
+   "total",
+   "The total loss: eight hundred and twenty-seven million pounds.",
+   0.25
+  ],
+  [
+   "dead",
+   "Three days later, Barings collapsed. After two hundred and thirty-three years.",
+   0.25
+  ],
+  [
+   "sold",
+   "A Dutch bank, ING, bought what was left. For one pound.",
+   0.25
+  ],
+  [
+   "jail",
+   "Leeson was arrested in Frankfurt, and sentenced in Singapore to six and a half years.",
+   0.25
+  ],
+  [
+   "end",
+   "Two hundred and thirty-three years to build. One trader to break it.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Nick Leeson",
+   "big": "ONE TRADER",
+   "sub": "Singapore · 1995",
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "oldest",
+   "q": "Barings Bank",
+   "big": "BARINGS",
+   "sub": "Britain's oldest merchant bank"
+  },
+  {
+   "at": "old",
+   "q": "Bishopsgate London",
+   "big": "1762",
+   "kick": "SINCE",
+   "count": true
+  },
+  {
+   "at": "louisiana",
+   "q": "Louisiana Purchase",
+   "big": "LOUISIANA",
+   "sub": "The Louisiana Purchase · 1803"
+  },
+  {
+   "at": "leeson",
+   "q": "Raffles Place Singapore",
+   "big": "SINGAPORE",
+   "sub": "1992"
+  },
+  {
+   "at": "leeson",
+   "w": "Nick",
+   "q": "Nick Leeson",
+   "big": "NICK LEESON",
+   "sub": "Futures trader"
+  },
+  {
+   "at": "star",
+   "q": "Osaka Exchange",
+   "big": "FUTURES",
+   "sub": "Japanese stock market"
+  },
+  {
+   "at": "star",
+   "w": "millions",
+   "q": "City of London skyline",
+   "big": "MILLIONS",
+   "sub": "On paper"
+  },
+  {
+   "at": "account",
+   "q": "accounting ledger book",
+   "big": "THE SECRET",
+   "sub": "An error account"
+  },
+  {
+   "at": "account",
+   "w": "Number",
+   "big": "88888",
+   "hit": true,
+   "same": true
+  },
+  {
+   "at": "lucky",
+   "q": "Singapore Chinatown lanterns",
+   "big": "LUCKY 8?"
+  },
+  {
+   "at": "hidden",
+   "q": "Bank of England pound banknotes",
+   "big": "£200 M+",
+   "kick": "HIDDEN LOSSES",
+   "sub": "End of 1994",
+   "count": true
+  },
+  {
+   "at": "bet",
+   "q": "Tokyo Stock Exchange",
+   "big": "BET BIGGER",
+   "sub": "Japan stays calm"
+  },
+  {
+   "at": "kobe",
+   "q": "Great Hanshin earthquake",
+   "big": "KOBE",
+   "sub": "17 January 1995",
+   "hit": true
+  },
+  {
+   "at": "plunge",
+   "q": "Hanshin Expressway collapse 1995",
+   "big": "PLUNGE",
+   "sub": "Japan's stock market"
+  },
+  {
+   "at": "double",
+   "q": "Nick Leeson",
+   "big": "DOUBLE DOWN"
+  },
+  {
+   "at": "fled",
+   "q": "Kota Kinabalu",
+   "big": "FLED",
+   "sub": "Malaysia · 23 February 1995"
+  },
+  {
+   "at": "total",
+   "q": "pound sterling banknotes",
+   "big": "£827 M",
+   "kick": "TOTAL LOSS",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "dead",
+   "q": "Bishopsgate London",
+   "big": "COLLAPSED",
+   "sub": "26 February 1995"
+  },
+  {
+   "at": "sold",
+   "q": "ING House Amsterdam",
+   "big": "£1",
+   "kick": "SOLD FOR",
+   "sub": "ING buys Barings · March 1995",
+   "hit": true
+  },
+  {
+   "at": "jail",
+   "q": "Frankfurt Airport",
+   "big": "ARRESTED",
+   "sub": "Frankfurt · 2 March 1995"
+  },
+  {
+   "at": "jail",
+   "w": "six",
+   "q": "Singapore Supreme Court old building",
+   "big": "6½ YEARS",
+   "sub": "Sentenced in Singapore"
+  },
+  {
+   "at": "end",
+   "q": "Barings Bank",
+   "big": "233 YEARS"
+  },
+  {
+   "at": "end",
+   "w": "One",
+   "q": "Nick Leeson",
+   "big": "ONE TRADER"
+  }
+ ]
+}
