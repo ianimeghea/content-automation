@@ -1,16 +1,25 @@
 [
  {
+  "n": 0,
+  "src": "File:Singapore Skyline Raffles Place.jpg",
+  "file": "File:Singapore Skyline Raffles Place.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_Raffles_Place.jpg",
+  "author": "Image by Calvin Teo (User:Advanced)",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
   "n": 1,
-  "src": "Barings Bank",
-  "file": "File:River Pilica in Sulejów, bare banks, April 2017.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:River_Pilica_in_Sulej%C3%B3w,_bare_banks,_April_2017.jpg",
-  "author": "Zorro2212",
+  "src": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
+  "file": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
+  "author": "User:Colin and Kim Hansen",
   "license": "CC BY-SA 4.0",
   "face": null
  },
  {
   "n": 2,
-  "src": "Bishopsgate London",
+  "src": "File:St Botolph-without-Bishopsgate, London.JPG",
   "file": "File:St Botolph-without-Bishopsgate, London.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:St_Botolph-without-Bishopsgate,_London.JPG",
   "author": "Eluveitie",
@@ -28,16 +37,20 @@
  },
  {
   "n": 4,
-  "src": "Raffles Place Singapore",
-  "file": "File:KITLV - 79891 - Kleingrothe, C.J. - Medan - Raffles Place, Singapore - circa 1910.tif",
-  "page": "https://commons.wikimedia.org/wiki/File:KITLV_-_79891_-_Kleingrothe,_C.J._-_Medan_-_Raffles_Place,_Singapore_-_circa_1910.tif",
-  "author": "Kleingrothe, C.J. (Kleingrothe, Carl Josef, 1864-1925) / Medan",
-  "license": "Public domain",
-  "face": null
+  "src": "File:Aerial view of the Civic District, Singapore - 20110224.jpg",
+  "file": "File:Aerial view of the Civic District, Singapore - 20110224.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Civic_District,_Singapore_-_20110224.jpg",
+  "author": "William Cho.",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.398,
+   0.752,
+   0.121
+  ]
  },
  {
   "n": 6,
-  "src": "Osaka Exchange",
+  "src": "File:Osaka-Securities-Exchange-01.jpg",
   "file": "File:Osaka-Securities-Exchange-01.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Osaka-Securities-Exchange-01.jpg",
   "author": "J o",
@@ -50,16 +63,20 @@
  },
  {
   "n": 7,
-  "src": "City of London skyline",
-  "file": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
-  "author": "User:Colin and Kim Hansen",
-  "license": "CC BY-SA 4.0",
-  "face": null
+  "src": "File:Commodities futures trading (2535018248).jpg",
+  "file": "File:Commodities futures trading (2535018248).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Commodities_futures_trading_(2535018248).jpg",
+  "author": "Lars Plougmann from United States",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.714,
+   0.847,
+   0.263
+  ]
  },
  {
   "n": 8,
-  "src": "accounting ledger book",
+  "src": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
   "file": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Accounts_Book,_Holmes_McDougall_(4203789636).jpg",
   "author": "Edinburgh City of Print",
@@ -72,7 +89,7 @@
  },
  {
   "n": 10,
-  "src": "Singapore Chinatown lanterns",
+  "src": "File:Lanterns in Chinatown, Singapore - 20140214.jpg",
   "file": "File:Lanterns in Chinatown, Singapore - 20140214.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lanterns_in_Chinatown,_Singapore_-_20140214.jpg",
   "author": "RM Bulseco from Davao City, Philippines.",
@@ -81,7 +98,7 @@
  },
  {
   "n": 11,
-  "src": "Bank of England pound banknotes",
+  "src": "File:Zwanzig Pounds (Bank of England).jpg",
   "file": "File:Zwanzig Pounds (Bank of England).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Zwanzig_Pounds_(Bank_of_England).jpg",
   "author": "Qautrik",
@@ -94,7 +111,7 @@
  },
  {
   "n": 12,
-  "src": "Tokyo Stock Exchange",
+  "src": "File:Tokyo Stock Exchange Main Building (1988).jpg",
   "file": "File:Tokyo Stock Exchange Main Building (1988).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building_(1988).jpg",
   "author": "Kakidai",
@@ -103,7 +120,7 @@
  },
  {
   "n": 13,
-  "src": "Great Hanshin earthquake",
+  "src": "File:Hanshin-Awaji earthquake 1995 337.jpg",
   "file": "File:Hanshin-Awaji earthquake 1995 337.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hanshin-Awaji_earthquake_1995_337.jpg",
   "author": "Akiyoshi Matsuoka (松岡明芳)",
@@ -111,8 +128,26 @@
   "face": null
  },
  {
+  "n": 14,
+  "src": "File:Hanshin Expressway Nada b059.jpg",
+  "file": "File:Hanshin Expressway Nada b059.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanshin_Expressway_Nada_b059.jpg",
+  "author": "Kobe (神戸市)",
+  "license": "CC BY 2.1 jp",
+  "face": null
+ },
+ {
+  "n": 15,
+  "src": "File:Market centre in Tokyo stock exchange.jpg",
+  "file": "File:Market centre in Tokyo stock exchange.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg",
+  "author": "ehnmark",
+  "license": "CC BY 2.0",
+  "face": null
+ },
+ {
   "n": 16,
-  "src": "Kota Kinabalu",
+  "src": "File:Panoramic view of Kota Kinabalu City.jpg",
   "file": "File:Panoramic view of Kota Kinabalu City.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Kota_Kinabalu_City.jpg",
   "author": "FILMR Production",
@@ -124,25 +159,74 @@
   ]
  },
  {
+  "n": 17,
+  "src": "File:Zwanzig Pounds (Bank of England).jpg",
+  "file": "File:Zwanzig Pounds (Bank of England).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zwanzig_Pounds_(Bank_of_England).jpg",
+  "author": "Qautrik",
+  "license": "CC BY-SA 4.0",
+  "face": [
+   0.476,
+   0.389,
+   0.184
+  ]
+ },
+ {
   "n": 18,
-  "src": "Bishopsgate London",
-  "file": "File:A10 Bishopsgate, Shoreditch, City of London - geograph.org.uk - 5841830.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:A10_Bishopsgate,_Shoreditch,_City_of_London_-_geograph.org.uk_-_5841830.jpg",
-  "author": "Geographer",
+  "src": "Bank of England building",
+  "file": "File:Bank of England Building, London, UK - Diliff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
+  "author": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 19,
+  "src": "File:INGHouse.jpg",
+  "file": "File:INGHouse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:INGHouse.jpg",
+  "author": "No machine-readable author provided. Migdejong assumed (based on copyright claims).",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 20,
+  "src": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
+  "file": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Flughafen,_Terminal_1,_Abflughalle_B.jpg",
+  "author": "Donald24",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 21,
+  "src": "File:Old Supreme Court Building and Parliament House, Singapore, at night - 20091211.jpg",
+  "file": "File:Old Supreme Court Building and Parliament House, Singapore, at night - 20091211.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Supreme_Court_Building_and_Parliament_House,_Singapore,_at_night_-_20091211.jpg",
+  "author": "William Cho.",
   "license": "CC BY-SA 2.0",
   "face": [
-   0.247,
-   0.75,
-   0.067
+   0.138,
+   0.188,
+   0.19
   ]
  },
  {
   "n": 22,
-  "src": "Barings Bank",
-  "file": "File:-2022-02-17 Barclays Bank on Baring Road, Beaconsfield, Buckinghamshire.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:-2022-02-17_Barclays_Bank_on_Baring_Road,_Beaconsfield,_Buckinghamshire.jpg",
-  "author": "David Howard",
-  "license": "CC BY-SA 2.0",
+  "src": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
+  "file": "File:City of London skyline from London City Hall - Sept 2015 - Crop Aligned.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
+  "author": "User:Colin and Kim Hansen",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 23,
+  "src": "File:Singapore Skyline Raffles Place.jpg",
+  "file": "File:Singapore Skyline Raffles Place.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_Raffles_Place.jpg",
+  "author": "Image by Calvin Teo (User:Advanced)",
+  "license": "CC BY-SA 3.0",
   "face": null
  }
 ]
