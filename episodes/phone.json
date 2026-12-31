@@ -108,12 +108,13 @@
  "shots": [
   {
    "at": "hook",
-   "q": "Alexander Graham Bell telephone 1876",
    "big": "$100,000",
    "kick": "THE TELEPHONE · FOR SALE",
    "sub": "1876",
    "count": true,
-   "hit": true
+   "hit": true,
+   "img": "File:Bell box telephone with thumper 1877.jpg",
+   "fit": "contain"
   },
   {
    "at": "bell",
@@ -126,7 +127,11 @@
    "w": "money",
    "q": "Gardiner Greene Hubbard",
    "big": "NEEDS CASH",
-   "sub": "Backer Gardiner Hubbard"
+   "sub": "Backer Gardiner Hubbard",
+   "focus": [
+    0.5,
+    0.3
+   ]
   },
   {
    "at": "offer",
@@ -143,7 +148,7 @@
   },
   {
    "at": "toy",
-   "q": "Bell telephone 1877 box telephone",
+   "q": "Bell telephone 1876 replica",
    "big": "A TOY?",
    "sub": "The story goes",
    "fit": "contain"
@@ -161,9 +166,9 @@
   },
   {
    "at": "edison",
-   "q": "Thomas Edison portrait",
    "big": "EDISON",
-   "sub": "Working for Western Union"
+   "sub": "Working for Western Union",
+   "img": "File:Edison and phonograph edit1.jpg"
   },
   {
    "at": "edison",
@@ -174,14 +179,14 @@
   },
   {
    "at": "rival",
-   "q": "telephone switchboard 1880s operators",
+   "q": "telephone exchange 1880s",
    "big": "PHONE WAR",
    "sub": "1877–1879"
   },
   {
    "at": "rival",
    "w": "tiny",
-   "q": "Alexander Graham Bell 1876",
+   "q": "Alexander Graham Bell 1876 portrait",
    "big": "DAVID vs GOLIATH"
   },
   {
@@ -238,9 +243,9 @@
   },
   {
    "at": "gov",
-   "q": "United States Department of Justice building",
+   "q": "James Clark McReynolds",
    "big": "LET GO",
-   "sub": "Kingsbury Commitment · 1913"
+   "sub": "Attorney General McReynolds · 1913"
   },
   {
    "at": "end",
