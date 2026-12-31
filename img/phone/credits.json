@@ -99,11 +99,11 @@
  },
  {
   "n": 11,
-  "src": "Alexander Graham Bell 1880s",
-  "file": "File:Mabel and Alexander Graham Bell rowing in Beinn Bhreagh Harbor-1890s.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mabel_and_Alexander_Graham_Bell_rowing_in_Beinn_Bhreagh_Harbor-1890s.jpg",
-  "author": "probably Arthur McCurdy",
-  "license": "Public domain",
+  "src": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
+  "file": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "CC0",
   "face": null
  },
  {
@@ -138,15 +138,6 @@
   ]
  },
  {
-  "n": 15,
-  "src": "magneto telephone",
-  "file": "File:LM Ericsson Magneto Telephone.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:LM_Ericsson_Magneto_Telephone.JPG",
-  "author": "Geez-oz",
-  "license": "CC BY-SA 3.0",
-  "face": null
- },
- {
   "n": 16,
   "src": "195 Broadway",
   "file": "File:195 Broadway (55312936447).jpg",
@@ -167,15 +158,6 @@
    0.481,
    0.047
   ]
- },
- {
-  "n": 18,
-  "src": "United States gold certificate 1907",
-  "file": "File:Michigan Central RR 1907.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Michigan_Central_RR_1907.jpg",
-  "author": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
-  "license": "Public domain",
-  "face": null
  },
  {
   "n": 19,
@@ -205,11 +187,15 @@
  },
  {
   "n": 21,
-  "src": "Alexander Graham Bell",
-  "file": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
-  "author": "Unknown authorUnknown author",
-  "license": "CC0",
-  "face": null
+  "src": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "file": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg213_BROADWAY_AND_DEY_STREET._SHOWING_MERCANTILE_NATIONAL_BANK,_WESTERN_UNION_TELEGRAPH_BUILDING,_AND_THE_MAIL_AND_EXPRESS.jpg",
+  "author": "unknown",
+  "license": "Public domain",
+  "face": [
+   0.052,
+   0.481,
+   0.047
+  ]
  }
 ]
