@@ -1,0 +1,19 @@
+barings hook 0.12 4.07 |  In 1995, one young trader broke Britain's oldest merchant bank.
+barings old 4.39 2.49 |  Bearings had been around since 1762.
+barings louisiana 7.03 2.81 |  It had even helped America pay for the Louisiana purchase.
+barings leeson 10.04 4.33 |  In 92, it sent a young trader named Nick Leeson to Singapore.
+barings star 14.52 5.99 |  his job, trade Japanese stock futures. On paper, he made millions. London loved him.
+barings account 20.71 6.57 |  But in secret, he hid his losing trades in an error account. Number 8, 8, 8, 8, 8. 8, 8, 8, 8, 8, 8, 8, 8.
+barings lucky 27.48 2.42 |  8 is a lucky number in China, not here.
+barings hidden 30.15 4.28 |  By the end of 94, the hidden hole was over 200 million pounds.
+barings bet 34.63 3.23 |  So he bet bigger that Japan's market would stay calm.
+barings kobe 38.07 4.69 |  Then, on January 17, 1995, an earthquake hit Kobe.
+barings plunge 42.96 1.44 |  Japan's market plunged.
+barings double 44.6 2.24 |  Leeson doubled down, he bought even more.
+barings fled 47.09 3.9 |  On February 23, Leeson and his wife fled to Malaysia.
+barings total 51.19 3.57 |  The total loss, 827 million pounds.
+barings dead 55.01 4.44 |  Three days later, bearings collapsed. After 233 years...
+barings sold 59.69 3.66 |  A Dutch bank in G bought what was left for one pound.
+barings jail 63.61 4.27 |  Leeson was arrested in Frankfurt and sentenced in Singapore to six and a half years.
+barings end 68.13 3.4 |  233 years to build, one trader to break it.
+== barings 72.13
