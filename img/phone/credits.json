@@ -1,0 +1,113 @@
+[
+ {
+  "n": 0,
+  "src": "Alexander Graham Bell telephone 1876",
+  "file": "File:First long distance call2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:First_long_distance_call2.jpg",
+  "author": "Misty De Meo",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 1,
+  "src": "Alexander Graham Bell portrait",
+  "file": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 2,
+  "src": "Gardiner Greene Hubbard",
+  "file": "File:Gardiner Greene Hubbard, LCCN2010645713 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gardiner_Greene_Hubbard,_LCCN2010645713_(cropped).jpg",
+  "author": "Otto Renard",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 5,
+  "src": "Bell telephone 1877 box telephone",
+  "file": "File:Bell box telephone with thumper 1877.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bell_box_telephone_with_thumper_1877.jpg",
+  "author": "Bancroft Gherardi, Frederick L. Rhodes",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 7,
+  "src": "telegraph operators Western Union 19th century",
+  "file": "File:Old New York yesterday and today (1922) (14758381606).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_New_York_yesterday_and_today_(1922)_(14758381606).jpg",
+  "author": "Brown, Henry Collins, 1862-1961",
+  "license": "No restrictions",
+  "face": null
+ },
+ {
+  "n": 8,
+  "src": "Thomas Edison 1878",
+  "file": "File:1877 Events Collage V 1.0.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1877_Events_Collage_V_1.0.jpg",
+  "author": "From a variety of images credited above.",
+  "license": "CC0",
+  "face": [
+   0.239,
+   0.038,
+   0.049
+  ]
+ },
+ {
+  "n": 10,
+  "src": "telephone switchboard 1880s operators",
+  "file": "File:Warren Historic District - 20220726 - 06 - Bell Telephone Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warren_Historic_District_-_20220726_-_06_-_Bell_Telephone_Building.jpg",
+  "author": "Andre Carrotflower",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 11,
+  "src": "Alexander Graham Bell 1876",
+  "file": "File:First long distance call2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:First_long_distance_call2.jpg",
+  "author": "Misty De Meo",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 13,
+  "src": "Western Union Telegraph Building Broadway Dey Street",
+  "file": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg213_BROADWAY_AND_DEY_STREET._SHOWING_MERCANTILE_NATIONAL_BANK,_WESTERN_UNION_TELEGRAPH_BUILDING,_AND_THE_MAIL_AND_EXPRESS.jpg",
+  "author": "unknown",
+  "license": "Public domain",
+  "face": [
+   0.052,
+   0.481,
+   0.047
+  ]
+ },
+ {
+  "n": 19,
+  "src": "Theodore Newton Vail",
+  "file": "File:Theodore Newton Vail circa 1918 cropped (cropped).png",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodore_Newton_Vail_circa_1918_cropped_(cropped).png",
+  "author": "Bain",
+  "license": "Public domain",
+  "face": [
+   0.331,
+   0.369,
+   0.335
+  ]
+ },
+ {
+  "n": 20,
+  "src": "United States Department of Justice building",
+  "file": "File:Robert F. Kennedy Department of Justice Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+  "author": "APK",
+  "license": "CC BY 4.0",
+  "face": null
+ }
+]
