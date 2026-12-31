@@ -1,0 +1,18 @@
+wren hook 0.12 4.64 |  In 1666, London burned down and got offered a perfect new map.
+wren fire 5.06 2.74 |  The great fire destroyed over 13,000 houses.
+wren wren 7.94 3.42 |  Days later, Christopher Ren showed the King a brand new London.
+wren plan 11.52 3.33 |  straight avenues, grand piauses, a riverside quay,
+wren king 14.99 1.55 |  The King reportedly loved it.
+wren money 16.8 2.25 |  But nobody could pay off every landowner.
+wren maze 19.2 2.63 |  so London rebuilt on its crooked old streets.
+wren reroll 22.18 1.13 |  So let's re-roll.
+wren buy 23.81 3.16 |  This time, the king finds the cash and buys every plot.
+wren wide 27.11 3.53 |  By 1680, London has the widest avenues in Europe.
+wren paris 30.79 2.25 |  Paris gets jealous and copies London.
+wren test 33.24 3.47 |  By 1865, the cab driver's test takes 10 minutes.
+wren guv 36.86 2.37 |  Straight on, goof, it's always straight on.
+wren cars 39.53 2.68 |  Motor cars arrive, the roads are already wide enough.
+wren atlas 42.36 2.35 |  London Street Atlas is one page long.
+wren end 45.01 4.2 |  Back in our timeline, Cabbies still spend about three years memorizing the maze.
+wren churches 49.41 4.06 |  And Ren, he had to settle for over 50 churches and St. Paul's.
+== wren 54.17
