@@ -1,0 +1,127 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    43,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "The Polish army once enlisted a bear. Rank: private.",
+   0.3
+  ],
+  [
+   "cub",
+   "In {nineteen forty-two|1942}, Polish soldiers in Iran bought an orphaned bear cub.",
+   0.15
+  ],
+  [
+   "name",
+   "They named him {Voytek|Wojtek}.",
+   0.2
+  ],
+  [
+   "grew",
+   "Reportedly, he drank beer, and wrestled the troops.",
+   0.25
+  ],
+  [
+   "wins",
+   "He's winning again! Somebody else wrestle him!",
+   0.35,
+   "sgt"
+  ],
+  [
+   "sail",
+   "Then the unit had to sail to Italy. But British rules said: no animals.",
+   0.2
+  ],
+  [
+   "rules",
+   "No pets aboard. Rules are rules.",
+   0.35,
+   "brit"
+  ],
+  [
+   "enlist",
+   "So the soldiers enlisted him.",
+   0.15
+  ],
+  [
+   "paper",
+   "A rank. A serial number. His own paybook.",
+   0.25
+  ],
+  [
+   "board",
+   "Not a pet. A private. He walked right onto the ship.",
+   0.3
+  ],
+  [
+   "cassino",
+   "At Monte Cassino, the story goes, he carried crates of artillery shells.",
+   0.25
+  ],
+  [
+   "badge",
+   "His company's badge became a bear, carrying a shell.",
+   0.2
+  ],
+  [
+   "promo",
+   "He was promoted, to corporal.",
+   0.3
+  ],
+  [
+   "zoo",
+   "After the war, he retired to Edinburgh Zoo.",
+   0.15
+  ],
+  [
+   "visit",
+   "Old comrades reportedly visited, and threw him cigarettes. He ate them.",
+   0.3
+  ],
+  [
+   "end",
+   "So the rule held. No pets sailed to Italy. Just one very hairy private.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "sgt": {
+   "ref": "panic",
+   "tempo": 1.05
+  },
+  "brit": {
+   "ref": "officer",
+   "tempo": 1.05
+  }
+ }
+}
