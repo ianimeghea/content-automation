@@ -135,29 +135,30 @@
   },
   {
    "at": "offer",
-   "q": "Western Union Building New York",
    "big": "WESTERN UNION",
-   "sub": "King of the telegraph"
+   "sub": "King of the telegraph",
+   "img": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg"
   },
   {
    "at": "orton",
-   "q": "William Orton",
+   "q": "telegraph sounder",
    "big": "NO",
    "sub": "William Orton · President",
    "hit": true
   },
   {
    "at": "toy",
-   "q": "Bell telephone 1876 replica",
+   "q": "early telephone museum",
    "big": "A TOY?",
    "sub": "The story goes",
    "fit": "contain"
   },
   {
    "at": "lease",
-   "q": "Bell telephone",
    "big": "FOR LEASE",
-   "sub": "Bell Telephone Company · 1877"
+   "sub": "Bell Telephone Company · 1877",
+   "img": "File:Ordinary Bell telephone (1880).jpg",
+   "fit": "contain"
   },
   {
    "at": "mind",
@@ -173,20 +174,20 @@
   {
    "at": "edison",
    "w": "Gray",
-   "q": "Elisha Gray",
+   "q": "Elisha Gray portrait",
    "big": "+ GRAY",
    "sub": "Elisha Gray"
   },
   {
    "at": "rival",
-   "q": "telephone exchange 1880s",
+   "q": "Edison carbon telephone transmitter",
    "big": "PHONE WAR",
    "sub": "1877–1879"
   },
   {
    "at": "rival",
    "w": "tiny",
-   "q": "Alexander Graham Bell 1876 portrait",
+   "q": "Alexander Graham Bell 1880s",
    "big": "DAVID vs GOLIATH"
   },
   {
@@ -198,7 +199,7 @@
   },
   {
    "at": "settle",
-   "q": "Western Union Telegraph Building Broadway Dey Street",
+   "q": "telegraph key",
    "big": "THEY FOLD",
    "sub": "November 1879"
   },
@@ -211,7 +212,7 @@
   },
   {
    "at": "cut",
-   "q": "Bell wooden telephone",
+   "q": "magneto telephone",
    "big": "20%",
    "sub": "For 17 years",
    "count": true
@@ -223,14 +224,14 @@
   },
   {
    "at": "buy",
-   "q": "Western Union telegraph office",
    "big": "BOUGHT",
    "sub": "AT&T takes control · 1909",
-   "hit": true
+   "hit": true,
+   "img": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg"
   },
   {
    "at": "price",
-   "q": "stock certificate",
+   "q": "United States gold certificate 1907",
    "big": "$30 M",
    "kick": "ABOUT",
    "count": true
