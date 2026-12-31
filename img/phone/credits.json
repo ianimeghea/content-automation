@@ -28,42 +28,42 @@
  },
  {
   "n": 3,
-  "src": "Western Union Building New York",
-  "file": "File:Postal Telegraph and Home Life Insurance Buildings.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Postal_Telegraph_and_Home_Life_Insurance_Buildings.jpg",
-  "author": "Beyond My Ken",
-  "license": "CC BY-SA 4.0",
+  "src": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "file": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg213_BROADWAY_AND_DEY_STREET._SHOWING_MERCANTILE_NATIONAL_BANK,_WESTERN_UNION_TELEGRAPH_BUILDING,_AND_THE_MAIL_AND_EXPRESS.jpg",
+  "author": "unknown",
+  "license": "Public domain",
   "face": [
-   0.42,
-   0.651,
-   0.083
+   0.052,
+   0.481,
+   0.047
   ]
  },
  {
   "n": 4,
-  "src": "William Orton",
-  "file": "File:1914 H.T. Gussow, W.A. Orton, O. Appple (25410012485).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1914_H.T._Gussow,_W.A._Orton,_O._Appple_(25410012485).jpg",
-  "author": "University of Minnesota Department of Plant Pathology from St. Paul, MN, USA",
-  "license": "CC BY 2.0",
+  "src": "telegraph sounder",
+  "file": "File:Telegraph Sounder.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Telegraph_Sounder.JPG",
+  "author": "Smoketronics",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
   "n": 5,
-  "src": "Bell telephone 1876 replica",
-  "file": "File:Bell telephone magazine (1936) (14733269916).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bell_telephone_magazine_(1936)_(14733269916).jpg",
-  "author": "Internet Archive Book Images",
-  "license": "No restrictions",
+  "src": "early telephone museum",
+  "file": "File:Early telephones in the Telephone Museum of New Mexico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Early_telephones_in_the_Telephone_Museum_of_New_Mexico.jpg",
+  "author": "Kenneth C. Zirkel",
+  "license": "CC BY 4.0",
   "face": null
  },
  {
   "n": 6,
-  "src": "Bell telephone",
-  "file": "File:Bell Labs Holmdel.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bell_Labs_Holmdel.jpg",
-  "author": "derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval2.png: *derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Ov",
-  "license": "CC BY-SA 2.0",
+  "src": "File:Ordinary Bell telephone (1880).jpg",
+  "file": "File:Ordinary Bell telephone (1880).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ordinary_Bell_telephone_(1880).jpg",
+  "author": "Benoît Bonnafoux",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -89,25 +89,21 @@
   ]
  },
  {
-  "n": 9,
-  "src": "Elisha Gray",
-  "file": "File:Grave of Elisha Gray (1835–1901) at Rosehill Cemetery, Chicago.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Elisha_Gray_(1835%E2%80%931901)_at_Rosehill_Cemetery,_Chicago.jpg",
-  "author": "Nick Number",
-  "license": "CC BY 4.0",
-  "face": [
-   0.675,
-   0.261,
-   0.086
-  ]
+  "n": 10,
+  "src": "Edison carbon telephone transmitter",
+  "file": "File:Carbon-resistance telephone transmitter, 1878.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carbon-resistance_telephone_transmitter,_1878.jpg",
+  "author": "Daderot",
+  "license": "Public domain",
+  "face": null
  },
  {
-  "n": 10,
-  "src": "telephone exchange 1880s",
-  "file": "File:Warren Historic District - 20220726 - 06 - Bell Telephone Building.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Warren_Historic_District_-_20220726_-_06_-_Bell_Telephone_Building.jpg",
-  "author": "Andre Carrotflower",
-  "license": "CC BY-SA 4.0",
+  "n": 11,
+  "src": "Alexander Graham Bell 1880s",
+  "file": "File:Mabel and Alexander Graham Bell rowing in Beinn Bhreagh Harbor-1890s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mabel_and_Alexander_Graham_Bell_rowing_in_Beinn_Bhreagh_Harbor-1890s.jpg",
+  "author": "probably Arthur McCurdy",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -121,16 +117,12 @@
  },
  {
   "n": 13,
-  "src": "Western Union Telegraph Building Broadway Dey Street",
-  "file": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg213_BROADWAY_AND_DEY_STREET._SHOWING_MERCANTILE_NATIONAL_BANK,_WESTERN_UNION_TELEGRAPH_BUILDING,_AND_THE_MAIL_AND_EXPRESS.jpg",
-  "author": "unknown",
-  "license": "Public domain",
-  "face": [
-   0.052,
-   0.481,
-   0.047
-  ]
+  "src": "telegraph key",
+  "file": "File:Swiss Army Telegraph Key.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swiss_Army_Telegraph_Key.jpeg",
+  "author": "Simon A. Eugster",
+  "license": "CC BY-SA 3.0",
+  "face": null
  },
  {
   "n": 14,
@@ -147,11 +139,11 @@
  },
  {
   "n": 15,
-  "src": "Bell wooden telephone",
-  "file": "File:Ordinary Bell telephone (1880).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ordinary_Bell_telephone_(1880).jpg",
-  "author": "Benoît Bonnafoux",
-  "license": "Public domain",
+  "src": "magneto telephone",
+  "file": "File:LM Ericsson Magneto Telephone.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:LM_Ericsson_Magneto_Telephone.JPG",
+  "author": "Geez-oz",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
@@ -165,19 +157,23 @@
  },
  {
   "n": 17,
-  "src": "Western Union telegraph office",
-  "file": "File:Stovall's Railroad station.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Stovall%27s_Railroad_station.jpg",
-  "author": "W. Pressley Davis",
-  "license": "CC0",
-  "face": null
+  "src": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "file": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg213_BROADWAY_AND_DEY_STREET._SHOWING_MERCANTILE_NATIONAL_BANK,_WESTERN_UNION_TELEGRAPH_BUILDING,_AND_THE_MAIL_AND_EXPRESS.jpg",
+  "author": "unknown",
+  "license": "Public domain",
+  "face": [
+   0.052,
+   0.481,
+   0.047
+  ]
  },
  {
   "n": 18,
-  "src": "stock certificate",
-  "file": "File:Kennet and Avon Canal Navigation 1808.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kennet_and_Avon_Canal_Navigation_1808.jpg",
-  "author": "Edhac-Edham",
+  "src": "United States gold certificate 1907",
+  "file": "File:Michigan Central RR 1907.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michigan_Central_RR_1907.jpg",
+  "author": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
   "license": "Public domain",
   "face": null
  },
