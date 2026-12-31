@@ -1,5 +1,1 @@
-9 File:Accounts Book, Holmes McDougall (4203789636).jpg | CC BY 2.0 | Edinburgh City of Print | face [0.621, 0.43, 0.052]
-11 File:Money (4141239030).jpg | CC BY-SA 2.0 | Lee Haywood from Wollaton, Nottingham, England | face [0.484, 0.571, 0.079]
-15 File:Commodities futures trading (2535018248).jpg | CC BY-SA 2.0 | Lars Plougmann from United States | face [0.714, 0.847, 0.263]
-17 File:Stack of coins 0214(cropped).jpg | CC0 | Dori | face [0.343, 0.715, 0.197]
-20 File:FRA terminal 1 departures.JPG | CC0 | Ypsilon from Finland | face None
+17 File:Money (4141239030).jpg | CC BY-SA 2.0 | Lee Haywood from Wollaton, Nottingham, England | face [0.484, 0.571, 0.079]
