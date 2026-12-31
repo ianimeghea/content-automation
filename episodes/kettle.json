@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    40,
+    43,
+    47
+   ],
+   [
+    41,
+    45,
+    48
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {seventeen eighty-four|1784}, a cannonball hit a soup kettle, and an emperor declared war.",
+   0.3
+  ],
+  [
+   "emp",
+   "Emperor Joseph the Second ruled the port city of Antwerp.",
+   0.15
+  ],
+  [
+   "river",
+   "But for about two hundred years, the Dutch had kept its river closed.",
+   0.15
+  ],
+  [
+   "none",
+   "No ships in. No ships out. No money.",
+   0.3
+  ],
+  [
+   "dare",
+   "Enough! Sail out. They wouldn't dare shoot!",
+   0.35,
+   "joe"
+  ],
+  [
+   "sent",
+   "So he sent a merchant ship down the river, flying his imperial flag.",
+   0.2
+  ],
+  [
+   "dutch",
+   "The Dutch sent one warship.",
+   0.2
+  ],
+  [
+   "one",
+   "One shot should do it.",
+   0.3,
+   "capt"
+  ],
+  [
+   "shot",
+   "It fired exactly one shot.",
+   0.15
+  ],
+  [
+   "kettle",
+   "And, the story goes, that shot hit the soup kettle.",
+   0.3
+  ],
+  [
+   "soup",
+   "Not the soup! We surrender!",
+   0.4,
+   "cook"
+  ],
+  [
+   "war",
+   "The emperor was furious, and declared war anyway.",
+   0.2
+  ],
+  [
+   "talks",
+   "A year later, the two sides signed a peace treaty.",
+   0.15
+  ],
+  [
+   "closed",
+   "The river stayed closed.",
+   0.2
+  ],
+  [
+   "paid",
+   "But the Dutch, who had won, agreed to pay the emperor millions of guilders.",
+   0.3
+  ],
+  [
+   "end",
+   "Millions of guilders, and nobody ever got their soup.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "joe": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "capt": {
+   "ref": "officer",
+   "tempo": 1.05
+  },
+  "cook": {
+   "ref": "panic",
+   "tempo": 1.05
+  }
+ }
+}
