@@ -174,9 +174,9 @@
   {
    "at": "edison",
    "w": "Gray",
-   "q": "Elisha Gray portrait",
    "big": "+ GRAY",
-   "sub": "Elisha Gray"
+   "sub": "Elisha Gray",
+   "same": true
   },
   {
    "at": "rival",
@@ -187,8 +187,8 @@
   {
    "at": "rival",
    "w": "tiny",
-   "q": "Alexander Graham Bell 1880s",
-   "big": "DAVID vs GOLIATH"
+   "big": "DAVID vs GOLIATH",
+   "img": "File:Alexander Graham Bell 1895 NPG 77 363.jpg"
   },
   {
    "at": "sue",
@@ -212,10 +212,10 @@
   },
   {
    "at": "cut",
-   "q": "magneto telephone",
    "big": "20%",
    "sub": "For 17 years",
-   "count": true
+   "count": true,
+   "same": true
   },
   {
    "at": "att",
@@ -231,10 +231,10 @@
   },
   {
    "at": "price",
-   "q": "United States gold certificate 1907",
    "big": "$30 M",
    "kick": "ABOUT",
-   "count": true
+   "count": true,
+   "same": true
   },
   {
    "at": "vail",
@@ -250,8 +250,8 @@
   },
   {
    "at": "end",
-   "q": "Alexander Graham Bell",
-   "big": "WOULDN'T BUY"
+   "big": "WOULDN'T BUY",
+   "img": "File:(King1893NYC) pg213 BROADWAY AND DEY STREET. SHOWING MERCANTILE NATIONAL BANK, WESTERN UNION TELEGRAPH BUILDING, AND THE MAIL AND EXPRESS.jpg"
   },
   {
    "at": "end",
