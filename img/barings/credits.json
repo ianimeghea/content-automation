@@ -88,6 +88,19 @@
   ]
  },
  {
+  "n": 9,
+  "src": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
+  "file": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Accounts_Book,_Holmes_McDougall_(4203789636).jpg",
+  "author": "Edinburgh City of Print",
+  "license": "CC BY 2.0",
+  "face": [
+   0.621,
+   0.43,
+   0.052
+  ]
+ },
+ {
   "n": 10,
   "src": "File:Lanterns in Chinatown, Singapore - 20140214.jpg",
   "file": "File:Lanterns in Chinatown, Singapore - 20140214.jpg",
@@ -98,15 +111,15 @@
  },
  {
   "n": 11,
-  "src": "File:Zwanzig Pounds (Bank of England).jpg",
-  "file": "File:Zwanzig Pounds (Bank of England).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Zwanzig_Pounds_(Bank_of_England).jpg",
-  "author": "Qautrik",
-  "license": "CC BY-SA 4.0",
+  "src": "File:Money (4141239030).jpg",
+  "file": "File:Money (4141239030).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Money_(4141239030).jpg",
+  "author": "Lee Haywood from Wollaton, Nottingham, England",
+  "license": "CC BY-SA 2.0",
   "face": [
-   0.476,
-   0.389,
-   0.184
+   0.484,
+   0.571,
+   0.079
   ]
  },
  {
@@ -138,12 +151,16 @@
  },
  {
   "n": 15,
-  "src": "File:Market centre in Tokyo stock exchange.jpg",
-  "file": "File:Market centre in Tokyo stock exchange.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg",
-  "author": "ehnmark",
-  "license": "CC BY 2.0",
-  "face": null
+  "src": "File:Commodities futures trading (2535018248).jpg",
+  "file": "File:Commodities futures trading (2535018248).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Commodities_futures_trading_(2535018248).jpg",
+  "author": "Lars Plougmann from United States",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.714,
+   0.847,
+   0.263
+  ]
  },
  {
   "n": 16,
@@ -160,15 +177,15 @@
  },
  {
   "n": 17,
-  "src": "File:Zwanzig Pounds (Bank of England).jpg",
-  "file": "File:Zwanzig Pounds (Bank of England).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Zwanzig_Pounds_(Bank_of_England).jpg",
-  "author": "Qautrik",
-  "license": "CC BY-SA 4.0",
+  "src": "File:Stack of coins 0214(cropped).jpg",
+  "file": "File:Stack of coins 0214(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stack_of_coins_0214(cropped).jpg",
+  "author": "Dori",
+  "license": "CC0",
   "face": [
-   0.476,
-   0.389,
-   0.184
+   0.343,
+   0.715,
+   0.197
   ]
  },
  {
@@ -191,10 +208,10 @@
  },
  {
   "n": 20,
-  "src": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
-  "file": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Flughafen,_Terminal_1,_Abflughalle_B.jpg",
-  "author": "Donald24",
+  "src": "File:FRA terminal 1 departures.JPG",
+  "file": "File:FRA terminal 1 departures.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:FRA_terminal_1_departures.JPG",
+  "author": "Ypsilon from Finland",
   "license": "CC0",
   "face": null
  },
