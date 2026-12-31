@@ -174,8 +174,8 @@
   {
    "at": "edison",
    "w": "Gray",
-   "big": "+ GRAY",
-   "sub": "Elisha Gray",
+   "big": "EDISON + GRAY",
+   "sub": "Elisha Gray's designs too",
    "same": true
   },
   {
@@ -192,10 +192,10 @@
   },
   {
    "at": "sue",
-   "q": "telephone patent Bell",
    "big": "SUED",
    "sub": "Bell vs Western Union · 1878",
-   "hit": true
+   "hit": true,
+   "same": true
   },
   {
    "at": "settle",
