@@ -120,8 +120,7 @@
    "img": "File:St Botolph-without-Bishopsgate, London.JPG",
    "big": "1762",
    "kick": "SINCE",
-   "sub": "Bishopsgate, London",
-   "count": true
+   "sub": "Bishopsgate, London"
   },
   {
    "at": "louisiana",
@@ -167,7 +166,11 @@
    "w": "Five",
    "big": "88888",
    "hit": true,
-   "same": true
+   "img": "File:Accounts Book, Holmes McDougall (4203789636).jpg",
+   "focus": [
+    0.95,
+    0.5
+   ]
   },
   {
    "at": "lucky",
@@ -176,7 +179,7 @@
   },
   {
    "at": "hidden",
-   "img": "File:Zwanzig Pounds (Bank of England).jpg",
+   "img": "File:Money (4141239030).jpg",
    "big": "£200 M+",
    "kick": "HIDDEN LOSSES",
    "sub": "End of 1994",
@@ -203,8 +206,12 @@
   },
   {
    "at": "double",
-   "img": "File:Market centre in Tokyo stock exchange.jpg",
-   "big": "DOUBLE DOWN"
+   "img": "File:Commodities futures trading (2535018248).jpg",
+   "big": "DOUBLE DOWN",
+   "focus": [
+    0.25,
+    0.4
+   ]
   },
   {
    "at": "fled",
@@ -214,15 +221,11 @@
   },
   {
    "at": "total",
-   "img": "File:Zwanzig Pounds (Bank of England).jpg",
+   "img": "File:Stack of coins 0214(cropped).jpg",
    "big": "£827 M",
    "kick": "TOTAL LOSS",
    "count": true,
-   "hit": true,
-   "focus": [
-    0.3,
-    0.5
-   ]
+   "hit": true
   },
   {
    "at": "dead",
@@ -240,7 +243,7 @@
   },
   {
    "at": "jail",
-   "img": "File:Frankfurt Flughafen, Terminal 1, Abflughalle B.jpg",
+   "img": "File:FRA terminal 1 departures.JPG",
    "big": "ARRESTED",
    "sub": "Frankfurt · 2 March 1995"
   },
