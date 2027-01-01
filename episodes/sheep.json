@@ -1,0 +1,122 @@
+{
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    43,
+    47
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    38,
+    42,
+    45
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {seventeen eighty-three|1783}, the first passengers to fly were a sheep, a duck, and a rooster.",
+   0.25
+  ],
+  [
+   "bros",
+   "Two French brothers found that a bag of hot smoke floats.",
+   0.2
+  ],
+  [
+   "smoke",
+   "They thought smoke was the magic, so they burned straw, wool, and reportedly, old shoes.",
+   0.2
+  ],
+  [
+   "queen",
+   "The stink reportedly drove the queen back.",
+   0.3
+  ],
+  [
+   "rival",
+   "Then a rival's balloon landed near a village. Farmers attacked it with pitchforks.",
+   0.2
+  ],
+  [
+   "monster",
+   "It's a monster! Stab it again!",
+   0.35,
+   "farmer"
+  ],
+  [
+   "breathe",
+   "Could anyone even breathe up there?",
+   0.2
+  ],
+  [
+   "king",
+   "The king reportedly suggested prisoners. They sent farm animals instead.",
+   0.2
+  ],
+  [
+   "launch",
+   "At Versailles, a huge crowd watched them rise.",
+   0.2
+  ],
+  [
+   "flight",
+   "Eight minutes. About two miles. Then down, into a forest.",
+   0.25
+  ],
+  [
+   "hurt",
+   "The rooster was hurt. Was the sky deadly?",
+   0.25
+  ],
+  [
+   "kick",
+   "No. Witnesses said the sheep had kicked it.",
+   0.3
+  ],
+  [
+   "rooster",
+   "It was the sheep! It was always the sheep!",
+   0.35,
+   "rooster"
+  ],
+  [
+   "later",
+   "Later, humans flew. The animals reportedly retired to the royal zoo.",
+   0.25
+  ],
+  [
+   "end",
+   "The first flight in history. And the first complaint? The seatmate.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "farmer": {
+   "ref": "rage",
+   "tempo": 1.05
+  },
+  "rooster": {
+   "ref": "panic",
+   "tempo": 1.05
+  }
+ }
+}
