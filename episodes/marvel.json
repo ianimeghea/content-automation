@@ -1,0 +1,243 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "bust",
+   "own"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "Marvel once put its own superheroes up as collateral for a loan.",
+   0.2
+  ],
+  [
+   "boom",
+   "In the early nineties, comics were booming, and Marvel was on top of the world.",
+   0.15
+  ],
+  [
+   "bust",
+   "Then the bubble burst. Collectors stopped buying, and sales crashed.",
+   0.15
+  ],
+  [
+   "broke",
+   "In December {ninety-six|1996}, Marvel filed for bankruptcy.",
+   0.25
+  ],
+  [
+   "court",
+   "Billionaires Ron Perelman and Carl Icahn fought over the wreck in court.",
+   0.15
+  ],
+  [
+   "toys",
+   "In the end, a toy company called Toy Biz took control.",
+   0.2
+  ],
+  [
+   "fox",
+   "To raise cash, Marvel had already sold movie rights. The X-Men went to Fox.",
+   0.15
+  ],
+  [
+   "sony",
+   "And in {ninety-eight|1998}, Sony was reportedly offered almost every Marvel hero for twenty-five million dollars.",
+   0.15
+  ],
+  [
+   "spidey",
+   "Sony passed. It only wanted Spider-Man.",
+   0.2
+  ],
+  [
+   "cut",
+   "The movies became giant hits. But Marvel only got a small cut.",
+   0.3
+  ],
+  [
+   "own",
+   "So Marvel made a crazy decision. It would make its own movies.",
+   0.15
+  ],
+  [
+   "loan",
+   "In {two thousand five|2005}, Merrill Lynch lent it five hundred twenty-five million dollars.",
+   0.15
+  ],
+  [
+   "heroes",
+   "The collateral: movie rights to ten of its characters, including Captain America and the Avengers.",
+   0.15
+  ],
+  [
+   "risk",
+   "If the films flopped, Marvel could lose its own heroes.",
+   0.3
+  ],
+  [
+   "iron",
+   "Its first film starred a hero other studios had given up on. Iron Man.",
+   0.15
+  ],
+  [
+   "gross",
+   "In {two thousand eight|2008}, it made over five hundred eighty million dollars worldwide.",
+   0.2
+  ],
+  [
+   "disney",
+   "A year later, Disney bought Marvel for four billion dollars.",
+   0.3
+  ],
+  [
+   "end",
+   "Bankrupt, it bet its own heroes. And came back worth four billion dollars.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "San Diego Comic-Con Hall H crowd",
+   "big": "COLLATERAL",
+   "kick": "MARVEL",
+   "hit": true
+  },
+  {
+   "at": "boom",
+   "q": "comic book store interior",
+   "big": "BOOM",
+   "sub": "Early 1990s"
+  },
+  {
+   "at": "bust",
+   "q": "New York Stock Exchange trading floor",
+   "big": "SALES CRASH"
+  },
+  {
+   "at": "broke",
+   "q": "J. Caleb Boggs Federal Building Wilmington",
+   "big": "BANKRUPT",
+   "sub": "Marvel · December 1996",
+   "hit": true
+  },
+  {
+   "at": "court",
+   "q": "Ronald Perelman",
+   "big": "PERELMAN"
+  },
+  {
+   "at": "court",
+   "w": "Icahn",
+   "q": "Carl Icahn",
+   "big": "VS. ICAHN",
+   "sub": "Fight for control"
+  },
+  {
+   "at": "toys",
+   "q": "Toy Biz action figures",
+   "big": "TOY BIZ",
+   "sub": "Takes control · 1998",
+   "fit": "contain"
+  },
+  {
+   "at": "fox",
+   "q": "20th Century Fox studio lot Century City",
+   "big": "X-MEN: SOLD",
+   "sub": "to 20th Century Fox"
+  },
+  {
+   "at": "sony",
+   "q": "Sony Pictures Studios Culver City",
+   "big": "$25 M",
+   "kick": "ALMOST EVERY HERO",
+   "sub": "Reportedly · 1998",
+   "count": true
+  },
+  {
+   "at": "spidey",
+   "big": "NO THANKS",
+   "same": true
+  },
+  {
+   "at": "spidey",
+   "w": "Spider-Man",
+   "q": "Spider-Man cosplay",
+   "big": "JUST SPIDER-MAN"
+  },
+  {
+   "at": "cut",
+   "q": "movie theater audience",
+   "big": "SMALL CUT"
+  },
+  {
+   "at": "own",
+   "q": "Kevin Feige",
+   "big": "OWN MOVIES",
+   "sub": "Kevin Feige · Marvel Studios"
+  },
+  {
+   "at": "loan",
+   "q": "Merrill Lynch headquarters building",
+   "big": "$525 M",
+   "sub": "Merrill Lynch · 2005",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "heroes",
+   "q": "Captain America cosplay",
+   "big": "COLLATERAL",
+   "sub": "Film rights to 10 characters"
+  },
+  {
+   "at": "heroes",
+   "w": "Avengers",
+   "q": "Avengers cosplay group",
+   "big": "THE AVENGERS"
+  },
+  {
+   "at": "risk",
+   "q": "Wall Street sign New York",
+   "big": "ALL IN"
+  },
+  {
+   "at": "iron",
+   "q": "Robert Downey Jr.",
+   "big": "IRON MAN",
+   "sub": "Robert Downey Jr. · 2008"
+  },
+  {
+   "at": "gross",
+   "q": "Iron Man premiere 2008",
+   "big": "$580 M+",
+   "kick": "WORLDWIDE",
+   "count": true
+  },
+  {
+   "at": "disney",
+   "q": "Team Disney building Burbank",
+   "big": "$4 BILLION",
+   "sub": "Disney buys Marvel · 2009",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "end",
+   "q": "Marvel Studios Hall H panel",
+   "big": "BANKRUPT"
+  },
+  {
+   "at": "end",
+   "w": "four",
+   "big": "$4 BILLION",
+   "same": true,
+   "hit": true
+  }
+ ]
+}
