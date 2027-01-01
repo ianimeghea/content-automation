@@ -14,15 +14,15 @@
  },
  {
   "n": 1,
-  "src": "San Diego Comic-Con",
-  "file": "File:George Lucas at the 2025 San Diego Comic Con.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:George_Lucas_at_the_2025_San_Diego_Comic_Con.jpg",
-  "author": "Gage Skidmore",
-  "license": "CC BY-SA 4.0",
+  "src": "File:San Diego Comic Con 2011 - waiting for exhibition hall to open.jpg",
+  "file": "File:San Diego Comic Con 2011 - waiting for exhibition hall to open.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic_Con_2011_-_waiting_for_exhibition_hall_to_open.jpg",
+  "author": "PopCultureGeek.com",
+  "license": "CC BY 2.0",
   "face": [
-   0.518,
-   0.347,
-   0.384
+   0.406,
+   0.776,
+   0.061
   ]
  },
  {
@@ -75,7 +75,7 @@
   "face": null
  },
  {
-  "n": 8,
+  "n": 7,
   "src": "Spider-Man cosplay",
   "file": "File:SDCC 2017 - Spider-Man Cosplay (35308459724).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:SDCC_2017_-_Spider-Man_Cosplay_(35308459724).jpg",
@@ -88,20 +88,20 @@
   ]
  },
  {
-  "n": 9,
-  "src": "movie theater audience",
-  "file": "File:The Regent Showcase theater, an art deco former movie house on La Brea Avenue in the Hollywood section of Los Angeles, California LCCN2013631061.tif",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Regent_Showcase_theater,_an_art_deco_former_movie_house_on_La_Brea_Avenue_in_the_Hollywood_section_of_Los_Angeles,_California_LCCN2013631061.tif",
-  "author": "Carol M. Highsmith",
-  "license": "Public domain",
+  "n": 8,
+  "src": "File:Downtown Independent interior.jpg",
+  "file": "File:Downtown Independent interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Downtown_Independent_interior.jpg",
+  "author": "LA 3D Club",
+  "license": "CC BY 2.0",
   "face": [
-   0.349,
-   0.322,
-   0.184
+   0.932,
+   0.754,
+   0.068
   ]
  },
  {
-  "n": 10,
+  "n": 9,
   "src": "Kevin Feige",
   "file": "File:Kevin Feige by Gage Skidmore.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Feige_by_Gage_Skidmore.jpg",
@@ -114,7 +114,7 @@
   ]
  },
  {
-  "n": 11,
+  "n": 10,
   "src": "250 Vesey Street",
   "file": "File:250 Vesey Street 2017.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:250_Vesey_Street_2017.jpg",
@@ -123,7 +123,7 @@
   "face": null
  },
  {
-  "n": 12,
+  "n": 11,
   "src": "File:San Diego Comic-Con 2012 - Avengers Group Photo (7585095198).jpg",
   "file": "File:San Diego Comic-Con 2012 - Avengers Group Photo (7585095198).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic-Con_2012_-_Avengers_Group_Photo_(7585095198).jpg",
@@ -136,7 +136,7 @@
   ]
  },
  {
-  "n": 14,
+  "n": 13,
   "src": "Wall Street sign New York",
   "file": "File:Wall-Street-Sign-New-York.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Wall-Street-Sign-New-York.jpg",
@@ -145,7 +145,7 @@
   "face": null
  },
  {
-  "n": 15,
+  "n": 14,
   "src": "File:Robert Downey jr cropped 2008.jpg",
   "file": "File:Robert Downey jr cropped 2008.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Robert_Downey_jr_cropped_2008.jpg",
@@ -158,7 +158,7 @@
   ]
  },
  {
-  "n": 16,
+  "n": 15,
   "src": "TCL Chinese Theatre",
   "file": "File:Grauman's Chinese Theatre, by Carol Highsmith fixed & straightened.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
@@ -171,21 +171,25 @@
   ]
  },
  {
-  "n": 17,
+  "n": 16,
   "src": "Team Disney building Burbank",
-  "file": "File:Disney studios burbank team disney building buena vista.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Disney_studios_burbank_team_disney_building_buena_vista.jpg",
-  "author": "Junkyardsparkle",
-  "license": "CC0",
+  "file": "File:Teamdisneyburbankbuilding.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teamdisneyburbankbuilding.jpg",
+  "author": "Coolcaesar",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
-  "n": 18,
-  "src": "Marvel Studios Hall H panel",
-  "file": "File:SDCC2017 - Marvel Panel (36015029511).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:SDCC2017_-_Marvel_Panel_(36015029511).jpg",
-  "author": "William Tung from USA",
-  "license": "CC BY-SA 2.0",
-  "face": null
+  "n": 17,
+  "src": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg",
+  "file": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Captain_America_at_GalaxyCon_Richmond_2020_(49666535606).jpg",
+  "author": "Super Festivals from Ft. Lauderdale, USA",
+  "license": "CC BY 2.0",
+  "face": [
+   0.471,
+   0.244,
+   0.102
+  ]
  }
 ]
