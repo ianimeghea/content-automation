@@ -1,0 +1,128 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    40,
+    43,
+    47
+   ],
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    38,
+    42,
+    45
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {eighteen sixty-eight|1868}, a scientist put a sea monster's head on its tail.",
+   0.25
+  ],
+  [
+   "who",
+   "That was Edward Cope. His friend, Othniel Marsh, hunted fossils too.",
+   0.2
+  ],
+  [
+   "names",
+   "They even named species after each other.",
+   0.3
+  ],
+  [
+   "bribe",
+   "Then Marsh secretly paid Cope's diggers to send the bones to him.",
+   0.25
+  ],
+  [
+   "spot",
+   "And when experts spotted Cope's backwards monster, Marsh loved it.",
+   0.2
+  ],
+  [
+   "gloat",
+   "Wrong end, old boy!",
+   0.35,
+   "marsh"
+  ],
+  [
+   "buy",
+   "Cope reportedly tried to buy back every copy.",
+   0.2
+  ],
+  [
+   "war",
+   "Too late. It was war.",
+   0.3
+  ],
+  [
+   "west",
+   "Rival crews, spies, and, reportedly, smashed fossils.",
+   0.2
+  ],
+  [
+   "broke",
+   "They found over a hundred new species, and both went broke.",
+   0.3
+  ],
+  [
+   "skull",
+   "Cope even left his skull to science, to prove his brain was bigger than Marsh's.",
+   0.2
+  ],
+  [
+   "dare",
+   "Go on. Measure it.",
+   0.3,
+   "cope"
+  ],
+  [
+   "pass",
+   "I'll pass.",
+   0.35,
+   "marsh"
+  ],
+  [
+   "bronto",
+   "And Marsh's famous Brontosaurus? Wrong head.",
+   0.25
+  ],
+  [
+   "museum",
+   "One museum kept that head on until {nineteen seventy-nine|1979}.",
+   0.3
+  ],
+  [
+   "end",
+   "So in the end, it was a tie. Both lost their heads.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "marsh": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "cope": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ }
+}
