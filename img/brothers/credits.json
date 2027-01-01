@@ -18,6 +18,28 @@
   "face": null
  },
  {
+  "n": 3,
+  "src": "Carhop",
+  "file": "File:CarhopsA&WRestaurant.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CarhopsA%26WRestaurant.jpg",
+  "author": "Royalbroil",
+  "license": "CC BY-SA 3.0",
+  "face": [
+   0.827,
+   0.084,
+   0.062
+  ]
+ },
+ {
+  "n": 4,
+  "src": "File:First McDonalds, San Bernardino, California.jpg",
+  "file": "File:First McDonalds, San Bernardino, California.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:First_McDonalds,_San_Bernardino,_California.jpg",
+  "author": "Cogart Strangehill",
+  "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
   "n": 5,
   "src": "McDonald's hamburger 1950s",
   "file": "File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg",
@@ -45,6 +67,15 @@
   "face": null
  },
  {
+  "n": 8,
+  "src": "Milkshake",
+  "file": "File:Strawberry milk shake (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain",
+  "face": null
+ },
+ {
   "n": 9,
   "src": "File:Ray kroc 1976.jpg",
   "file": "File:Ray kroc 1976.jpg",
@@ -67,12 +98,70 @@
   "face": null
  },
  {
+  "n": 11,
+  "src": "Arm wrestling",
+  "file": "File:Two boys engaged in arm wrestling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_boys_engaged_in_arm_wrestling.jpg",
+  "author": "Hector Alejandro",
+  "license": "CC BY 2.0",
+  "face": [
+   0.168,
+   0.29,
+   0.106
+  ]
+ },
+ {
+  "n": 12,
+  "src": "Money",
+  "file": "File:Euro coins and banknotes (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+  "author": "Avij (talk · contribs)",
+  "license": "Public domain",
+  "face": null
+ },
+ {
+  "n": 14,
+  "src": "Cheque",
+  "file": "File:Sample cheque.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sample_cheque.jpeg",
+  "author": "User:Tshrinivasan",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
   "n": 15,
   "src": "First Original McDonald's Museum San Bernardino",
   "file": "File:First McDonalds, San Bernardino, California.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:First_McDonalds,_San_Bernardino,_California.jpg",
   "author": "Cogart Strangehill",
   "license": "CC BY-SA 2.0",
+  "face": null
+ },
+ {
+  "n": 16,
+  "src": "Googie architecture",
+  "file": "File:NormsRestaurant LaCienega.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:NormsRestaurant_LaCienega.JPG",
+  "author": "Minnaert",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "Golden Arches",
+  "file": "File:Moscow, Marka Shagala Embankment - Golden Arch, April 2025 44.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Moscow,_Marka_Shagala_Embankment_-_Golden_Arch,_April_2025_44.jpg",
+  "author": "Retired electrician",
+  "license": "CC0",
+  "face": null
+ },
+ {
+  "n": 18,
+  "src": "Urban decay",
+  "file": "File:Abandoned Packard Automobile Factory Detroit 200.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Packard_Automobile_Factory_Detroit_200.jpg",
+  "author": "Albert duce",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
@@ -87,5 +176,23 @@
    0.736,
    0.08
   ]
+ },
+ {
+  "n": 20,
+  "src": "Big Mac",
+  "file": "File:Big Mac.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Big_Mac.png",
+  "author": "Anemonemma, 3df",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 21,
+  "src": "File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png",
+  "file": "File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png",
+  "page": "https://commons.wikimedia.org/wiki/File:The_oldest_operating_McDonald%27s_restaurant_was_the_third_one_built,_opening_in_1953._It_is_located_at_10207_Lakewood_Blvd._at_Florence_Ave._in_Downey,_California_(cropped).png",
+  "author": "Piewug",
+  "license": "CC BY-SA 4.0",
+  "face": null
  }
 ]
