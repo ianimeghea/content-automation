@@ -101,11 +101,15 @@
    "q": "Oldest McDonald's restaurant",
    "big": "THEIR OWN NAME",
    "hit": true,
-   "sub": "McDonald's"
+   "sub": "McDonald's",
+   "focus": [
+    0.2,
+    0.45
+   ]
   },
   {
    "at": "hook",
-   "w": "two",
+   "w": "$2.7",
    "big": "$2.7 MILLION",
    "count": true,
    "hit": true,
@@ -133,8 +137,9 @@
   {
    "at": "gamble",
    "w": "menu",
-   "q": "McDonald's hamburger 1950s",
-   "big": "TINY MENU"
+   "big": "TINY MENU",
+   "q": "Cheeseburger",
+   "fit": "contain"
   },
   {
    "at": "fast",
@@ -172,12 +177,12 @@
   },
   {
    "at": "clash",
-   "q": "Arm wrestling",
+   "q": "Boxing glove",
    "big": "CLASH"
   },
   {
    "at": "price",
-   "q": "Money",
+   "q": "United States dollar",
    "big": "NAME A PRICE",
    "sub": "1961"
   },
@@ -190,7 +195,7 @@
   },
   {
    "at": "each",
-   "q": "Cheque",
+   "q": "Fountain pen",
    "big": "$1M EACH",
    "sub": "After taxes"
   },
@@ -202,19 +207,20 @@
   },
   {
    "at": "bigm",
-   "q": "Googie architecture",
    "big": "THE BIG M",
-   "hit": true
+   "sub": "Same place, new name",
+   "hit": true,
+   "same": true
   },
   {
    "at": "rival",
-   "q": "Golden Arches",
    "big": "DOWN THE ROAD",
-   "sub": "A brand new McDonald's"
+   "sub": "A brand new McDonald's",
+   "img": "File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg"
   },
   {
    "at": "gone",
-   "q": "Urban decay",
+   "q": "Demolition",
    "big": "GONE",
    "hit": true
   },
@@ -232,15 +238,18 @@
    "at": "now",
    "q": "Big Mac",
    "big": "40,000+",
-   "kick": "McDONALD'S TODAY",
    "count": true,
-   "fit": "contain"
+   "sub": "McDonald's restaurants today"
   },
   {
    "at": "end",
    "big": "$2.7 MILLION",
    "sub": "What the name cost",
-   "img": "File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png"
+   "img": "File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png",
+   "focus": [
+    0.2,
+    0.45
+   ]
   },
   {
    "at": "end",
