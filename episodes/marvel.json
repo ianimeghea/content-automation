@@ -145,7 +145,11 @@
    "at": "spidey",
    "q": "Spider-Man cosplay",
    "big": "JUST SPIDER-MAN",
-   "kick": "SONY PASSED"
+   "kick": "SONY PASSED",
+   "focus": [
+    0.25,
+    0.45
+   ]
   },
   {
    "at": "cut",
