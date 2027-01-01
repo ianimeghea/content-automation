@@ -1,0 +1,16 @@
+tower hook 0.12 3.02 |  Tesla's giant tower got blown up over a hotel bill.
+tower year 3.44 4.68 |  1901. JP Morgan gives Tesla $150,000.
+tower tower 8.27 3.31 |  for a giant tower to send messages across the Atlantic.
+tower power 11.78 3.88 |  But Tesla dreamed bigger. He wanted it to beam power through the air.
+tower marconi 15.86 3.88 |  Then Marconi crossed the ocean by radio first. Morgan stopped paying.
+tower scrap 19.94 5.78 |  The tower never worked. In 1917, it was scrapped to pay Tesla's hotel debts.
+tower reroll 26.07 1.13 |  So let's reroll.
+tower on 27.7 3.58 |  This time, Morgan keeps paying. The tower switches on.
+tower roofs 31.43 3.42 |  Every roof gets an antenna, power lines never invented.
+tower cars 35.0 2.15 |  Cars and planes run on power from the sky.
+tower meter 37.35 3.25 |  Marvelous, but how do I put a meter on the sky?
+tower hair 40.9 2.67 |  Side effect, everyone's hair stands straight up.
+tower phones 43.77 2.73 |  The pocket phones arrive early, nobody invents the charger.
+tower today 46.65 3.62 |  Today, every phone sits at 100%, forever.
+tower end 50.62 4.14 |  Back in our timeline, the tower became scrap and you still can't find your charger.
+== tower 55.46
