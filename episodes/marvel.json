@@ -16,7 +16,7 @@
   ],
   [
    "boom",
-   "In the early nineties, comics were booming, and Marvel was on top of the world.",
+   "In the early nineties, comics boomed. Marvel was on top of the world.",
    0.15
   ],
   [
@@ -28,11 +28,6 @@
    "broke",
    "In December {ninety-six|1996}, Marvel filed for bankruptcy.",
    0.25
-  ],
-  [
-   "court",
-   "Billionaires Ron Perelman and Carl Icahn fought over the wreck in court.",
-   0.15
   ],
   [
    "toys",
@@ -71,7 +66,7 @@
   ],
   [
    "heroes",
-   "The collateral: movie rights to ten of its characters, including Captain America and the Avengers.",
+   "The collateral: movie rights to ten characters, like Captain America and the Avengers.",
    0.15
   ],
   [
@@ -96,21 +91,21 @@
   ],
   [
    "end",
-   "Bankrupt, it bet its own heroes. And came back worth four billion dollars.",
+   "Bankrupt, it bet its own heroes. And won four billion dollars.",
    0.6
   ]
  ],
  "shots": [
   {
    "at": "hook",
-   "q": "San Diego Comic-Con Hall H crowd",
    "big": "COLLATERAL",
    "kick": "MARVEL",
-   "hit": true
+   "hit": true,
+   "img": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg"
   },
   {
    "at": "boom",
-   "q": "comic book store interior",
+   "q": "San Diego Comic-Con",
    "big": "BOOM",
    "sub": "Early 1990s"
   },
@@ -121,26 +116,14 @@
   },
   {
    "at": "broke",
-   "q": "J. Caleb Boggs Federal Building Wilmington",
+   "q": "Gavel",
    "big": "BANKRUPT",
    "sub": "Marvel · December 1996",
    "hit": true
   },
   {
-   "at": "court",
-   "q": "Ronald Perelman",
-   "big": "PERELMAN"
-  },
-  {
-   "at": "court",
-   "w": "Icahn",
-   "q": "Carl Icahn",
-   "big": "VS. ICAHN",
-   "sub": "Fight for control"
-  },
-  {
    "at": "toys",
-   "q": "Toy Biz action figures",
+   "q": "Action figure",
    "big": "TOY BIZ",
    "sub": "Takes control · 1998",
    "fit": "contain"
@@ -183,7 +166,7 @@
   },
   {
    "at": "loan",
-   "q": "Merrill Lynch headquarters building",
+   "q": "250 Vesey Street",
    "big": "$525 M",
    "sub": "Merrill Lynch · 2005",
    "count": true,
@@ -191,15 +174,15 @@
   },
   {
    "at": "heroes",
-   "q": "Captain America cosplay",
    "big": "COLLATERAL",
-   "sub": "Film rights to 10 characters"
+   "sub": "Film rights to 10 characters",
+   "img": "File:San Diego Comic-Con 2012 - Avengers Group Photo (7585095198).jpg"
   },
   {
    "at": "heroes",
    "w": "Avengers",
-   "q": "Avengers cosplay group",
-   "big": "THE AVENGERS"
+   "big": "THE AVENGERS",
+   "same": true
   },
   {
    "at": "risk",
@@ -208,13 +191,13 @@
   },
   {
    "at": "iron",
-   "q": "Robert Downey Jr.",
    "big": "IRON MAN",
-   "sub": "Robert Downey Jr. · 2008"
+   "sub": "Robert Downey Jr. · 2008",
+   "img": "File:Robert Downey jr cropped 2008.jpg"
   },
   {
    "at": "gross",
-   "q": "Iron Man premiere 2008",
+   "q": "TCL Chinese Theatre",
    "big": "$580 M+",
    "kick": "WORLDWIDE",
    "count": true
