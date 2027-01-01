@@ -1,0 +1,17 @@
+bones hook 0.12 3.73 |  In 1868, a scientist put a sea monster's head on its tail.
+bones who 4.1 4.51 |  That was Edward Kope, his friend, Othniel Marsh, hunted fossils too.
+bones names 8.81 1.9 |  They even named species after each other.
+bones bribe 11.0 3.22 |  Then Marsh secretly paid Cope's diggers to send the bones to him.
+bones spot 14.47 2.96 |  And when expert spotted copes backwards monster, Marsh loved it.
+bones gloat 17.63 1.84 |  Wrong end, old boy!
+bones buy 19.82 2.08 |  Cope reportedly tried to buy back every copy.
+bones war 22.1 1.57 |  Too late. It was war.
+bones west 23.96 3.67 |  rival crews, spies, and reportedly smashed fossils.
+bones broke 27.84 2.77 |  They found over 100 new species and both went broke.
+bones skull 30.91 3.89 |  Kope even left his skull to science to prove his brain was bigger than marshes.
+bones dare 35.0 1.28 |  Go on, measure it.
+bones pass 36.58 1.08 |  I'll pass!
+bones bronto 38.01 3.07 |  and Marsha's famous brontosaurus? Wrong head.
+bones museum 41.33 2.77 |  One museum kept that head on until 1979.
+bones end 44.39 2.91 |  So in the end, it was a tie. Both lost their heads.
+== bones 48.0
