@@ -156,7 +156,8 @@
   {
    "at": "cut",
    "q": "movie theater audience",
-   "big": "SMALL CUT"
+   "big": "SMALL CUT",
+   "sub": "Of the box office"
   },
   {
    "at": "own",
