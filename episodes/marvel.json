@@ -105,9 +105,9 @@
   },
   {
    "at": "boom",
-   "q": "San Diego Comic-Con",
    "big": "BOOM",
-   "sub": "Early 1990s"
+   "sub": "Early 1990s",
+   "img": "File:San Diego Comic Con 2011 - waiting for exhibition hall to open.jpg"
   },
   {
    "at": "bust",
@@ -125,8 +125,7 @@
    "at": "toys",
    "q": "Action figure",
    "big": "TOY BIZ",
-   "sub": "Takes control · 1998",
-   "fit": "contain"
+   "sub": "Takes control · 1998"
   },
   {
    "at": "fox",
@@ -144,20 +143,15 @@
   },
   {
    "at": "spidey",
-   "big": "NO THANKS",
-   "same": true
-  },
-  {
-   "at": "spidey",
-   "w": "Spider-Man",
    "q": "Spider-Man cosplay",
-   "big": "JUST SPIDER-MAN"
+   "big": "JUST SPIDER-MAN",
+   "kick": "SONY PASSED"
   },
   {
    "at": "cut",
-   "q": "movie theater audience",
    "big": "SMALL CUT",
-   "sub": "Of the box office"
+   "sub": "Of the box office",
+   "img": "File:Downtown Independent interior.jpg"
   },
   {
    "at": "own",
@@ -213,8 +207,8 @@
   },
   {
    "at": "end",
-   "q": "Marvel Studios Hall H panel",
-   "big": "BANKRUPT"
+   "big": "BANKRUPT",
+   "img": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg"
   },
   {
    "at": "end",
