@@ -99,17 +99,17 @@
   {
    "at": "hook",
    "q": "Oldest McDonald's restaurant",
-   "big": "$2.7 MILLION",
-   "kick": "THEY SOLD THEIR NAME",
-   "count": true,
-   "hit": true
+   "big": "THEIR OWN NAME",
+   "hit": true,
+   "sub": "McDonald's"
   },
   {
    "at": "hook",
-   "w": "name",
-   "q": "McDonald's sign 1950s neon",
-   "big": "McDONALD'S",
-   "sub": "The family name"
+   "w": "two",
+   "big": "$2.7 MILLION",
+   "count": true,
+   "hit": true,
+   "same": true
   },
   {
    "at": "bbq",
@@ -120,15 +120,15 @@
   {
    "at": "bbq",
    "w": "drive-in",
-   "q": "1940s drive-in restaurant carhop",
+   "q": "Carhop",
    "big": "THE DRIVE-IN",
    "sub": "Dick & Mac McDonald"
   },
   {
    "at": "gamble",
-   "q": "1940s diner closed sign",
    "big": "THE GAMBLE",
-   "sub": "1948"
+   "sub": "1948",
+   "img": "File:First McDonalds, San Bernardino, California.jpg"
   },
   {
    "at": "gamble",
@@ -152,11 +152,10 @@
   },
   {
    "at": "mixers",
-   "q": "Multimixer milkshake machine",
+   "q": "Milkshake",
    "big": "8 MIXERS",
    "sub": "One small restaurant · 1954",
-   "count": true,
-   "fit": "contain"
+   "count": true
   },
   {
    "at": "kroc",
@@ -173,12 +172,12 @@
   },
   {
    "at": "clash",
-   "q": "1950s business meeting office",
+   "q": "Arm wrestling",
    "big": "CLASH"
   },
   {
    "at": "price",
-   "q": "stack of US dollar bills 1960s",
+   "q": "Money",
    "big": "NAME A PRICE",
    "sub": "1961"
   },
@@ -191,7 +190,7 @@
   },
   {
    "at": "each",
-   "q": "1960s check signing contract",
+   "q": "Cheque",
    "big": "$1M EACH",
    "sub": "After taxes"
   },
@@ -203,19 +202,19 @@
   },
   {
    "at": "bigm",
-   "q": "1960s hamburger stand California",
+   "q": "Googie architecture",
    "big": "THE BIG M",
    "hit": true
   },
   {
    "at": "rival",
-   "q": "1960s McDonald's restaurant golden arches",
+   "q": "Golden Arches",
    "big": "DOWN THE ROAD",
    "sub": "A brand new McDonald's"
   },
   {
    "at": "gone",
-   "q": "abandoned roadside restaurant California",
+   "q": "Urban decay",
    "big": "GONE",
    "hit": true
   },
@@ -231,16 +230,17 @@
   },
   {
    "at": "now",
-   "q": "McDonald's Times Square",
+   "q": "Big Mac",
    "big": "40,000+",
    "kick": "McDONALD'S TODAY",
-   "count": true
+   "count": true,
+   "fit": "contain"
   },
   {
    "at": "end",
-   "q": "McDonald's restaurant sign golden arches",
    "big": "$2.7 MILLION",
-   "sub": "What the name cost"
+   "sub": "What the name cost",
+   "img": "File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png"
   },
   {
    "at": "end",
