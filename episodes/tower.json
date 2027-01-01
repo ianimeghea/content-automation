@@ -1,0 +1,114 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 121,
+  "chords": [
+   [
+    40,
+    47,
+    55
+   ],
+   [
+    45,
+    52,
+    60
+   ],
+   [
+    43,
+    50,
+    59
+   ],
+   [
+    47,
+    54,
+    59
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Tesla's giant tower got blown up... over a hotel bill.",
+   0.3
+  ],
+  [
+   "year",
+   "{nineteen oh one|1901}. J.P. Morgan gives Tesla {a hundred and fifty thousand dollars|$150,000}.",
+   0.15
+  ],
+  [
+   "tower",
+   "For a giant tower, to send messages across the Atlantic.",
+   0.2
+  ],
+  [
+   "power",
+   "But Tesla dreamed bigger. He wanted it to beam power. Through the air.",
+   0.2
+  ],
+  [
+   "marconi",
+   "Then Marconi crossed the ocean by radio first. Morgan stopped paying.",
+   0.2
+  ],
+  [
+   "scrap",
+   "The tower never worked. In {nineteen seventeen|1917}, it was scrapped to pay Tesla's hotel debts.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "on",
+   "This time, Morgan keeps paying. The tower switches on.",
+   0.15
+  ],
+  [
+   "roofs",
+   "Every roof gets an antenna. Power lines? Never invented.",
+   0.15
+  ],
+  [
+   "cars",
+   "Cars and planes run on power from the sky.",
+   0.2
+  ],
+  [
+   "meter",
+   "Marvellous. But how do I put a meter on the sky?",
+   0.3,
+   "banker"
+  ],
+  [
+   "hair",
+   "Side effect: everyone's hair stands straight up.",
+   0.2
+  ],
+  [
+   "phones",
+   "Pocket phones arrive early. Nobody invents the charger.",
+   0.15
+  ],
+  [
+   "today",
+   "Today, every phone sits at a hundred percent. Forever.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, the tower became scrap. And you still can't find your charger.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "banker": {
+   "ref": "smug",
+   "tempo": 1.05
+  }
+ }
+}
