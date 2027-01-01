@@ -1,11 +1,6 @@
-3 File:CarhopsA&WRestaurant.jpg | CC BY-SA 3.0 | Royalbroil | face [0.827, 0.084, 0.062]
-4 File:First McDonalds, San Bernardino, California.jpg | CC BY-SA 2.0 | Cogart Strangehill | face None
-8 File:Strawberry milk shake (cropped).jpg | Public domain | Renee Comet (Photographer) | face None
-11 File:Two boys engaged in arm wrestling.jpg | CC BY 2.0 | Hector Alejandro | face [0.168, 0.29, 0.106]
-12 File:Euro coins and banknotes (cropped).jpg | Public domain | Avij (talk · contribs) | face None
-14 File:Sample cheque.jpeg | CC BY-SA 3.0 | User:Tshrinivasan | face None
-16 File:NormsRestaurant LaCienega.JPG | CC BY-SA 3.0 | Minnaert | face None
-17 File:Moscow, Marka Shagala Embankment - Golden Arch, April 2025 44.jpg | CC0 | Retired electrician | face None
-18 File:Abandoned Packard Automobile Factory Detroit 200.jpg | CC BY-SA 3.0 | Albert duce | face None
-20 File:Big Mac.png | CC BY-SA 4.0 | Anemonemma, 3df | face None
-21 File:The oldest operating McDonald's restaurant was the third one built, opening in 1953. It is located at 10207 Lakewood Blvd. at Florence Ave. in Downey, California (cropped).png | CC BY-SA 4.0 | Piewug | face None
+5 File:Cheeseburger.jpg | Public domain | Renee Comet (photographer) | face None
+11 File:Boxing gloves.jpg | CC BY 2.5 | en:User:Andman8 | face None
+12 File:USDnotesNew.png | Public domain | US Federal Reserve | face [0.222, 0.619, 0.119]
+14 File:Fountain pen writing (literacy).jpg | CC BY-SA 4.0 | Petar Milošević | face None
+17 File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg | CC BY-SA 2.0 | Archives New Zealand from New Zealand | face None
+18 File:House at Gilmour RD being demolished b.jpg | CC BY-SA 4.0 | Celco85 derivative work: Georgfotoart | face None

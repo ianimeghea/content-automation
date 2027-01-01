@@ -41,11 +41,11 @@
  },
  {
   "n": 5,
-  "src": "McDonald's hamburger 1950s",
-  "file": "File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:New_Zealand%27s_first_McDonald%27s_restaurant,_Porirua,_1976_(26357140254).jpg",
-  "author": "Archives New Zealand from New Zealand",
-  "license": "CC BY-SA 2.0",
+  "src": "Cheeseburger",
+  "file": "File:Cheeseburger.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg",
+  "author": "Renee Comet (photographer)",
+  "license": "Public domain",
   "face": null
  },
  {
@@ -99,33 +99,33 @@
  },
  {
   "n": 11,
-  "src": "Arm wrestling",
-  "file": "File:Two boys engaged in arm wrestling.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Two_boys_engaged_in_arm_wrestling.jpg",
-  "author": "Hector Alejandro",
-  "license": "CC BY 2.0",
-  "face": [
-   0.168,
-   0.29,
-   0.106
-  ]
- },
- {
-  "n": 12,
-  "src": "Money",
-  "file": "File:Euro coins and banknotes (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
-  "author": "Avij (talk · contribs)",
-  "license": "Public domain",
+  "src": "Boxing glove",
+  "file": "File:Boxing gloves.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boxing_gloves.jpg",
+  "author": "en:User:Andman8",
+  "license": "CC BY 2.5",
   "face": null
  },
  {
+  "n": 12,
+  "src": "United States dollar",
+  "file": "File:USDnotesNew.png",
+  "page": "https://commons.wikimedia.org/wiki/File:USDnotesNew.png",
+  "author": "US Federal Reserve",
+  "license": "Public domain",
+  "face": [
+   0.222,
+   0.619,
+   0.119
+  ]
+ },
+ {
   "n": 14,
-  "src": "Cheque",
-  "file": "File:Sample cheque.jpeg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sample_cheque.jpeg",
-  "author": "User:Tshrinivasan",
-  "license": "CC BY-SA 3.0",
+  "src": "Fountain pen",
+  "file": "File:Fountain pen writing (literacy).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
@@ -138,30 +138,21 @@
   "face": null
  },
  {
-  "n": 16,
-  "src": "Googie architecture",
-  "file": "File:NormsRestaurant LaCienega.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:NormsRestaurant_LaCienega.JPG",
-  "author": "Minnaert",
-  "license": "CC BY-SA 3.0",
-  "face": null
- },
- {
   "n": 17,
-  "src": "Golden Arches",
-  "file": "File:Moscow, Marka Shagala Embankment - Golden Arch, April 2025 44.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Moscow,_Marka_Shagala_Embankment_-_Golden_Arch,_April_2025_44.jpg",
-  "author": "Retired electrician",
-  "license": "CC0",
+  "src": "File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg",
+  "file": "File:New Zealand's first McDonald's restaurant, Porirua, 1976 (26357140254).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Zealand%27s_first_McDonald%27s_restaurant,_Porirua,_1976_(26357140254).jpg",
+  "author": "Archives New Zealand from New Zealand",
+  "license": "CC BY-SA 2.0",
   "face": null
  },
  {
   "n": 18,
-  "src": "Urban decay",
-  "file": "File:Abandoned Packard Automobile Factory Detroit 200.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Abandoned_Packard_Automobile_Factory_Detroit_200.jpg",
-  "author": "Albert duce",
-  "license": "CC BY-SA 3.0",
+  "src": "Demolition",
+  "file": "File:House at Gilmour RD being demolished b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:House_at_Gilmour_RD_being_demolished_b.jpg",
+  "author": "Celco85 derivative work: Georgfotoart",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
