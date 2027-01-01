@@ -1,0 +1,124 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 122,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    41,
+    48,
+    55
+   ],
+   [
+    43,
+    50,
+    57
+   ],
+   [
+    40,
+    47,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "With Rome at stake, Cleopatra just sailed away mid-battle.",
+   0.3
+  ],
+  [
+   "year",
+   "{thirty-one BC|31 BC}. Actium, off the coast of Greece.",
+   0.15
+  ],
+  [
+   "sides",
+   "Cleopatra and Mark Antony faced Octavian, Caesar's heir. Hundreds of warships.",
+   0.2
+  ],
+  [
+   "gap",
+   "Then Cleopatra's sixty ships broke through the line, and headed home to Egypt.",
+   0.15
+  ],
+  [
+   "follow",
+   "Antony jumped into a smaller ship, and followed her.",
+   0.2
+  ],
+  [
+   "lost",
+   "His fleet surrendered. Egypt became Roman. And Octavian became Rome's first emperor.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "turn",
+   "Turn the ships around. We are winning this.",
+   0.3,
+   "cleo"
+  ],
+  [
+   "flee",
+   "Octavian's fleet breaks, and he flees back to Rome.",
+   0.15
+  ],
+  [
+   "capital",
+   "By {thirty BC|30 BC}, the capital of the Roman world is Alexandria.",
+   0.15
+  ],
+  [
+   "commute",
+   "Senators now sail to Egypt for every single vote.",
+   0.15
+  ],
+  [
+   "sea",
+   "Three weeks at sea! For a tax vote!",
+   0.3,
+   "senator"
+  ],
+  [
+   "tombs",
+   "Emperors get buried in pyramids. Each one bigger than the last.",
+   0.15
+  ],
+  [
+   "library",
+   "The Library of Alexandria never burns. It just keeps charging late fees.",
+   0.2
+  ],
+  [
+   "today",
+   "Today, tourists take selfies at the Pyramid of Antony the Fortieth.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, she kept sailing. History's most expensive early exit.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "cleo": {
+   "ref": "queen",
+   "tempo": 1.05
+  },
+  "senator": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
