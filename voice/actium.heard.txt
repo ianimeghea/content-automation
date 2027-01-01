@@ -1,0 +1,17 @@
+actium hook 0.12 3.43 |  With Rome at stake, Cleopatra just sailed away mid-battle.
+actium year 3.85 3.18 |  31 BC, Actium, off the coast of Greece.
+actium sides 7.18 4.96 |  Cleopatra and Mark Antony faced Octavian, Caesar's heir, hundreds of warships.
+actium gap 12.33 4.19 |  Then Cleopatra's 60 ships broke through the line and headed home to Egypt.
+actium follow 16.67 2.6 |  Antony jumped into a smaller ship and followed her.
+actium lost 19.47 4.98 |  His fleets surrendered, Egypt became Roman, and Octavian became Rome's first emperor.
+actium reroll 24.8 1.13 |  So let's reroll.
+actium turn 26.43 2.91 |  Turn the ships around. We are winning this.
+actium flee 29.63 2.6 |  Octavian's fleet breaks and he flees back to Rome.
+actium capital 32.38 3.97 |  By 30 BC, the capital of the Roman world is Alexandria.
+actium commute 36.5 2.96 |  Senators now sail to Egypt for every single vote.
+actium sea 39.61 2.85 |  three weeks at sea for a tax vote.
+actium tombs 42.77 3.64 |  Emperors get buried in pyramids, each one bigger than the last.
+actium library 46.56 4.26 |  The Library of Alexandria never burns. It just keeps charging late fees.
+actium today 51.02 3.58 |  Today, tourists take selfies at the Pyramid of Antony the 40th.
+actium end 54.95 4.36 |  Back in our timeline, she kept sailing, history's most expensive early exit.
+== actium 60.01
