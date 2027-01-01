@@ -1,0 +1,254 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "rival",
+   "giant"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "The McDonald brothers sold their own name. For {two point seven million dollars|$2.7 million}.",
+   0.25
+  ],
+  [
+   "bbq",
+   "In {nineteen forty|1940}, Dick and Mac McDonald opened a drive-in in San Bernardino, California.",
+   0.15
+  ],
+  [
+   "gamble",
+   "In {forty-eight|1948}, they took a gamble. They closed it, dropped the carhops, and cut the menu to a handful of items.",
+   0.15
+  ],
+  [
+   "fast",
+   "Fifteen-cent hamburgers, made fast, like on a factory line. They called it the Speedee Service System.",
+   0.2
+  ],
+  [
+   "mixers",
+   "In {fifty-four|1954}, a milkshake machine salesman noticed one small restaurant had bought eight of his mixers.",
+   0.15
+  ],
+  [
+   "kroc",
+   "His name was Ray Kroc. He drove out to see it for himself.",
+   0.2
+  ],
+  [
+   "agent",
+   "He became their franchise agent, and started opening McDonald's across America.",
+   0.15
+  ],
+  [
+   "clash",
+   "But Kroc and the brothers clashed, again and again.",
+   0.2
+  ],
+  [
+   "price",
+   "In {sixty-one|1961}, Kroc asked their price. Two point seven million dollars.",
+   0.15
+  ],
+  [
+   "each",
+   "A million each, after taxes. Kroc paid it.",
+   0.25
+  ],
+  [
+   "kept",
+   "The brothers kept their very first restaurant. But not the name.",
+   0.2
+  ],
+  [
+   "bigm",
+   "So they called it The Big M.",
+   0.2
+  ],
+  [
+   "rival",
+   "Then Kroc opened a brand new McDonald's, just down the road.",
+   0.25
+  ],
+  [
+   "gone",
+   "Within a few years, The Big M was gone.",
+   0.4
+  ],
+  [
+   "giant",
+   "Kroc kept going. He turned McDonald's into a giant.",
+   0.15
+  ],
+  [
+   "now",
+   "Today, there are over forty thousand McDonald's around the world.",
+   0.2
+  ],
+  [
+   "end",
+   "Two brothers sold their name for {two point seven million|$2.7 million}. Now it's on over forty thousand restaurants.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Oldest McDonald's restaurant",
+   "big": "$2.7 MILLION",
+   "kick": "THEY SOLD THEIR NAME",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "hook",
+   "w": "name",
+   "q": "McDonald's sign 1950s neon",
+   "big": "McDONALD'S",
+   "sub": "The family name"
+  },
+  {
+   "at": "bbq",
+   "q": "San Bernardino, California",
+   "big": "SAN BERNARDINO",
+   "sub": "California · 1940"
+  },
+  {
+   "at": "bbq",
+   "w": "drive-in",
+   "q": "1940s drive-in restaurant carhop",
+   "big": "THE DRIVE-IN",
+   "sub": "Dick & Mac McDonald"
+  },
+  {
+   "at": "gamble",
+   "q": "1940s diner closed sign",
+   "big": "THE GAMBLE",
+   "sub": "1948"
+  },
+  {
+   "at": "gamble",
+   "w": "menu",
+   "q": "McDonald's hamburger 1950s",
+   "big": "TINY MENU"
+  },
+  {
+   "at": "fast",
+   "q": "Hamburger",
+   "big": "15¢",
+   "sub": "Per hamburger",
+   "fit": "contain"
+  },
+  {
+   "at": "fast",
+   "w": "Speedee",
+   "q": "Speedee McDonald's sign Downey",
+   "big": "SPEEDEE",
+   "sub": "The Speedee Service System"
+  },
+  {
+   "at": "mixers",
+   "q": "Multimixer milkshake machine",
+   "big": "8 MIXERS",
+   "sub": "One small restaurant · 1954",
+   "count": true,
+   "fit": "contain"
+  },
+  {
+   "at": "kroc",
+   "img": "File:Ray kroc 1976.jpg",
+   "big": "RAY KROC",
+   "sub": "Milkshake machine salesman",
+   "hit": true
+  },
+  {
+   "at": "agent",
+   "q": "McDonald's #1 Store Museum Des Plaines",
+   "big": "FRANCHISE AGENT",
+   "sub": "Des Plaines, Illinois · 1955"
+  },
+  {
+   "at": "clash",
+   "q": "1950s business meeting office",
+   "big": "CLASH"
+  },
+  {
+   "at": "price",
+   "q": "stack of US dollar bills 1960s",
+   "big": "NAME A PRICE",
+   "sub": "1961"
+  },
+  {
+   "at": "price",
+   "w": "Two",
+   "big": "$2.7 MILLION",
+   "count": true,
+   "same": true
+  },
+  {
+   "at": "each",
+   "q": "1960s check signing contract",
+   "big": "$1M EACH",
+   "sub": "After taxes"
+  },
+  {
+   "at": "kept",
+   "q": "First Original McDonald's Museum San Bernardino",
+   "big": "THE FIRST ONE",
+   "sub": "San Bernardino"
+  },
+  {
+   "at": "bigm",
+   "q": "1960s hamburger stand California",
+   "big": "THE BIG M",
+   "hit": true
+  },
+  {
+   "at": "rival",
+   "q": "1960s McDonald's restaurant golden arches",
+   "big": "DOWN THE ROAD",
+   "sub": "A brand new McDonald's"
+  },
+  {
+   "at": "gone",
+   "q": "abandoned roadside restaurant California",
+   "big": "GONE",
+   "hit": true
+  },
+  {
+   "at": "giant",
+   "img": "File:Ray kroc 1976.jpg",
+   "big": "A GIANT",
+   "sub": "McDonald's under Kroc",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "at": "now",
+   "q": "McDonald's Times Square",
+   "big": "40,000+",
+   "kick": "McDONALD'S TODAY",
+   "count": true
+  },
+  {
+   "at": "end",
+   "q": "McDonald's restaurant sign golden arches",
+   "big": "$2.7 MILLION",
+   "sub": "What the name cost"
+  },
+  {
+   "at": "end",
+   "w": "Now",
+   "big": "40,000+",
+   "sub": "Restaurants with their name",
+   "same": true,
+   "hit": true
+  }
+ ]
+}
