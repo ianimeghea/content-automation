@@ -1,12 +1,29 @@
 [
  {
+  "n": 0,
+  "src": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg",
+  "file": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Captain_America_at_GalaxyCon_Richmond_2020_(49666535606).jpg",
+  "author": "Super Festivals from Ft. Lauderdale, USA",
+  "license": "CC BY 2.0",
+  "face": [
+   0.471,
+   0.244,
+   0.102
+  ]
+ },
+ {
   "n": 1,
-  "src": "comic book store interior",
-  "file": "File:Viñeta interior del cómic Polititxikis (René Salazar, 2008).png",
-  "page": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1eta_interior_del_c%C3%B3mic_Polititxikis_(Ren%C3%A9_Salazar,_2008).png",
-  "author": "RSALAZARSKIN",
+  "src": "San Diego Comic-Con",
+  "file": "File:George Lucas at the 2025 San Diego Comic Con.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Lucas_at_the_2025_San_Diego_Comic_Con.jpg",
+  "author": "Gage Skidmore",
   "license": "CC BY-SA 4.0",
-  "face": null
+  "face": [
+   0.518,
+   0.347,
+   0.384
+  ]
  },
  {
   "n": 2,
@@ -18,33 +35,29 @@
   "face": null
  },
  {
+  "n": 3,
+  "src": "Gavel",
+  "file": "File:CourtGavel.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG",
+  "author": "Jonathunder",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
   "n": 4,
-  "src": "Ronald Perelman",
-  "file": "File:Ron Perelman Shankbone 2009 Vanity Fair.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ron_Perelman_Shankbone_2009_Vanity_Fair.jpg",
-  "author": "David Shankbone",
-  "license": "CC BY 3.0",
+  "src": "Action figure",
+  "file": "File:Soldier action figures.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soldier_action_figures.jpg",
+  "author": "puuikibeach",
+  "license": "CC BY 2.0",
   "face": [
-   0.535,
-   0.4,
-   0.386
+   0.262,
+   0.251,
+   0.186
   ]
  },
  {
   "n": 5,
-  "src": "Carl Icahn",
-  "file": "File:Carl Icahn, 1980s.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg",
-  "author": "AviateHistory",
-  "license": "CC0",
-  "face": [
-   0.409,
-   0.267,
-   0.242
-  ]
- },
- {
-  "n": 7,
   "src": "20th Century Fox studio lot Century City",
   "file": "File:Foxstudiosentrance.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Foxstudiosentrance.jpg",
@@ -53,7 +66,7 @@
   "face": null
  },
  {
-  "n": 8,
+  "n": 6,
   "src": "Sony Pictures Studios Culver City",
   "file": "File:Sony Pictures Studios Motor Gate.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Sony_Pictures_Studios_Motor_Gate.jpg",
@@ -62,33 +75,33 @@
   "face": null
  },
  {
-  "n": 10,
+  "n": 8,
   "src": "Spider-Man cosplay",
-  "file": "File:Asia Comic Expo 2023 - Spider-Man cosplay 1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Asia_Comic_Expo_2023_-_Spider-Man_cosplay_1.jpg",
-  "author": "CaliBen",
-  "license": "CC BY-SA 4.0",
+  "file": "File:SDCC 2017 - Spider-Man Cosplay (35308459724).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SDCC_2017_-_Spider-Man_Cosplay_(35308459724).jpg",
+  "author": "William Tung from USA",
+  "license": "CC BY-SA 2.0",
   "face": [
-   0.283,
-   0.16,
-   0.087
+   0.104,
+   0.539,
+   0.094
   ]
  },
  {
-  "n": 11,
+  "n": 9,
   "src": "movie theater audience",
-  "file": "File:Downtown Independent interior.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Downtown_Independent_interior.jpg",
-  "author": "LA 3D Club",
-  "license": "CC BY 2.0",
+  "file": "File:The Regent Showcase theater, an art deco former movie house on La Brea Avenue in the Hollywood section of Los Angeles, California LCCN2013631061.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Regent_Showcase_theater,_an_art_deco_former_movie_house_on_La_Brea_Avenue_in_the_Hollywood_section_of_Los_Angeles,_California_LCCN2013631061.tif",
+  "author": "Carol M. Highsmith",
+  "license": "Public domain",
   "face": [
-   0.932,
-   0.754,
-   0.068
+   0.349,
+   0.322,
+   0.184
   ]
  },
  {
-  "n": 12,
+  "n": 10,
   "src": "Kevin Feige",
   "file": "File:Kevin Feige by Gage Skidmore.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Feige_by_Gage_Skidmore.jpg",
@@ -101,30 +114,17 @@
   ]
  },
  {
-  "n": 13,
-  "src": "Merrill Lynch headquarters building",
-  "file": "File:PNC Bank Building Peoria Skyline Panoramic (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:PNC_Bank_Building_Peoria_Skyline_Panoramic_(cropped).jpg",
-  "author": "Ryan.harms",
+  "n": 11,
+  "src": "250 Vesey Street",
+  "file": "File:250 Vesey Street 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:250_Vesey_Street_2017.jpg",
+  "author": "https://commons.wikimedia.org/wiki/User:King_of_Hearts",
   "license": "CC BY-SA 4.0",
   "face": null
  },
  {
-  "n": 14,
-  "src": "Captain America cosplay",
-  "file": "File:Cosplay of Captain America at GalaxyCon Richmond 2020 (49666535606).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Captain_America_at_GalaxyCon_Richmond_2020_(49666535606).jpg",
-  "author": "Super Festivals from Ft. Lauderdale, USA",
-  "license": "CC BY 2.0",
-  "face": [
-   0.471,
-   0.244,
-   0.102
-  ]
- },
- {
-  "n": 15,
-  "src": "Avengers cosplay group",
+  "n": 12,
+  "src": "File:San Diego Comic-Con 2012 - Avengers Group Photo (7585095198).jpg",
   "file": "File:San Diego Comic-Con 2012 - Avengers Group Photo (7585095198).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic-Con_2012_-_Avengers_Group_Photo_(7585095198).jpg",
   "author": "William Tung from USA",
@@ -136,43 +136,47 @@
   ]
  },
  {
-  "n": 16,
+  "n": 14,
   "src": "Wall Street sign New York",
-  "file": "File:Wall Street - New York Stock Exchange.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
-  "author": "Carlos Delgado",
-  "license": "CC BY-SA 3.0",
+  "file": "File:Wall-Street-Sign-New-York.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall-Street-Sign-New-York.jpg",
+  "author": "Acediscovery",
+  "license": "CC BY 4.0",
   "face": null
  },
  {
-  "n": 17,
-  "src": "Robert Downey Jr.",
-  "file": "File:RobertDowneyJr-byPhilipRomano7 (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
-  "author": "PhilipRomano",
-  "license": "CC BY-SA 4.0",
+  "n": 15,
+  "src": "File:Robert Downey jr cropped 2008.jpg",
+  "file": "File:Robert Downey jr cropped 2008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Downey_jr_cropped_2008.jpg",
+  "author": "emeritano",
+  "license": "CC BY-SA 2.0",
   "face": [
-   0.537,
-   0.419,
-   0.502
+   0.358,
+   0.841,
+   0.079
   ]
  },
  {
-  "n": 19,
-  "src": "Team Disney building Burbank",
-  "file": "File:Teamdisneyburbankbuilding.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Teamdisneyburbankbuilding.jpg",
-  "author": "Coolcaesar",
-  "license": "CC BY-SA 4.0",
-  "face": null
+  "n": 16,
+  "src": "TCL Chinese Theatre",
+  "file": "File:Grauman's Chinese Theatre, by Carol Highsmith fixed & straightened.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_by_Carol_Highsmith_fixed_%26_straightened.jpg",
+  "author": "Carol M. Highsmith",
+  "license": "Public domain",
+  "face": [
+   0.288,
+   0.687,
+   0.041
+  ]
  },
  {
-  "n": 20,
-  "src": "Marvel Studios Hall H panel",
-  "file": "File:SDCC2017 - Marvel Panel (36015029511).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:SDCC2017_-_Marvel_Panel_(36015029511).jpg",
-  "author": "William Tung from USA",
-  "license": "CC BY-SA 2.0",
+  "n": 17,
+  "src": "Team Disney building Burbank",
+  "file": "File:Disney studios burbank team disney building buena vista.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Disney_studios_burbank_team_disney_building_buena_vista.jpg",
+  "author": "Junkyardsparkle",
+  "license": "CC0",
   "face": null
  }
 ]
