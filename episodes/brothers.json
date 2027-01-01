@@ -153,7 +153,11 @@
    "w": "Speedee",
    "q": "Speedee McDonald's sign Downey",
    "big": "SPEEDEE",
-   "sub": "The Speedee Service System"
+   "sub": "The Speedee Service System",
+   "focus": [
+    0.5,
+    0.15
+   ]
   },
   {
    "at": "mixers",
