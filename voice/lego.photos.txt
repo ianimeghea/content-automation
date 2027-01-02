@@ -1,23 +1,12 @@
-0 File:Lego bricks.jpg | CC BY-SA 4.0 | Benjamin D. Esham (bdesham) | face [0.938, 0.697, 0.125]
-1 File:Ole Kirk Christiansen, 1957.jpg | Public domain | Unknown authorUnknown author | face [0.506, 0.265, 0.3]
-2 File:Billund skyline.jpg | CC BY 4.0 | HartOve | face None
-4 File:LEGO house interior stairs.jpg | CC0 | Sintakso | face None
-5 File:Lego House, Billund 04.jpg | CC BY-SA 4.0 | Leif Jørgensen | face None
-6 File:PlasticsInjectionMoulder-die.jpg | CC BY-SA 2.5 | Glenn McKechnie | face [0.703, 0.163, 0.162]
+3 File:Wooden toys (cropped).JPG | CC BY-SA 3.0 | Pratheepps | face None
+5 File:Zoroastrian Fire Temple, Yazd (2).jpg | CC BY-SA 2.0 | Uploaded to Flickr by Adam Jones(Copied to Wikimedia by nagualdesign) | face [0.551, 0.242, 0.066]
 7 File:Lego evolution.jpg | CC BY-SA 3.0 | ruizo | face [0.754, 0.505, 0.102]
-8 File:Self-Locking Building Bricks, 4x2 underside, A Hilary Page Design (Kiddicraft 1947).jpg | CC BY-SA 4.0 | Brighton Toy and Model Museum | face [0.803, 0.229, 0.101]
-9 File:Vergleich PEBE LEGO.jpg | CC BY-SA 2.0 de | Aineias photographed it with a Canon PowerShot A85 4.0 MP | face None
-11 File:LEGOStoreFairviewMall10.JPG | CC0 | Raysonho @ Open Grid Scheduler / Grid Engine | face None
-12 File:Fish at Legoland Windsor.jpg | CC0 | Mattkiska | face None
-14 File:LEGO Billund.JPG | CC BY 3.0 | Dr. Ronald Kunze | face None
-15 File:Jorgen Knudstorp.JPG | CC BY-SA 3.0 | Hidden Isomorph | face [0.52, 0.214, 0.186]
+12 File:Legoland de Entrance.jpg | CC BY-SA 3.0 | Stefan Scheer | face None
+13 File:SNES-Controller-in-Hand.jpg | Public domain | Evan-Amos | face None
 16 File:Lego Color Bricks.jpg | CC BY-SA 2.0 | Alan Chia | face None
-20 File:Riddles For The Ring Lego diorama by Caleb Wagoner, 2012.jpg | CC BY 2.0 | Caleb Wagoner | face None
-NO USABLE PHOTO for:
-shot 3 (Lego wooden duck toy): 
-shot 13 (Lego video game): File:Lego Video Games Logo.svg: not a photo; File:347 365 - April 16, 2009 (3446989889).jpg: too small
-shot 17 (Legoland Billund): File:Legoland Billund logo.svg: not found
-shot 18 (Lego brick red): 
-shot 19 (Lego minifigures): File:Generic Lego Minifigure.jpg: not found
-shot 21 (Lego Store Fifth Avenue): 
-shot 22 (Lego House Billund): 
+17 File:Duplo Planes (Legoland Billund Resort).jpg | CC BY 3.0 | Legoland Billund Resort | face None
+18 File:Lego bricks.jpg | CC BY-SA 4.0 | Benjamin D. Esham (bdesham) | face [0.938, 0.697, 0.125]
+19 File:FSL Lego minifigure analogy.png | CC BY-SA 4.0 | Kodemat | face None
+20 File:Lego Store, Leicester Square - geograph.org.uk - 5224356.jpg | CC BY-SA 2.0 | Oast House Archive | face None
+21 File:Lego bricks.jpg | CC BY-SA 4.0 | Benjamin D. Esham (bdesham) | face [0.938, 0.697, 0.125]
+22 File:Lego House, Billund 04.jpg | CC BY-SA 4.0 | Leif Jørgensen | face None
