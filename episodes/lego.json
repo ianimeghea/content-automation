@@ -107,14 +107,7 @@
    "at": "carpenter",
    "q": "Ole Kirk Christiansen",
    "big": "THE CARPENTER",
-   "sub": "Ole Kirk Christiansen"
-  },
-  {
-   "at": "carpenter",
-   "w": "Billund",
-   "q": "Billund Denmark",
-   "big": "BILLUND",
-   "sub": "Denmark"
+   "sub": "Ole Kirk Christiansen · Billund, Denmark"
   },
   {
    "at": "depression",
@@ -130,7 +123,7 @@
   },
   {
    "at": "fire",
-   "q": "Fire",
+   "q": "Structure fire",
    "big": "BURNED DOWN",
    "sub": "1942",
    "hit": true
@@ -176,7 +169,7 @@
   },
   {
    "at": "lost",
-   "w": "video",
+   "w": "theme",
    "q": "Video game controller",
    "big": "DISTRACTED",
    "sub": "Parks · clothes · games"
@@ -201,7 +194,7 @@
   },
   {
    "at": "cut",
-   "w": "Legoland",
+   "w": "even",
    "q": "Legoland Billund Resort",
    "big": "SOLD",
    "sub": "Legoland parks · 2005"
@@ -214,8 +207,8 @@
   },
   {
    "at": "back",
-   "w": "profit",
-   "q": "Lego minifigure",
+   "w": "In",
+   "q": "Lego minifigures",
    "big": "PROFIT",
    "sub": "2005",
    "hit": true
