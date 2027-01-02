@@ -1,0 +1,17 @@
+forgery hook 0.12 5.25 |  In 1796, London staged a lost Shakespeare play. A teenager wrote it.
+forgery dad 5.62 2.22 |  William Ireland's father worshipped Shakespeare.
+forgery deed 8.05 3.82 |  So William, a law clerk forged Shakespeare's signature on Old Parchment.
+forgery more 12.07 1.58 |  Is there any more, William?
+forgery there 14.0 2.84 |  There was, letters, poems, a lock of hair.
+forgery experts 17.04 3.11 |  The writer James Boswell reportedly knelt and kissed him.
+forgery play 20.45 1.94 |  Then William found a whole lost play.
+forgery theatre 22.59 1.36 |  London's Top Theater bought it.
+forgery malone 24.15 3.49 |  Two days before opening, a scholar published a huge book calling it fake.
+forgery night 27.89 1.47 |  The theater was packed anyway.
+forgery line 29.55 3.35 |  Then the star actor reached the line when this solemn mockery is over.
+forgery again 33.06 1.86 |  and he said it again, slowly.
+forgery laugh 35.22 2.14 |  The crowd howled one night and it closed.
+forgery confess 37.61 1.54 |  William confessed he wrote it all.
+forgery never 39.35 3.83 |  Nonsense, my son could never write something that clever.
+forgery end 43.53 2.73 |  His father never believed him, worst review of the whole run.
+== forgery 46.95
