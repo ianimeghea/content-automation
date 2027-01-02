@@ -1,0 +1,18 @@
+lego hook 0.12 3.89 |  In 2003, Lego was bleeding money and close to collapse.
+lego carpenter 4.21 3.78 |  It began with a Danish carpenter, Olkirk Christensen in Billand.
+lego depression 8.14 4.39 |  In the Great Depression, his furniture stopped selling, so he made wooden toys.
+lego name 12.67 2.91 |  He called them Lego from the Danish words for play well.
+lego fire 15.78 3.24 |  Then, in 1942, his factory burned to the ground.
+lego plastic 19.28 1.96 |  he rebuilt and bet on plastic.
+lego bricks 21.38 3.35 |  In 1949, Lego sold its first plastic bricks.
+lego wobble 24.89 4.05 |  but they were hollow. Models fell apart and customers complained.
+lego tube 29.14 5.3 |  In 1958, Lego patented the fix, studs on top, tubes underneath.
+lego click 34.58 3.11 |  The bricks finally clicked and Lego spread around the world.
+lego lost 37.94 4.96 |  Decades later, Lego lost its way in theme parks, clothes and video games.
+lego loss 43.05 5.15 |  In 2003, it lost hundreds of millions, its worst loss in over 70 years.
+lego outsider 48.45 3.75 |  So the family handed control to an outsider, just 35 years old?
+lego cut 52.35 3.89 |  He slashed the product range. He even sold the Legoland parks.
+lego back 56.44 3.96 |  and bet everything on the brick. In 2005, it made a profit again.
+lego top 60.6 4.83 |  In 2014, Lego passed Barbie's Maker, Mattel as the world's biggest toy company.
+lego end 65.68 4.53 |  Nearly broke in 2003. Number one in the world, 11 years later.
+== lego 70.81
