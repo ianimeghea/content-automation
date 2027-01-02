@@ -1,0 +1,257 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "lost",
+   "back"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "In {two thousand three|2003}, LEGO was bleeding money, and close to collapse.",
+   0.2
+  ],
+  [
+   "carpenter",
+   "It all began with a Danish carpenter, Ole Kirk Christiansen, in the village of Billund.",
+   0.15
+  ],
+  [
+   "depression",
+   "In the Great Depression, his furniture stopped selling. So he made wooden toys.",
+   0.15
+  ],
+  [
+   "name",
+   "He called them LEGO, from the Danish words for play well.",
+   0.2
+  ],
+  [
+   "fire",
+   "Then, in {nineteen forty-two|1942}, his factory burned to the ground.",
+   0.25
+  ],
+  [
+   "plastic",
+   "He rebuilt it. And bet on something new: plastic.",
+   0.15
+  ],
+  [
+   "bricks",
+   "In {nineteen forty-nine|1949}, LEGO sold its first plastic bricks.",
+   0.15
+  ],
+  [
+   "wobble",
+   "But they were hollow. Models fell apart, and customers complained.",
+   0.2
+  ],
+  [
+   "tube",
+   "In {nineteen fifty-eight|1958}, LEGO patented the fix. Studs on top, tubes underneath.",
+   0.15
+  ],
+  [
+   "click",
+   "The bricks finally clicked. And LEGO spread around the world.",
+   0.25
+  ],
+  [
+   "lost",
+   "But decades later, LEGO lost its way. Theme parks, clothes, video games.",
+   0.15
+  ],
+  [
+   "loss",
+   "In {two thousand three|2003}, it lost hundreds of millions. Its worst loss in over seventy years.",
+   0.25
+  ],
+  [
+   "outsider",
+   "So the family handed the company to an outsider. A thirty-five-year-old, Jørgen Vig Knudstorp.",
+   0.15
+  ],
+  [
+   "cut",
+   "He slashed the product range. He even sold the Legoland parks.",
+   0.2
+  ],
+  [
+   "back",
+   "And bet everything on the brick. By {two thousand five|2005}, LEGO was making money again.",
+   0.2
+  ],
+  [
+   "movie",
+   "Then came The LEGO Movie.",
+   0.15
+  ],
+  [
+   "top",
+   "In {twenty fourteen|2014}, LEGO passed Barbie's maker, Mattel, as the world's biggest toy company.",
+   0.25
+  ],
+  [
+   "end",
+   "Nearly broke in {two thousand three|2003}. Number one in the world, eleven years later.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "q": "Lego bricks",
+   "big": "COLLAPSE",
+   "sub": "LEGO · 2003",
+   "hit": true
+  },
+  {
+   "at": "carpenter",
+   "q": "Ole Kirk Christiansen",
+   "big": "THE CARPENTER",
+   "sub": "Ole Kirk Christiansen"
+  },
+  {
+   "at": "carpenter",
+   "w": "Billund",
+   "q": "Billund Denmark",
+   "big": "BILLUND",
+   "sub": "Denmark"
+  },
+  {
+   "at": "depression",
+   "q": "Lego wooden duck toy",
+   "big": "WOODEN TOYS",
+   "sub": "1930s"
+  },
+  {
+   "at": "name",
+   "q": "Lego House Billund",
+   "big": "\"PLAY WELL\"",
+   "kick": "LEG GODT ="
+  },
+  {
+   "at": "fire",
+   "q": "Ole Kirk's House Billund",
+   "big": "BURNED DOWN",
+   "sub": "1942",
+   "hit": true
+  },
+  {
+   "at": "plastic",
+   "q": "Injection moulding machine",
+   "big": "PLASTIC"
+  },
+  {
+   "at": "bricks",
+   "q": "Lego Automatic Binding Bricks",
+   "big": "1949",
+   "kick": "FIRST PLASTIC BRICKS",
+   "count": true
+  },
+  {
+   "at": "wobble",
+   "q": "Lego brick underside",
+   "big": "HOLLOW",
+   "fit": "contain"
+  },
+  {
+   "at": "tube",
+   "q": "Lego brick 2x4",
+   "big": "THE PATENT",
+   "sub": "January 1958",
+   "fit": "contain"
+  },
+  {
+   "at": "tube",
+   "w": "Studs",
+   "big": "STUDS + TUBES",
+   "same": true
+  },
+  {
+   "at": "click",
+   "q": "Lego store",
+   "big": "CLICK"
+  },
+  {
+   "at": "lost",
+   "q": "Legoland Windsor",
+   "big": "LOST ITS WAY"
+  },
+  {
+   "at": "lost",
+   "w": "video",
+   "q": "Lego video game",
+   "big": "DISTRACTED",
+   "sub": "Parks · clothes · games"
+  },
+  {
+   "at": "loss",
+   "q": "Lego headquarters Billund",
+   "big": "WORST LOSS",
+   "sub": "In over 70 years",
+   "hit": true
+  },
+  {
+   "at": "outsider",
+   "q": "Jørgen Vig Knudstorp",
+   "big": "THE OUTSIDER",
+   "sub": "Jørgen Vig Knudstorp · 2004"
+  },
+  {
+   "at": "cut",
+   "q": "Lego bricks pile",
+   "big": "CUT BACK"
+  },
+  {
+   "at": "cut",
+   "w": "Legoland",
+   "q": "Legoland Billund",
+   "big": "SOLD",
+   "sub": "Legoland parks · 2005"
+  },
+  {
+   "at": "back",
+   "q": "Lego brick red",
+   "big": "THE BRICK",
+   "fit": "contain"
+  },
+  {
+   "at": "back",
+   "w": "money",
+   "q": "Lego minifigures",
+   "big": "PROFIT",
+   "sub": "2005",
+   "hit": true
+  },
+  {
+   "at": "movie",
+   "q": "The Lego Movie premiere",
+   "big": "THE LEGO MOVIE",
+   "sub": "2014"
+  },
+  {
+   "at": "top",
+   "q": "Lego Store Fifth Avenue",
+   "big": "No. 1",
+   "kick": "WORLD'S BIGGEST TOY COMPANY",
+   "hit": true
+  },
+  {
+   "at": "end",
+   "q": "Lego House Billund",
+   "big": "NEARLY BROKE",
+   "sub": "2003"
+  },
+  {
+   "at": "end",
+   "w": "Number",
+   "big": "No. 1",
+   "sub": "2014",
+   "same": true
+  }
+ ]
+}
