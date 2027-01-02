@@ -36,12 +36,12 @@
   ],
   [
    "years",
-   "Then came years of prototypes. Each one a little better. None good enough.",
+   "Then came years of prototypes. None good enough.",
    0.15
   ],
   [
    "debt",
-   "He sank deeper and deeper into debt. And he kept going.",
+   "He sank deep into debt. He kept going.",
    0.2
   ],
   [
@@ -122,9 +122,9 @@
   },
   {
    "at": "clog",
-   "q": "vacuum cleaner dust bag",
    "big": "THE BAG",
-   "sub": "Clogged before it was full"
+   "sub": "Clogged before it was full",
+   "img": "File:Vacuum cleaner bag.jpg"
   },
   {
    "at": "mill",
@@ -145,21 +145,21 @@
   },
   {
    "at": "years",
-   "q": "Dyson cyclone prototype vacuum",
    "big": "PROTOTYPES",
-   "kick": "YEARS OF"
+   "kick": "YEARS OF",
+   "img": "File:James Dyson (8487823763).jpg"
   },
   {
    "at": "debt",
-   "q": "pound sterling coins",
    "big": "DEBT",
-   "hit": true
+   "hit": true,
+   "img": "File:OnePoundCoin-P1010041.jpg"
   },
   {
    "at": "last",
-   "q": "Dyson Dual Cyclone vacuum cleaner",
    "big": "#5,127",
-   "kick": "PROTOTYPE"
+   "kick": "PROTOTYPE",
+   "img": "File:James Dyson (8487823423).jpg"
   },
   {
    "at": "no",
@@ -170,9 +170,9 @@
   },
   {
    "at": "bags",
-   "q": "vacuum cleaner bags",
    "big": "BIG BUSINESS",
-   "kick": "REPLACEMENT BAGS"
+   "kick": "REPLACEMENT BAGS",
+   "same": true
   },
   {
    "at": "japan",
@@ -182,10 +182,9 @@
   {
    "at": "japan",
    "w": "G-Force",
-   "q": "G-Force cyclonic vacuum cleaner",
    "big": "G-FORCE",
    "sub": "Pink · Japan",
-   "fit": "contain"
+   "same": true
   },
   {
    "at": "own",
@@ -202,20 +201,20 @@
   },
   {
    "at": "best",
-   "img": "File:Dyson vacuum cleaners.jpg",
    "big": "#1",
-   "kick": "BRITAIN'S BEST-SELLER"
+   "kick": "BRITAIN'S BEST-SELLER",
+   "img": "File:Dyson DC01. 02.jpg",
+   "fit": "contain"
   },
   {
    "at": "hoover",
-   "q": "Hoover bagless vacuum cleaner",
    "big": "HOOVER",
-   "sub": "A bagless rival"
+   "img": "File:Hoover 1990 Vacuum cleaner img 1398.jpg"
   },
   {
    "at": "court",
-   "q": "Royal Courts of Justice London",
-   "big": "SUED"
+   "big": "SUED",
+   "img": "File:Royal Courts of Justice. Strand.JPG"
   },
   {
    "at": "court",
