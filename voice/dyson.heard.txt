@@ -1,0 +1,20 @@
+dyson hook 0.12 4.15 |  James Dyson built 5,126 vacuums that didn't work.
+dyson bag 4.47 3.93 |  It started in 1978, his vacuum kept losing suction.
+dyson clog 8.55 3.97 |  The culprit was the bag. Dust clogged it long before it was full.
+dyson mill 12.67 4.38 |  Then he spotted a sawmill spinning dust out of the air with a giant cyclone.
+dyson card 17.19 3.65 |  So he built a cardboard cyclone and stuck it on his vacuum it worked.
+dyson years 21.05 2.85 |  Then came years of prototypes, none good enough.
+dyson debt 24.05 2.31 |  He sank deep into debt. He kept going.
+dyson last 26.56 4.24 |  Finally, prototype 5127 was the one.
+dyson no 31.05 3.14 |  He took it to the big vacuum makers. They all said no.
+dyson bags 34.39 2.92 |  One reason, replacement bags were big business.
+dyson japan 37.6 5.09 |  So he went to Japan where a firm sold his idea as a pink vacuum called G-Force.
+dyson own 42.84 2.51 |  The license money let him start his own company.
+dyson dc01 45.55 5.08 |  In 93, the Dyson DC-01 launched no bag a see-through bin.
+dyson best 50.78 2.29 |  It became Britain's best-selling vacuum cleaner.
+dyson hoover 53.28 2.45 |  then Hoover launched a bagless vacuum of its own.
+dyson court 55.88 4.61 |  Dyson sued. In 2000, a court ruled Hoover had infringed his patent.
+dyson paid 60.64 1.94 |  Hoover paid millions in damages.
+dyson sir 62.83 2.78 |  Today, he's Sir James Dyson, a billionaire.
+dyson end 65.86 3.95 |  5,126 failures. It only took one that worked.
+== dyson 70.41
