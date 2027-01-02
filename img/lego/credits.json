@@ -27,15 +27,6 @@
  },
  {
   "n": 2,
-  "src": "Billund Denmark",
-  "file": "File:Billund skyline.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Billund_skyline.jpg",
-  "author": "HartOve",
-  "license": "CC BY 4.0",
-  "face": null
- },
- {
-  "n": 3,
   "src": "Wooden toys",
   "file": "File:Wooden toys (cropped).JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Wooden_toys_(cropped).JPG",
@@ -44,29 +35,25 @@
   "face": null
  },
  {
-  "n": 4,
+  "n": 3,
   "src": "Lego House Billund",
-  "file": "File:LEGO house interior stairs.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:LEGO_house_interior_stairs.jpg",
-  "author": "Sintakso",
-  "license": "CC0",
+  "file": "File:Lego House Billund.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lego_House_Billund.jpg",
+  "author": "MPhernambucq",
+  "license": "CC BY-SA 4.0",
+  "face": null
+ },
+ {
+  "n": 4,
+  "src": "Structure fire",
+  "file": "File:Fire inside an abandoned convent in Massueville, Quebec, Canada.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fire_inside_an_abandoned_convent_in_Massueville,_Quebec,_Canada.jpg",
+  "author": "Sylvain Pedneault",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
   "n": 5,
-  "src": "Fire",
-  "file": "File:Zoroastrian Fire Temple, Yazd (2).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Zoroastrian_Fire_Temple,_Yazd_(2).jpg",
-  "author": "Uploaded to Flickr by Adam Jones(Copied to Wikimedia by nagualdesign)",
-  "license": "CC BY-SA 2.0",
-  "face": [
-   0.551,
-   0.242,
-   0.066
-  ]
- },
- {
-  "n": 6,
   "src": "Injection moulding machine",
   "file": "File:PlasticsInjectionMoulder-die.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:PlasticsInjectionMoulder-die.jpg",
@@ -79,7 +66,7 @@
   ]
  },
  {
-  "n": 7,
+  "n": 6,
   "src": "File:Lego evolution.jpg",
   "file": "File:Lego evolution.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lego_evolution.jpg",
@@ -92,7 +79,7 @@
   ]
  },
  {
-  "n": 9,
+  "n": 8,
   "src": "Lego brick 2x4",
   "file": "File:Vergleich PEBE LEGO.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Vergleich_PEBE_LEGO.jpg",
@@ -101,7 +88,7 @@
   "face": null
  },
  {
-  "n": 11,
+  "n": 10,
   "src": "Lego store",
   "file": "File:LEGOStoreFairviewMall10.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:LEGOStoreFairviewMall10.JPG",
@@ -110,7 +97,7 @@
   "face": null
  },
  {
-  "n": 12,
+  "n": 11,
   "src": "Legoland Deutschland",
   "file": "File:Legoland de Entrance.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Legoland_de_Entrance.jpg",
@@ -119,7 +106,7 @@
   "face": null
  },
  {
-  "n": 13,
+  "n": 12,
   "src": "Video game controller",
   "file": "File:SNES-Controller-in-Hand.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:SNES-Controller-in-Hand.jpg",
@@ -128,7 +115,7 @@
   "face": null
  },
  {
-  "n": 14,
+  "n": 13,
   "src": "Lego headquarters Billund",
   "file": "File:LEGO Billund.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:LEGO_Billund.JPG",
@@ -137,7 +124,7 @@
   "face": null
  },
  {
-  "n": 15,
+  "n": 14,
   "src": "Jørgen Vig Knudstorp",
   "file": "File:Jorgen Knudstorp.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Jorgen_Knudstorp.JPG",
@@ -150,16 +137,16 @@
   ]
  },
  {
-  "n": 16,
+  "n": 15,
   "src": "Lego Color Bricks",
-  "file": "File:Lego Color Bricks.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg",
-  "author": "Alan Chia",
-  "license": "CC BY-SA 2.0",
+  "file": "File:Pile of light gray LEGO bricks at a LEGO store.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg",
+  "author": "Grendelkhan",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
-  "n": 17,
+  "n": 16,
   "src": "Legoland Billund Resort",
   "file": "File:Duplo Planes (Legoland Billund Resort).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Duplo_Planes_(Legoland_Billund_Resort).jpg",
@@ -168,21 +155,17 @@
   "face": null
  },
  {
-  "n": 18,
+  "n": 17,
   "src": "Lego brick",
-  "file": "File:Lego bricks.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg",
-  "author": "Benjamin D. Esham (bdesham)",
+  "file": "File:Pile of light gray LEGO bricks at a LEGO store.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg",
+  "author": "Grendelkhan",
   "license": "CC BY-SA 4.0",
-  "face": [
-   0.938,
-   0.697,
-   0.125
-  ]
+  "face": null
  },
  {
-  "n": 19,
-  "src": "Lego minifigure",
+  "n": 18,
+  "src": "Lego minifigures",
   "file": "File:FSL Lego minifigure analogy.png",
   "page": "https://commons.wikimedia.org/wiki/File:FSL_Lego_minifigure_analogy.png",
   "author": "Kodemat",
@@ -190,7 +173,7 @@
   "face": null
  },
  {
-  "n": 20,
+  "n": 19,
   "src": "Lego Store Leicester Square",
   "file": "File:Lego Store, Leicester Square - geograph.org.uk - 5224356.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lego_Store,_Leicester_Square_-_geograph.org.uk_-_5224356.jpg",
@@ -199,7 +182,7 @@
   "face": null
  },
  {
-  "n": 21,
+  "n": 20,
   "src": "File:Lego bricks.jpg",
   "file": "File:Lego bricks.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg",
@@ -212,7 +195,7 @@
   ]
  },
  {
-  "n": 22,
+  "n": 21,
   "src": "File:Lego House, Billund 04.jpg",
   "file": "File:Lego House, Billund 04.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lego_House,_Billund_04.jpg",
