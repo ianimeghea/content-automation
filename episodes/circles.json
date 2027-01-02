@@ -1,0 +1,124 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 120,
+  "chords": [
+   [
+    50,
+    57,
+    62
+   ],
+   [
+    46,
+    53,
+    58
+   ],
+   [
+    48,
+    55,
+    60
+   ],
+   [
+    45,
+    52,
+    57
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Archimedes was close to calculus, two thousand years early. Then a soldier interrupted.",
+   0.3
+  ],
+  [
+   "syracuse",
+   "{Two twelve B C|212 BC}. Rome finally captures his city, Syracuse.",
+   0.2
+  ],
+  [
+   "claw",
+   "His giant claws had lifted Roman ships right out of the sea.",
+   0.2
+  ],
+  [
+   "diagram",
+   "The story goes, when soldiers burst in, he was busy with a diagram.",
+   0.15
+  ],
+  [
+   "nearly",
+   "Not now! I'm nearly done!",
+   0.3,
+   "arch"
+  ],
+  [
+   "soldier",
+   "The soldier didn't wait. His general had reportedly wanted him alive.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "finish",
+   "This time, the soldier waits. Archimedes finishes his diagram.",
+   0.15
+  ],
+  [
+   "rome",
+   "He's taken to Rome, to teach its engineers.",
+   0.15
+  ],
+  [
+   "homework",
+   "Soon, every Roman kid has calculus homework.",
+   0.2
+  ],
+  [
+   "kid",
+   "But I'm going to be a gladiator!",
+   0.3,
+   "kid"
+  ],
+  [
+   "domes",
+   "By {one hundred A D|100 AD}, every dome and aqueduct is calculated perfectly.",
+   0.15
+  ],
+  [
+   "taxes",
+   "Tax collectors work out your taxes to the last olive.",
+   0.2
+  ],
+  [
+   "newton",
+   "{Sixteen sixty-six|1666}. Newton has nothing left to invent. So he just eats the apple.",
+   0.35
+  ],
+  [
+   "back",
+   "Back in our timeline, a scribe scraped his book clean in {twelve twenty-nine|1229}, for a prayer book.",
+   0.2
+  ],
+  [
+   "end",
+   "It sold in {nineteen ninety-eight|1998} for {two million dollars|$2 million}. Nobody paid for the prayers.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "arch": {
+   "ref": "doctor",
+   "tempo": 1.05
+  },
+  "kid": {
+   "ref": "nervous",
+   "tempo": 1.05
+  }
+ }
+}
