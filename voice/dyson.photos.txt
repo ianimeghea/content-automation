@@ -1,21 +1,8 @@
-0 File:Sir James Dyson CBE FREng FRS.jpg | CC BY-SA 4.0 | Royal Society uploader | face [0.577, 0.281, 0.233]
-1 File:Thinktank Birmingham - object 1973S02693.00005(1).jpg | CC BY-SA 4.0 | Birmingham Museums Trust | face None
-3 File:Cyclonic Separator in UK Sawmill.jpg | CC BY 4.0 | Encik Tekateki | face None
-4 File:Corrugated Cardboard.JPG | CC BY-SA 3.0 | Richard Wheeler (Zephyris) | face None
-8 File:James Dyson media launch (8487827241).jpg | CC BY-SA 2.0 | Eva Rinaldi | face None
-9 File:Vintage Hoover vacuum at the Ohio History Center June 2022.jpg | CC BY-SA 4.0 | DogsRNice | face None
-11 File:Hot dog van without customers in street of Shinjuku, circa late-1970s or early-1980s (by Jun Shiraishi @Photozou 218980731).jpg | CC BY-SA 2.5 | 白石准 (Jun Shiraishi) | face None
-13 File:James Dyson (8488917546).jpg | CC BY-SA 2.0 | Eva Rinaldi | face [0.402, 0.333, 0.377]
-14 File:Dyson DC01. 01.jpg | CC BY-SA 4.0 | Lankyrider | face None
-15 File:Dyson vacuum cleaners.jpg | CC BY-SA 4.0 | Ssu | face None
-16 File:James Dyson media launch (8487827241).jpg | CC BY-SA 2.0 | Eva Rinaldi | face None
-19 File:British Currency - United Kingdom Money - GBP Pounds.jpg | CC BY 2.0 | Tony Webster | face [0.056, 0.358, 0.089]
-20 File:James Dyson in February 2013.jpg | CC BY-SA 2.0 | Eva Rinaldi | face [0.563, 0.307, 0.376]
-22 File:James Dyson 4.jpg | CC BY-SA 3.0 | Michiel Hendryckx | face [0.427, 0.26, 0.067]
+2 File:Vacuum cleaner bag.jpg | CC BY-SA 3.0 | Jonik | face None
+6 File:James Dyson (8487823763).jpg | CC BY-SA 2.0 | Eva Rinaldi | face [0.637, 0.229, 0.232]
+8 File:James Dyson (8487823423).jpg | CC BY-SA 2.0 | Eva Rinaldi | face [0.518, 0.486, 0.568]
+15 File:Dyson DC01. 02.jpg | CC BY-SA 4.0 | Lankyrider | face None
+16 File:Hoover 1990 Vacuum cleaner img 1398.jpg | CC BY-SA 2.0 fr | Rama | face None
+17 File:Royal Courts of Justice. Strand.JPG | CC BY-SA 3.0 | Dhowes9 | face None
 NO USABLE PHOTO for:
-shot 2 (vacuum cleaner dust bag): 
-shot 6 (Dyson cyclone prototype vacuum): 
-shot 7 (pound sterling coins): 
-shot 10 (vacuum cleaner bags): 
-shot 12 (G-Force cyclonic vacuum cleaner): 
-shot 17 (Royal Courts of Justice London): 
+shot 7 (File:OnePoundCoin-P1010041.jpg): File:OnePoundCoin-P1010041.jpg: too small

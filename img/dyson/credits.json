@@ -22,6 +22,15 @@
   "face": null
  },
  {
+  "n": 2,
+  "src": "File:Vacuum cleaner bag.jpg",
+  "file": "File:Vacuum cleaner bag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vacuum_cleaner_bag.jpg",
+  "author": "Jonik",
+  "license": "CC BY-SA 3.0",
+  "face": null
+ },
+ {
   "n": 3,
   "src": "Cyclonic Separator in UK Sawmill",
   "file": "File:Cyclonic Separator in UK Sawmill.jpg",
@@ -40,13 +49,30 @@
   "face": null
  },
  {
-  "n": 8,
-  "src": "Dyson Dual Cyclone vacuum cleaner",
-  "file": "File:James Dyson media launch (8487827241).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:James_Dyson_media_launch_(8487827241).jpg",
+  "n": 6,
+  "src": "File:James Dyson (8487823763).jpg",
+  "file": "File:James Dyson (8487823763).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Dyson_(8487823763).jpg",
   "author": "Eva Rinaldi",
   "license": "CC BY-SA 2.0",
-  "face": null
+  "face": [
+   0.637,
+   0.229,
+   0.232
+  ]
+ },
+ {
+  "n": 8,
+  "src": "File:James Dyson (8487823423).jpg",
+  "file": "File:James Dyson (8487823423).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Dyson_(8487823423).jpg",
+  "author": "Eva Rinaldi",
+  "license": "CC BY-SA 2.0",
+  "face": [
+   0.518,
+   0.486,
+   0.568
+  ]
  },
  {
   "n": 9,
@@ -90,20 +116,29 @@
  },
  {
   "n": 15,
-  "src": "File:Dyson vacuum cleaners.jpg",
-  "file": "File:Dyson vacuum cleaners.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Dyson_vacuum_cleaners.jpg",
-  "author": "Ssu",
+  "src": "File:Dyson DC01. 02.jpg",
+  "file": "File:Dyson DC01. 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dyson_DC01._02.jpg",
+  "author": "Lankyrider",
   "license": "CC BY-SA 4.0",
   "face": null
  },
  {
   "n": 16,
-  "src": "Hoover bagless vacuum cleaner",
-  "file": "File:James Dyson media launch (8487827241).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:James_Dyson_media_launch_(8487827241).jpg",
-  "author": "Eva Rinaldi",
-  "license": "CC BY-SA 2.0",
+  "src": "File:Hoover 1990 Vacuum cleaner img 1398.jpg",
+  "file": "File:Hoover 1990 Vacuum cleaner img 1398.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoover_1990_Vacuum_cleaner_img_1398.jpg",
+  "author": "Rama",
+  "license": "CC BY-SA 2.0 fr",
+  "face": null
+ },
+ {
+  "n": 17,
+  "src": "File:Royal Courts of Justice. Strand.JPG",
+  "file": "File:Royal Courts of Justice. Strand.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice._Strand.JPG",
+  "author": "Dhowes9",
+  "license": "CC BY-SA 3.0",
   "face": null
  },
  {
