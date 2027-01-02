@@ -1,0 +1,258 @@
+{
+ "channel": "rb",
+ "format": "photo",
+ "music": {
+  "style": "library",
+  "break": [
+   "no",
+   "dc01"
+  ]
+ },
+ "lines": [
+  [
+   "hook",
+   "James Dyson built {five thousand one hundred and twenty-six|5,126} vacuums that didn't work.",
+   0.2
+  ],
+  [
+   "bag",
+   "It started in {nineteen seventy-eight|1978}. His vacuum kept losing suction.",
+   0.15
+  ],
+  [
+   "clog",
+   "The culprit was the bag. Dust clogged it, long before it was full.",
+   0.15
+  ],
+  [
+   "mill",
+   "Then he spotted a sawmill, spinning dust out of the air with a giant cyclone.",
+   0.15
+  ],
+  [
+   "card",
+   "So he built a cardboard cyclone, and stuck it on his vacuum. It worked.",
+   0.2
+  ],
+  [
+   "years",
+   "Then came years of prototypes. Each one a little better. None good enough.",
+   0.15
+  ],
+  [
+   "debt",
+   "He sank deeper and deeper into debt. And he kept going.",
+   0.2
+  ],
+  [
+   "last",
+   "Finally, prototype {five thousand one hundred and twenty-seven|5,127} was the one.",
+   0.25
+  ],
+  [
+   "no",
+   "He took it to the big vacuum makers. They all said no.",
+   0.2
+  ],
+  [
+   "bags",
+   "One reason: replacement bags were big business.",
+   0.3
+  ],
+  [
+   "japan",
+   "So he went to Japan, where a firm sold his idea as a pink vacuum, called G-Force.",
+   0.15
+  ],
+  [
+   "own",
+   "The licence money let him start his own company.",
+   0.2
+  ],
+  [
+   "dc01",
+   "In {ninety-three|1993}, the Dyson DC01 launched. No bag. A see-through bin.",
+   0.15
+  ],
+  [
+   "best",
+   "It became Britain's best-selling vacuum cleaner.",
+   0.2
+  ],
+  [
+   "hoover",
+   "Then Hoover launched a bagless vacuum of its own.",
+   0.15
+  ],
+  [
+   "court",
+   "Dyson sued. In {two thousand|2000}, a court ruled Hoover had infringed his patent.",
+   0.15
+  ],
+  [
+   "paid",
+   "Hoover paid millions in damages.",
+   0.25
+  ],
+  [
+   "sir",
+   "Today, he's Sir James Dyson. A billionaire.",
+   0.25
+  ],
+  [
+   "end",
+   "{Five thousand one hundred and twenty-six|5,126} failures. It only took one that worked.",
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "at": "hook",
+   "img": "File:Sir James Dyson CBE FREng FRS.jpg",
+   "big": "5,126",
+   "kick": "FAILED VACUUMS",
+   "count": true,
+   "hit": true
+  },
+  {
+   "at": "bag",
+   "q": "Hoover Junior vacuum cleaner",
+   "big": "NO SUCTION",
+   "sub": "1978"
+  },
+  {
+   "at": "clog",
+   "q": "vacuum cleaner dust bag",
+   "big": "THE BAG",
+   "sub": "Clogged before it was full"
+  },
+  {
+   "at": "mill",
+   "q": "Cyclonic Separator in UK Sawmill",
+   "big": "CYCLONE",
+   "sub": "A sawmill's trick"
+  },
+  {
+   "at": "card",
+   "q": "corrugated cardboard",
+   "big": "CARDBOARD"
+  },
+  {
+   "at": "card",
+   "w": "worked",
+   "big": "IT WORKED",
+   "same": true
+  },
+  {
+   "at": "years",
+   "q": "Dyson cyclone prototype vacuum",
+   "big": "PROTOTYPES",
+   "kick": "YEARS OF"
+  },
+  {
+   "at": "debt",
+   "q": "pound sterling coins",
+   "big": "DEBT",
+   "hit": true
+  },
+  {
+   "at": "last",
+   "q": "Dyson Dual Cyclone vacuum cleaner",
+   "big": "#5,127",
+   "kick": "PROTOTYPE"
+  },
+  {
+   "at": "no",
+   "q": "vintage vacuum cleaners",
+   "big": "NO",
+   "kick": "THE BIG MAKERS",
+   "hit": true
+  },
+  {
+   "at": "bags",
+   "q": "vacuum cleaner bags",
+   "big": "BIG BUSINESS",
+   "kick": "REPLACEMENT BAGS"
+  },
+  {
+   "at": "japan",
+   "q": "Tokyo Shinjuku 1980s",
+   "big": "JAPAN"
+  },
+  {
+   "at": "japan",
+   "w": "G-Force",
+   "q": "G-Force cyclonic vacuum cleaner",
+   "big": "G-FORCE",
+   "sub": "Pink · Japan",
+   "fit": "contain"
+  },
+  {
+   "at": "own",
+   "img": "File:James Dyson (8488917546).jpg",
+   "big": "HIS OWN COMPANY"
+  },
+  {
+   "at": "dc01",
+   "img": "File:Dyson DC01. 01.jpg",
+   "big": "DC01",
+   "sub": "1993",
+   "fit": "contain",
+   "hit": true
+  },
+  {
+   "at": "best",
+   "img": "File:Dyson vacuum cleaners.jpg",
+   "big": "#1",
+   "kick": "BRITAIN'S BEST-SELLER"
+  },
+  {
+   "at": "hoover",
+   "q": "Hoover bagless vacuum cleaner",
+   "big": "HOOVER",
+   "sub": "A bagless rival"
+  },
+  {
+   "at": "court",
+   "q": "Royal Courts of Justice London",
+   "big": "SUED"
+  },
+  {
+   "at": "court",
+   "w": "infringed",
+   "big": "INFRINGED",
+   "sub": "High Court · 2000",
+   "same": true,
+   "hit": true
+  },
+  {
+   "at": "paid",
+   "q": "Bank of England banknotes",
+   "big": "MILLIONS",
+   "kick": "HOOVER PAID"
+  },
+  {
+   "at": "sir",
+   "img": "File:James Dyson in February 2013.jpg",
+   "big": "SIR JAMES"
+  },
+  {
+   "at": "sir",
+   "w": "billionaire",
+   "big": "BILLIONAIRE",
+   "same": true
+  },
+  {
+   "at": "end",
+   "img": "File:James Dyson 4.jpg",
+   "big": "5,126 FAILURES"
+  },
+  {
+   "at": "end",
+   "w": "one",
+   "big": "1 WORKED",
+   "same": true,
+   "hit": false
+  }
+ ]
+}
