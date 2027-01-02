@@ -1,0 +1,17 @@
+circles hook 0.12 4.86 |  Archimedes was close to calculus, two thousand years early, then a soldier interrupted.
+circles syracuse 5.28 3.69 |  212 BC Rome finally captures his city. Syracuse?
+circles claw 9.17 3.34 |  His giant claws had lifted Roman ships right out of the sea.
+circles diagram 12.7 4.02 |  The story goes, when soldiers burst in, he was busy with a diagram.
+circles nearly 16.88 1.64 |  Not now, I'm nearly done.
+circles soldier 18.82 3.66 |  the soldier didn't wait. His general had reportedly wanted him alive.
+circles reroll 22.83 1.13 |  So let's reroll.
+circles finish 24.46 3.34 |  This time, the soldier waits. Archimedes finishes his diagram.
+circles rome 27.95 2.07 |  He's taken to Rome to teach its engineers.
+circles homework 30.17 2.82 |  Soon, every Roman kid has calculus homework.
+circles kid 33.18 1.59 |  but I'm going to be a gladiator.
+circles domes 35.08 4.03 |  By 100 AD, every dome and aqueduct is calculated perfectly.
+circles taxes 39.26 2.84 |  Tax collectors work out your taxes to the last olive.
+circles newton 42.29 5.24 |  At 1666, Newton has nothing left to invent, so he just eats the apple.
+circles back 47.89 4.72 |  Back in our timeline, a scribe scraped his book clean in 1229 for a prayer book.
+circles end 52.8 4.41 |  It sold in 1998 for $2 million. Nobody paid for the prayers. Cheers!
+== circles 57.92
