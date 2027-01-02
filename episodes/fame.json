@@ -1,0 +1,118 @@
+{
+ "music": {
+  "bpm": 112,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    44,
+    47,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {three fifty-six|356} BC, a man burned down a giant temple, just to get famous.",
+   0.25
+  ],
+  [
+   "temple",
+   "It was the Temple of Artemis at Ephesus, one of the biggest in the Greek world.",
+   0.2
+  ],
+  [
+   "nobody",
+   "And one nobody wanted to be remembered forever.",
+   0.2
+  ],
+  [
+   "plan",
+   "Big temple. Big fire. Big name!",
+   0.35,
+   "hero"
+  ],
+  [
+   "burn",
+   "So he set it on fire. The temple was destroyed.",
+   0.25
+  ],
+  [
+   "caught",
+   "He was caught. Under torture, he proudly explained why.",
+   0.2
+  ],
+  [
+   "spell",
+   "Write my name down! Spell it right!",
+   0.35,
+   "hero"
+  ],
+  [
+   "ban",
+   "So Ephesus executed him, and reportedly banned his name, on pain of death.",
+   0.25
+  ],
+  [
+   "write",
+   "Then a historian wrote it down anyway.",
+   0.3
+  ],
+  [
+   "born",
+   "Oh, and tradition says that same night, Alexander the Great was born.",
+   0.2
+  ],
+  [
+   "busy",
+   "One ancient writer joked the goddess was busy at the birth.",
+   0.3
+  ],
+  [
+   "offer",
+   "Later, Alexander offered to pay for the new temple, with his name on it.",
+   0.25
+  ],
+  [
+   "no",
+   "Absolutely not. We are done with names.",
+   0.35,
+   "elder"
+  ],
+  [
+   "end",
+   "The arsonist's name, by the way, was Herostratus. Don't tell Ephesus.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "hero": {
+   "ref": "smug",
+   "tempo": 1.05
+  },
+  "elder": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
