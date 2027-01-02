@@ -16,7 +16,7 @@
   ],
   [
    "carpenter",
-   "It all began with a Danish carpenter, Ole Kirk Christiansen, in the village of Billund.",
+   "It began with a Danish carpenter, Ole Kirk Christiansen, in Billund.",
    0.15
   ],
   [
@@ -36,7 +36,7 @@
   ],
   [
    "plastic",
-   "He rebuilt it. And bet on something new: plastic.",
+   "He rebuilt. And bet on plastic.",
    0.15
   ],
   [
@@ -61,7 +61,7 @@
   ],
   [
    "lost",
-   "But decades later, LEGO lost its way. Theme parks, clothes, video games.",
+   "Decades later, LEGO lost its way, in theme parks, clothes and video games.",
    0.15
   ],
   [
@@ -71,7 +71,7 @@
   ],
   [
    "outsider",
-   "So the family handed the company to an outsider. A thirty-five-year-old, Jørgen Vig Knudstorp.",
+   "So the family handed control to an outsider. Just thirty-five years old.",
    0.15
   ],
   [
@@ -81,13 +81,8 @@
   ],
   [
    "back",
-   "And bet everything on the brick. By {two thousand five|2005}, LEGO was making money again.",
+   "And bet everything on the brick. In {two thousand five|2005}, it made a profit again.",
    0.2
-  ],
-  [
-   "movie",
-   "Then came The LEGO Movie.",
-   0.15
   ],
   [
    "top",
@@ -123,7 +118,7 @@
   },
   {
    "at": "depression",
-   "q": "Lego wooden duck toy",
+   "q": "Wooden toys",
    "big": "WOODEN TOYS",
    "sub": "1930s"
   },
@@ -135,7 +130,7 @@
   },
   {
    "at": "fire",
-   "q": "Ole Kirk's House Billund",
+   "q": "Fire",
    "big": "BURNED DOWN",
    "sub": "1942",
    "hit": true
@@ -147,16 +142,14 @@
   },
   {
    "at": "bricks",
-   "q": "Lego Automatic Binding Bricks",
+   "img": "File:Lego evolution.jpg",
    "big": "1949",
-   "kick": "FIRST PLASTIC BRICKS",
-   "count": true
+   "kick": "FIRST PLASTIC BRICKS"
   },
   {
    "at": "wobble",
-   "q": "Lego brick underside",
    "big": "HOLLOW",
-   "fit": "contain"
+   "same": true
   },
   {
    "at": "tube",
@@ -178,13 +171,13 @@
   },
   {
    "at": "lost",
-   "q": "Legoland Windsor",
+   "q": "Legoland Deutschland",
    "big": "LOST ITS WAY"
   },
   {
    "at": "lost",
    "w": "video",
-   "q": "Lego video game",
+   "q": "Video game controller",
    "big": "DISTRACTED",
    "sub": "Parks · clothes · games"
   },
@@ -203,55 +196,50 @@
   },
   {
    "at": "cut",
-   "q": "Lego bricks pile",
+   "q": "Lego Color Bricks",
    "big": "CUT BACK"
   },
   {
    "at": "cut",
    "w": "Legoland",
-   "q": "Legoland Billund",
+   "q": "Legoland Billund Resort",
    "big": "SOLD",
    "sub": "Legoland parks · 2005"
   },
   {
    "at": "back",
-   "q": "Lego brick red",
+   "q": "Lego brick",
    "big": "THE BRICK",
    "fit": "contain"
   },
   {
    "at": "back",
-   "w": "money",
-   "q": "Lego minifigures",
+   "w": "profit",
+   "q": "Lego minifigure",
    "big": "PROFIT",
    "sub": "2005",
    "hit": true
   },
   {
-   "at": "movie",
-   "q": "The Lego Movie premiere",
-   "big": "THE LEGO MOVIE",
-   "sub": "2014"
-  },
-  {
    "at": "top",
-   "q": "Lego Store Fifth Avenue",
+   "q": "Lego Store Leicester Square",
    "big": "No. 1",
    "kick": "WORLD'S BIGGEST TOY COMPANY",
+   "sub": "Passed Mattel · 2014",
    "hit": true
   },
   {
    "at": "end",
-   "q": "Lego House Billund",
+   "img": "File:Lego bricks.jpg",
    "big": "NEARLY BROKE",
    "sub": "2003"
   },
   {
    "at": "end",
    "w": "Number",
+   "img": "File:Lego House, Billund 04.jpg",
    "big": "No. 1",
-   "sub": "2014",
-   "same": true
+   "sub": "2014"
   }
  ]
 }
