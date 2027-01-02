@@ -1,0 +1,15 @@
+fame hook 0.12 4.85 |  In 356 BC, a man burned down a giant temple just to get famous.
+fame temple 5.22 3.97 |  It was the Temple of Artemis at Ephesus, one of the biggest in the Greek world.
+fame nobody 9.39 2.18 |  and one nobody wanted to be remembered forever.
+fame plan 11.77 2.97 |  Big temple, big fire, big name.
+fame burn 15.1 2.82 |  So he set it on fire. The temple was destroyed.
+fame caught 18.16 3.53 |  He was caught. Under torture, he proudly explained why.
+fame spell 21.89 2.52 |  Write my name down. Spell it right.
+fame ban 24.76 4.5 |  So Ephesus executed him and reportedly banned his name on pain of death.
+fame write 29.5 1.73 |  Then a historian wrote it down anyway.
+fame born 31.53 3.27 |  Oh, and tradition says that same night, Alexander the Great was born.
+fame busy 35.0 2.65 |  One ancient writer joked the goddess was busy at the birth.
+fame offer 37.95 3.31 |  Later, Alexander offered to pay for the new temple, with his name on it.
+fame no 41.52 3.32 |  Absolutely not. We are done with names.
+fame end 45.18 4.03 |  The arsonist's name, by the way, was hero-stratus. Don't tell Ephesus.
+== fame 49.91
