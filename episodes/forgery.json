@@ -1,0 +1,123 @@
+{
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    48,
+    52
+   ],
+   [
+    41,
+    45,
+    48
+   ],
+   [
+    43,
+    47,
+    50
+   ],
+   [
+    40,
+    43,
+    47
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {seventeen ninety-six|1796}, London staged a lost Shakespeare play. A teenager wrote it.",
+   0.25
+  ],
+  [
+   "dad",
+   "William Ireland's father worshipped Shakespeare.",
+   0.2
+  ],
+  [
+   "deed",
+   "So William, a law clerk, forged Shakespeare's signature on old parchment.",
+   0.2
+  ],
+  [
+   "more",
+   "Is there any more, William?",
+   0.35,
+   "dad"
+  ],
+  [
+   "there",
+   "There was. Letters, poems, a lock of hair.",
+   0.2
+  ],
+  [
+   "experts",
+   "The writer James Boswell reportedly knelt and kissed them.",
+   0.3
+  ],
+  [
+   "play",
+   "Then William found a whole lost play.",
+   0.2
+  ],
+  [
+   "theatre",
+   "London's top theatre bought it.",
+   0.2
+  ],
+  [
+   "malone",
+   "Two days before opening, a scholar published a huge book calling it fake.",
+   0.25
+  ],
+  [
+   "night",
+   "The theatre was packed anyway.",
+   0.2
+  ],
+  [
+   "line",
+   "Then the star actor reached the line, when this solemn mockery is over.",
+   0.15
+  ],
+  [
+   "again",
+   "And he said it again. Slowly.",
+   0.3
+  ],
+  [
+   "laugh",
+   "The crowd howled. One night, and it closed.",
+   0.25
+  ],
+  [
+   "confess",
+   "William confessed he wrote it all.",
+   0.2
+  ],
+  [
+   "never",
+   "Nonsense. My son could never write something that clever.",
+   0.35,
+   "dad"
+  ],
+  [
+   "end",
+   "His father never believed him. Worst review of the whole run.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "dad": {
+   "ref": "pompous",
+   "tempo": 1.05
+  }
+ }
+}
