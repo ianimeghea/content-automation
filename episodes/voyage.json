@@ -1,0 +1,119 @@
+{
+ "channel": "rr",
+ "music": {
+  "bpm": 118,
+  "chords": [
+   [
+    45,
+    52,
+    57
+   ],
+   [
+    43,
+    50,
+    55
+   ],
+   [
+    41,
+    48,
+    57
+   ],
+   [
+    40,
+    47,
+    55
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "lines": [
+  [
+   "hook",
+   "Mali's richest king only got the throne because the last king sailed into the Atlantic.",
+   0.3
+  ],
+  [
+   "cairo",
+   "That's what Mansa Musa told Cairo in {thirteen twenty-four|1324}.",
+   0.2
+  ],
+  [
+   "ships",
+   "The old king sent {two hundred|200} ships west. Orders: reach the end of the ocean.",
+   0.2
+  ],
+  [
+   "river",
+   "One ship came back. The captain said a river in the sea swept the rest away.",
+   0.2
+  ],
+  [
+   "myself",
+   "A river? Nonsense. I'll go myself.",
+   0.3,
+   "king"
+  ],
+  [
+   "fleet",
+   "So he sailed off with {two thousand|2,000} ships. Never seen again.",
+   0.35
+  ],
+  [
+   "reroll",
+   "So let's reroll.",
+   0.5
+  ],
+  [
+   "brazil",
+   "This time, the current carries him all the way to Brazil.",
+   0.15
+  ],
+  [
+   "home",
+   "Some ships sail home. Mali now trades with a new world.",
+   0.15
+  ],
+  [
+   "cacao",
+   "By {thirteen forty|1340}, Timbuktu's scholars are hooked on hot chocolate.",
+   0.2
+  ],
+  [
+   "gold",
+   "Mansa Musa floods Cairo with so much gold, it's worthless.",
+   0.2
+  ],
+  [
+   "merchant",
+   "Gold? Again? Just pay me in chocolate!",
+   0.3,
+   "merchant"
+  ],
+  [
+   "money",
+   "So cacao beans become money. Savings melt every summer.",
+   0.2
+  ],
+  [
+   "columbus",
+   "{fourteen ninety-two|1492}. Columbus lands, and gets sent to the back of the customs queue.",
+   0.35
+  ],
+  [
+   "end",
+   "Back in our timeline, nobody knows where that fleet went. The new king didn't complain.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "king": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "merchant": {
+   "ref": "rage",
+   "tempo": 1.05
+  }
+ }
+}
