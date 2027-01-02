@@ -1,0 +1,16 @@
+voyage hook 0.12 4.16 |  Molly's richest king only got the throne because the last king sailed into the Atlantic.
+voyage cairo 4.58 2.97 |  That's what Mansa Musa told Cairo in 1324.
+voyage ships 7.74 3.96 |  The Old King sent 200 ships west, orders reached the end of the ocean.
+voyage river 11.9 4.62 |  One ship came back. The captain said a river in the sea swept the rest away.
+voyage myself 16.72 3.24 |  A river? Nonsense. I'll go myself.
+voyage fleet 20.26 3.34 |  So he sailed off with 2,000 ships, never seen again.
+voyage reroll 23.95 1.13 |  So let's re-roll.
+voyage brazil 25.58 2.74 |  This time, the current carries him all the way to Brazil.
+voyage home 28.46 3.17 |  Some ships sail home. Molly now trades with a new world.
+voyage cacao 31.79 3.54 |  By 1340, Timbuktu scholars are hooked on hot chocolate.
+voyage gold 35.53 3.17 |  Mansa Musa floods Cairo with so much gold, it's worthless.
+voyage merchant 38.9 2.14 |  Gold again, just pay me in chocolate!
+voyage money 41.33 3.5 |  So cacao beans become money, savings melt every summer.
+voyage columbus 45.03 4.03 |  1492, Columbus lands and gets sent to the back of the customs queue.
+voyage end 49.41 4.34 |  Back in our timeline, nobody knows where that fleet went. The new king didn't complain.
+== voyage 54.46
