@@ -130,7 +130,11 @@
    "at": "mill",
    "q": "Cyclonic Separator in UK Sawmill",
    "big": "CYCLONE",
-   "sub": "A sawmill's trick"
+   "sub": "A sawmill's trick",
+   "focus": [
+    0.33,
+    0.72
+   ]
   },
   {
    "at": "card",
@@ -153,13 +157,13 @@
    "at": "debt",
    "big": "DEBT",
    "hit": true,
-   "img": "File:OnePoundCoin-P1010041.jpg"
+   "same": true
   },
   {
    "at": "last",
    "big": "#5,127",
    "kick": "PROTOTYPE",
-   "img": "File:James Dyson (8487823423).jpg"
+   "img": "File:Sir James Dyson CBE FREng FRS.jpg"
   },
   {
    "at": "no",
@@ -209,7 +213,7 @@
   {
    "at": "hoover",
    "big": "HOOVER",
-   "img": "File:Hoover 1990 Vacuum cleaner img 1398.jpg"
+   "q": "Hoover Junior vacuum cleaner"
   },
   {
    "at": "court",
@@ -244,7 +248,11 @@
   {
    "at": "end",
    "img": "File:James Dyson 4.jpg",
-   "big": "5,126 FAILURES"
+   "big": "5,126 FAILURES",
+   "focus": [
+    0.45,
+    0.42
+   ]
   },
   {
    "at": "end",

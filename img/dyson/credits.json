@@ -63,15 +63,15 @@
  },
  {
   "n": 8,
-  "src": "File:James Dyson (8487823423).jpg",
-  "file": "File:James Dyson (8487823423).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:James_Dyson_(8487823423).jpg",
-  "author": "Eva Rinaldi",
-  "license": "CC BY-SA 2.0",
+  "src": "File:Sir James Dyson CBE FREng FRS.jpg",
+  "file": "File:Sir James Dyson CBE FREng FRS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_James_Dyson_CBE_FREng_FRS.jpg",
+  "author": "Royal Society uploader",
+  "license": "CC BY-SA 4.0",
   "face": [
-   0.518,
-   0.486,
-   0.568
+   0.577,
+   0.281,
+   0.233
   ]
  },
  {
@@ -125,11 +125,11 @@
  },
  {
   "n": 16,
-  "src": "File:Hoover 1990 Vacuum cleaner img 1398.jpg",
-  "file": "File:Hoover 1990 Vacuum cleaner img 1398.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hoover_1990_Vacuum_cleaner_img_1398.jpg",
-  "author": "Rama",
-  "license": "CC BY-SA 2.0 fr",
+  "src": "Hoover Junior vacuum cleaner",
+  "file": "File:Thinktank Birmingham - object 1973S02693.00005(1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thinktank_Birmingham_-_object_1973S02693.00005(1).jpg",
+  "author": "Birmingham Museums Trust",
+  "license": "CC BY-SA 4.0",
   "face": null
  },
  {
